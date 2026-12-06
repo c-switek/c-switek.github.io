@@ -1,14 +1,13 @@
 ---
-titel: "Datenschutzerklärung"
-rubrik: "Rechtliches"
-beschreibung: "Datenschutzerklärung von rosaliadecastro.de"
+titel: Datenschutzerklärung
+rubrik: Rechtliches
+beschreibung: Datenschutzerklärung von rosaliadecastro.de
 indexieren: false
 ---
-
 ## 1. Verantwortlicher
 
-Verantwortlich für die Datenverarbeitung auf dieser Website ist:
-[Vor- und Nachname], [Anschrift], E-Mail: c.switek@googlemail.com
+Verantwortlich für die Datenverarbeitung auf dieser Website ist:  
+Christian Switek, Spiegelberg 8, 31020 Salzhemmendorf, E-Mail: [c.switek@googlemail.com](mailto:c.switek@googlemail.com)
 
 ## 2. Grundsatz: keine Cookies, kein Tracking
 
@@ -30,12 +29,18 @@ effizienten Bereitstellung der Website). Eine Übermittlung in die USA ist nicht
 Weitere Informationen finden Sie in der Datenschutzerklärung von GitHub
 (docs.github.com, „GitHub General Privacy Statement“).
 
-*[Bitte prüfen: aktuelle Angaben von GitHub zur Absicherung der Datenübermittlung in die USA ergänzen.]*
+
+EU-US Data Privacy Framework (DPF). GitHub, Inc. ist unter dem EU-U.S. Data Privacy Framework, der UK-Erweiterung sowie dem Swiss-U.S. DPF zertifiziert. Laut dem offiziellen DPF-Registereintrag von GitHub ist diese Zertifizierung aktiv (nächste Rezertifizierung fällig am 03.08.2027) und deckt Nicht-HR-Daten ab.
+
+Standardvertragsklauseln (SCCs). Für den Fall, dass das DPF nicht greift oder wegfallen sollte, integriert GitHub in seine DPA die EU-Standardvertragsklauseln (Durchführungsbeschluss (EU) 2021/914) als vertragliche Rückfalloption für Übermittlungen aus dem EWR, Großbritannien und der Schweiz.
+
+Zusatzgarantien bei Behördenanfragen. Im Anhang zur DPA (Additional Safeguards Addendum) verpflichtet sich GitHub, Kundendaten nicht ohne rechtliche Verpflichtung an Strafverfolgungs- oder Sicherheitsbehörden herauszugeben und Anfragen rechtlich zu prüfen sowie anzufechten, sofern sie nicht den gesetzlichen Anforderungen entsprechen.
+
 
 ## 4. Domain und DNS
 
 Beim Aufruf über die Adresse rosaliadecastro.de wird Ihre Anfrage über das Domain Name System (DNS)
-aufgelöst. Die dabei beteiligten Dienste (INWX GmbH & Co. KG als Domain-Anbieter) können technisch bedingt
+aufgelöst. Die dabei beteiligten Dienste (INWX GmbH &amp; Co. KG als Domain-Anbieter) können technisch bedingt
 Ihre IP-Adresse verarbeiten.
 
 ## 5. Kontaktaufnahme per E-Mail
@@ -56,7 +61,11 @@ Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und W
 Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren,
 z. B. bei der für Ihren Wohnort zuständigen Landesdatenschutzbehörde.
 
-*[Bitte ergänzen: zuständige Aufsichtsbehörde mit Anschrift.]*
+Für diese Website zuständig ist:
 
-*Hinweis zu diesem Entwurf: Bitte alle Angaben in eckigen Klammern ersetzen und den Text rechtlich prüfen
-lassen. Dieser Text ist ein Muster und keine Rechtsberatung.*
+Der Landesbeauftragte für den Datenschutz Niedersachsen  
+Prinzenstraße 5  
+30159 Hannover  
+E-Mail: poststelle@lfd.niedersachsen.de
+
+Sie können sich auch an die Aufsichtsbehörde Ihres Wohnortes wenden.
