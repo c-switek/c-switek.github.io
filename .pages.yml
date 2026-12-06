@@ -16,14 +16,14 @@ content:
     type: collection
     path: src/content/beitraege
     format: yaml-frontmatter
-    filename:
-      template: "{year}-{month}-{day}-{primary}.md"
-      field: create
+    filename: "{year}-{month}-{day}-{primary}.md"
     view:
       primary: titel
       fields: [datum, kategorie, entwurf]
-      sort: datum
-      order: desc
+      sort: [datum, titel]
+      default:
+        sort: datum
+        order: desc
     fields:
       - name: titel
         label: Titel
@@ -63,7 +63,6 @@ content:
     type: collection
     path: src/content/seiten
     format: yaml-frontmatter
-    subfolders: true
     view:
       primary: titel
       fields: [rubrik]
@@ -99,8 +98,10 @@ content:
     view:
       primary: titel
       fields: [jahr, gattung]
-      sort: jahr
-      order: asc
+      sort: [jahr, titel]
+      default:
+        sort: jahr
+        order: asc
     fields:
       - name: titel
         label: Deutscher Titel
