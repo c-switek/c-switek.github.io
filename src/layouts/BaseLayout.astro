@@ -1,0 +1,63 @@
+---
+import '@fontsource/eb-garamond/400.css';
+import '@fontsource/eb-garamond/400-italic.css';
+import '@fontsource/eb-garamond/600.css';
+import '@fontsource/source-sans-3/400.css';
+import '@fontsource/source-sans-3/600.css';
+import '../styles/global.css';
+
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import SEO from '../components/SEO.astro';
+import { SITE } from '../data/site';
+
+interface Props {
+  titel?: string;
+  beschreibung?: string;
+  typ?: 'website' | 'article';
+  bild?: string | null;
+  datum?: Date;
+  // false = Seite nicht in die Suche aufnehmen (z. B. Suchseite, Fehlerseite)
+  indexieren?: boolean;
+}
+
+const { titel, beschreibung, typ, bild, datum, indexieren = true } = Astro.props;
+const mainAttribute = indexieren ? { 'data-pagefind-body': '' } : {};
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <SEO titel={titel} beschreibung={beschreibung} typ={typ} bild={bild} datum={datum} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE.name} – Beiträge`} href="/rss.xml" />
+    <script is:inline>
+      document.documentElement.classList.add('js');
+    </script>
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="sprunglink" href="#inhalt">Zum Inhalt springen</a>
+    <Header />
+    <main id="inhalt" {...mainAttribute}>
+      <slot />
+    </main>
+    <Footer />
+
+    <script>
+      // Menü-Knopf für Smartphones (ohne JavaScript bleibt das Menü einfach sichtbar)
+      const knopf = document.querySelector<HTMLButtonElement>('.menue-knopf');
+      const menue = document.getElementById('hauptnavigation');
+      if (knopf && menue) {
+        knopf.addEventListener('click', () => {
+          const offen = knopf.getAttribute('aria-expanded') === 'true';
+          knopf.setAttribute('aria-expanded', String(!offen));
+          menue.classList.toggle('offen', !offen);
+        });
+      }
+    </script>
+  </body>
+</html>

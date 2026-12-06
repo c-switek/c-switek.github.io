@@ -1,0 +1,90 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import WerkEintrag from '../../components/WerkEintrag.astro';
+import { sortiereWerke } from '../../data/hilfen';
+
+const werke = sortiereWerke(await getCollection('werke'));
+const gattungen = [...new Set(werke.map((w) => w.data.gattung))];
+const jahre = [...new Set(werke.map((w) => w.data.jahr))].sort((a, b) => a - b);
+const ersteJahr = jahre[0];
+const letztesJahr = jahre[jahre.length - 1];
+---
+
+<BaseLayout
+  titel="Werke"
+  beschreibung="Chronologische Übersicht über die Werke Rosalía de Castros von 1857 bis 1884 – mit Originaltiteln, Gattungen und Angaben zu den deutschen Übersetzungen."
+>
+  <div class="seite inhalt">
+    <header class="seitenkopf">
+      <p class="oberzeile">Werke</p>
+      <h1>Werke {ersteJahr}–{letztesJahr}</h1>
+      <p>Chronologische Übersicht mit Originaltitel, Gattung und Angaben zur deutschen Übersetzung.</p>
+    </header>
+
+    <form id="werkfilter" class="filter" aria-label="Werke filtern">
+      <label>
+        Gattung
+        <select name="gattung">
+          <option value="alle">Alle Gattungen</option>
+          {gattungen.map((g) => <option value={g}>{g}</option>)}
+        </select>
+      </label>
+      <label>
+        Von
+        <select name="von">
+          {jahre.map((j, i) => <option value={j} selected={i === 0}>{j}</option>)}
+        </select>
+      </label>
+      <label>
+        Bis
+        <select name="bis">
+          {jahre.map((j, i) => <option value={j} selected={i === jahre.length - 1}>{j}</option>)}
+        </select>
+      </label>
+      <label class="haken">
+        <input type="checkbox" name="uebersetzt" />
+        nur mit deutscher Übersetzung
+      </label>
+      <button type="reset">Zurücksetzen</button>
+    </form>
+
+    <p id="treffer" class="trefferzahl" aria-live="polite">{werke.length} Werke</p>
+
+    <ol id="werkliste" class="werkliste">
+      {werke.map((w) => <WerkEintrag werk={w} />)}
+    </ol>
+  </div>
+
+  <script>
+    // Filter ohne externe Dienste: blendet Einträge im Browser ein und aus.
+    const formular = document.getElementById('werkfilter') as HTMLFormElement | null;
+    const eintraege = Array.from(document.querySelectorAll<HTMLElement>('#werkliste .werk'));
+    const zaehler = document.getElementById('treffer');
+
+    function filtern() {
+      if (!formular) return;
+      const feld = (name: string) => formular.elements.namedItem(name) as HTMLInputElement | HTMLSelectElement;
+      const gattung = feld('gattung').value;
+      const von = Number(feld('von').value);
+      const bis = Number(feld('bis').value);
+      const nurUebersetzt = (feld('uebersetzt') as HTMLInputElement).checked;
+
+      let sichtbar = 0;
+      for (const e of eintraege) {
+        const jahr = Number(e.dataset.jahr);
+        const passt =
+          (gattung === 'alle' || e.dataset.gattung === gattung) &&
+          jahr >= von &&
+          jahr <= bis &&
+          (!nurUebersetzt || e.dataset.uebersetzt === 'ja');
+        e.hidden = !passt;
+        if (passt) sichtbar++;
+      }
+      if (zaehler) zaehler.textContent = sichtbar === 1 ? '1 Werk' : `${sichtbar} Werke`;
+    }
+
+    formular?.addEventListener('input', filtern);
+    formular?.addEventListener('reset', () => setTimeout(filtern, 0));
+  </script>
+</BaseLayout>

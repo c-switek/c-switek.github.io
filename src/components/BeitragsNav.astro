@@ -1,0 +1,61 @@
+---
+// Kategorien und Jahresarchiv des Blogs
+import type { CollectionEntry } from 'astro:content';
+import { KATEGORIEN } from '../data/site';
+import { jahrVon, kategorieSlug } from '../data/hilfen';
+
+interface Props {
+  beitraege: CollectionEntry<'beitraege'>[]; // alle veröffentlichten Beiträge
+}
+
+const { beitraege } = Astro.props;
+const pfad = Astro.url.pathname;
+
+const kategorien = KATEGORIEN.map((k) => ({
+  text: k,
+  href: `/beitraege/kategorie/${kategorieSlug(k)}/`,
+  anzahl: beitraege.filter((b) => b.data.kategorie === k).length,
+}));
+
+const jahre = [...new Set(beitraege.map((b) => jahrVon(b.data.datum)))]
+  .sort((a, b) => b - a)
+  .map((j) => ({
+    text: String(j),
+    href: `/beitraege/archiv/${j}/`,
+    anzahl: beitraege.filter((b) => jahrVon(b.data.datum) === j).length,
+  }));
+---
+
+<div class="beitragsnav">
+  <nav class="subnav" aria-label="Kategorien">
+    <p class="meta">Kategorien</p>
+    <ul>
+      <li><a href="/beitraege/" aria-current={pfad === '/beitraege/' ? 'page' : undefined}>Alle</a></li>
+      {
+        kategorien.map((k) => (
+          <li>
+            <a href={k.href} aria-current={pfad === k.href ? 'page' : undefined}>
+              {k.text} ({k.anzahl})
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+  {
+    jahre.length > 0 && (
+      <nav class="subnav" aria-label="Archiv nach Jahren">
+        <p class="meta">Archiv</p>
+        <ul>
+          {jahre.map((j) => (
+            <li>
+              <a href={j.href} aria-current={pfad === j.href ? 'page' : undefined}>
+                {j.text} ({j.anzahl})
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )
+  }
+</div>

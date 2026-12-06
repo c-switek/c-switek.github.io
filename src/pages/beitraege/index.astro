@@ -1,0 +1,25 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BeitragsListe from '../../components/BeitragsListe.astro';
+import BeitragsNav from '../../components/BeitragsNav.astro';
+import { sortiereBeitraege } from '../../data/hilfen';
+
+const beitraege = sortiereBeitraege(await getCollection('beitraege'));
+---
+
+<BaseLayout
+  titel="Beiträge"
+  beschreibung="Aufsätze, Meldungen und Rezensionen rund um Rosalía de Castro und ihre deutschen Übersetzungen."
+>
+  <div class="seite inhalt">
+    <header class="seitenkopf">
+      <p class="oberzeile">Beiträge</p>
+      <h1>Aufsätze, Meldungen und Rezensionen</h1>
+    </header>
+
+    <BeitragsNav beitraege={beitraege} />
+    <BeitragsListe beitraege={beitraege} />
+    <p class="meta"><a href="/rss.xml">Beiträge als RSS-Feed abonnieren</a></p>
+  </div>
+</BaseLayout>

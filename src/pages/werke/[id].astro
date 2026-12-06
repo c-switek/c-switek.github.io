@@ -1,0 +1,82 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { STATUS_TEXT, jahrText, sortiereWerke } from '../../data/hilfen';
+
+export async function getStaticPaths() {
+  const werke = sortiereWerke(await getCollection('werke'));
+  return werke.map((werk, i) => ({
+    params: { id: werk.id },
+    props: { werk, vorher: werke[i - 1] ?? null, nachher: werke[i + 1] ?? null },
+  }));
+}
+
+const { werk, vorher, nachher } = Astro.props;
+const d = werk.data;
+const u = d.uebersetzung;
+const { Content } = await render(werk);
+
+const leseproben = (await getCollection('leseproben')).filter((l) => l.data.werk?.id === werk.id);
+
+const beschreibung =
+  d.kurzbeschreibung ?? `${d.titel} (${d.originaltitel}, ${jahrText(d)}) von Rosalía de Castro.`;
+---
+
+<BaseLayout titel={d.titel} beschreibung={beschreibung} typ="article">
+  <div class="seite inhalt">
+    <article>
+      <header class="seitenkopf">
+        <p class="oberzeile"><a href="/werke/">Werke</a> · {jahrText(d)}</p>
+        <h1>{d.titel}</h1>
+        <p><em>{d.originaltitel}</em></p>
+      </header>
+
+      <dl class="daten">
+        <dt>Originaltitel</dt>
+        <dd><em>{d.originaltitel}</em></dd>
+        <dt>Erschienen</dt>
+        <dd>{jahrText(d)}</dd>
+        <dt>Gattung</dt>
+        <dd>{d.gattung}</dd>
+        <dt>Originalsprache</dt>
+        <dd>{d.sprache}</dd>
+        <dt>Deutsche Übersetzung</dt>
+        <dd>
+          {STATUS_TEXT[u.status]}
+          {u.eigene && <span> · eigene Übersetzung</span>}
+          {u.uebersetzer && <span> · Übersetzung: {u.uebersetzer}</span>}
+          {u.titel && <span> · Titel: <em>{u.titel}</em></span>}
+          {u.band && <span> · {u.band}</span>}
+          {u.verlag && <span> · {u.verlag}{u.jahr ? `, ${u.jahr}` : ''}</span>}
+          {!u.verlag && u.jahr && <span> · {u.jahr}</span>}
+          {u.isbn && <span> · ISBN {u.isbn}</span>}
+          {u.hinweis && <span> · {u.hinweis}</span>}
+        </dd>
+      </dl>
+
+      <div class="prosa">
+        <Content />
+      </div>
+
+      {
+        leseproben.length > 0 && (
+          <section>
+            <h2>Leseproben</h2>
+            <ul>
+              {leseproben.map((l) => (
+                <li>
+                  <a href={`/leseproben/${l.id}/`}>{l.data.titel}</a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+    </article>
+
+    <nav class="blaettern" aria-label="Weitere Werke">
+      {vorher ? <a href={`/werke/${vorher.id}/`}>← {vorher.data.titel}</a> : <span />}
+      {nachher ? <a href={`/werke/${nachher.id}/`}>{nachher.data.titel} →</a> : <span />}
+    </nav>
+  </div>
+</BaseLayout>

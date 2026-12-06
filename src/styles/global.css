@@ -1,0 +1,829 @@
+/* ==========================================================================
+   Rosalía de Castro – Gestaltung
+   Farben: Papierweiß, Schwarz, Galicien-Blau, Grün (nur diese vier Farbfamilien)
+   Schriften: lokal eingebunden (Fontsource), keine Verbindung zu Google o. Ä.
+   ========================================================================== */
+
+:root {
+  --papier: #fbfaf5;
+  --weiss: #ffffff;
+  --tinte: #111111;
+  --blau: #1d4f7a;
+  --blau-hell: #e8eff5;
+  --gruen: #2d6a4f;
+  --gruen-hell: #e6f0ea;
+  --linie: rgba(17, 17, 17, 0.18);
+  --leise: rgba(17, 17, 17, 0.7);
+
+  --serif: 'EB Garamond', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --sans: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+
+  --mass: 40rem; /* Zeilenlänge für Fließtext */
+  --breit: 70rem; /* maximale Seitenbreite */
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--tinte);
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  line-height: 1.65;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--blau);
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.18em;
+}
+a:hover {
+  color: var(--gruen);
+}
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--blau);
+  outline-offset: 2px;
+}
+
+.sprunglink {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--blau);
+  color: var(--weiss);
+  padding: 0.6rem 1rem;
+  font-family: var(--sans);
+  z-index: 10;
+}
+.sprunglink:focus {
+  left: 0;
+}
+
+.seite {
+  width: min(100% - 2.5rem, var(--breit));
+  margin-inline: auto;
+}
+
+/* ---------- Überschriften ---------- */
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--serif);
+  font-weight: 600;
+  line-height: 1.2;
+  margin: 2rem 0 0.75rem;
+}
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 400;
+  margin-top: 0;
+}
+h2 {
+  font-size: 1.75rem;
+}
+h3 {
+  font-size: 1.35rem;
+}
+
+p {
+  margin: 0 0 1.1rem;
+}
+
+.seitenkopf {
+  padding-block: 2.5rem 1rem;
+  border-bottom: 1px solid var(--linie);
+  margin-bottom: 2rem;
+}
+.seitenkopf p {
+  font-family: var(--sans);
+  color: var(--leise);
+  margin: 0;
+  max-width: var(--mass);
+}
+.oberzeile {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--blau);
+  margin: 0 0 0.5rem;
+}
+
+.lesetext {
+  max-width: var(--mass);
+}
+.inhalt {
+  padding-bottom: 3rem;
+}
+
+/* ---------- Kopf und Menü ---------- */
+.kopf {
+  border-top: 6px solid var(--blau);
+  border-bottom: 1px solid var(--linie);
+  background: var(--papier);
+}
+.kopf-innen {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding-block: 1rem;
+}
+.kopf-titel {
+  color: var(--tinte);
+  text-decoration: none;
+  display: grid;
+  line-height: 1.15;
+}
+.kopf-name {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+.kopf-zusatz {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--leise);
+}
+
+.hauptnav > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.4rem;
+}
+.hauptnav a {
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  color: var(--tinte);
+  padding: 0.35rem 0;
+  border-bottom: 2px solid transparent;
+}
+.hauptnav a:hover {
+  color: var(--blau);
+  border-bottom-color: var(--blau);
+}
+.hauptnav a[aria-current='page'] {
+  border-bottom-color: var(--blau);
+  color: var(--blau);
+  font-weight: 600;
+}
+
+.menue-knopf {
+  display: none;
+  font-family: var(--sans);
+  font-size: 1rem;
+  background: var(--weiss);
+  color: var(--blau);
+  border: 1px solid var(--blau);
+  padding: 0.45rem 1rem;
+  cursor: pointer;
+}
+
+@media (max-width: 54rem) {
+  .js .menue-knopf {
+    display: inline-block;
+  }
+  .js .hauptnav {
+    display: none;
+    flex-basis: 100%;
+  }
+  .js .hauptnav.offen {
+    display: block;
+  }
+  .hauptnav > ul {
+    flex-direction: column;
+    gap: 0;
+  }
+  .hauptnav a {
+    display: block;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--linie);
+  }
+}
+
+.subnav {
+  margin: 0 0 2rem;
+}
+.subnav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.subnav a {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  text-decoration: none;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid var(--blau);
+  color: var(--blau);
+  background: var(--weiss);
+}
+.subnav a:hover {
+  background: var(--blau-hell);
+}
+.subnav a[aria-current='page'] {
+  background: var(--blau);
+  color: var(--weiss);
+}
+
+/* ---------- Startseite ---------- */
+.hero {
+  padding-block: 3.5rem 2.5rem;
+  border-bottom: 1px solid var(--linie);
+}
+.hero h1 {
+  font-size: clamp(2.8rem, 8vw, 5rem);
+  line-height: 1.02;
+  margin-bottom: 1rem;
+}
+.hero .unterzeile {
+  font-size: 1.4rem;
+  max-width: 36rem;
+  color: var(--tinte);
+  margin: 0;
+}
+
+.abschnitt {
+  padding-block: 2.5rem;
+  border-bottom: 1px solid var(--linie);
+}
+.abschnitt:last-child {
+  border-bottom: 0;
+}
+.abschnitt > h2:first-child,
+.abschnitt > .seite > h2:first-child {
+  margin-top: 0;
+}
+
+.zweispaltig {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 2.5rem;
+}
+@media (max-width: 52rem) {
+  .zweispaltig {
+    grid-template-columns: 1fr;
+  }
+}
+
+.karten {
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 1.25rem;
+}
+.karte {
+  background: var(--weiss);
+  border: 1px solid var(--linie);
+  border-top: 4px solid var(--blau);
+  padding: 1rem 1.1rem 1.1rem;
+}
+.karte h3 {
+  margin: 0.2rem 0 0.2rem;
+  font-size: 1.25rem;
+}
+.karte p {
+  margin: 0;
+  font-size: 1.05rem;
+}
+.karte .jahr {
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--blau);
+}
+
+.kasten {
+  background: var(--blau-hell);
+  border-left: 4px solid var(--blau);
+  padding: 1rem 1.25rem;
+  font-family: var(--sans);
+  font-size: 1rem;
+}
+.kasten p:last-child {
+  margin-bottom: 0;
+}
+.kasten.gruen {
+  background: var(--gruen-hell);
+  border-left-color: var(--gruen);
+}
+
+.beitragsliste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.beitragsliste li {
+  padding: 1rem 0;
+  border-top: 1px solid var(--linie);
+}
+.beitragsliste li:first-child {
+  border-top: 0;
+}
+.beitragsliste h3 {
+  margin: 0 0 0.2rem;
+  font-size: 1.3rem;
+}
+.beitragsliste time,
+.meta {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: var(--leise);
+}
+.beitragsliste p {
+  margin: 0.3rem 0 0;
+}
+
+/* ---------- Werke ---------- */
+.filter {
+  display: none;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  align-items: end;
+  background: var(--blau-hell);
+  padding: 1rem 1.25rem;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+.js .filter {
+  display: flex;
+}
+.filter label {
+  display: grid;
+  gap: 0.25rem;
+}
+.filter select {
+  font: inherit;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--blau);
+  background: var(--weiss);
+  color: var(--tinte);
+}
+.filter .haken {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-bottom: 0.45rem;
+}
+.filter button {
+  font: inherit;
+  background: var(--weiss);
+  color: var(--blau);
+  border: 1px solid var(--blau);
+  padding: 0.4rem 0.9rem;
+  cursor: pointer;
+}
+.trefferzahl {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: var(--leise);
+  margin: 0 0 0.5rem;
+}
+
+.werkliste {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.werk {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 1rem;
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--linie);
+}
+.werk-jahr {
+  font-family: var(--sans);
+  font-weight: 600;
+  color: var(--blau);
+  padding-top: 0.25rem;
+}
+.werk-titel {
+  margin: 0;
+  font-size: 1.4rem;
+}
+.werk-original {
+  margin: 0.1rem 0 0.5rem;
+  color: var(--leise);
+}
+.werk-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+}
+.marke {
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  padding: 0.1rem 0.55rem;
+  border: 1px solid var(--linie);
+  border-radius: 2px;
+  background: var(--weiss);
+}
+.status-vorhanden {
+  background: var(--gruen-hell);
+  border-color: var(--gruen);
+  color: var(--gruen);
+  font-weight: 600;
+}
+.status-in-arbeit,
+.status-geplant {
+  border-color: var(--blau);
+  color: var(--blau);
+}
+@media (max-width: 36rem) {
+  .werk {
+    grid-template-columns: 5.5rem 1fr;
+    gap: 0.6rem;
+  }
+}
+
+.daten {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.35rem 1.5rem;
+  font-family: var(--sans);
+  font-size: 1rem;
+  margin: 1.5rem 0 2rem;
+  padding: 1rem 1.25rem;
+  background: var(--weiss);
+  border: 1px solid var(--linie);
+  border-left: 4px solid var(--blau);
+}
+.daten dt {
+  font-weight: 600;
+  color: var(--leise);
+}
+.daten dd {
+  margin: 0;
+}
+@media (max-width: 36rem) {
+  .daten {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .daten dd {
+    margin-bottom: 0.6rem;
+  }
+}
+
+.blaettern {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  border-top: 1px solid var(--linie);
+  margin-top: 3rem;
+  padding-top: 1rem;
+}
+
+.zeittafel {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: 0.6rem 1rem;
+  margin: 1rem 0 2rem;
+}
+.zeittafel dt {
+  font-family: var(--sans);
+  font-weight: 600;
+  color: var(--blau);
+}
+.zeittafel dd {
+  margin: 0;
+}
+
+/* ---------- Zweisprachige Synopse ---------- */
+.synopse {
+  margin: 2rem 0;
+}
+.synopse-kopf,
+.synopse-zeile {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: 3rem;
+}
+.synopse-kopf {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--blau);
+  font-weight: 600;
+  border-bottom: 2px solid var(--blau);
+  padding-bottom: 0.5rem;
+}
+.synopse-kopf .uebers {
+  color: var(--gruen);
+}
+.synopse-zeile {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--linie);
+}
+.zelle .zeile {
+  display: block;
+  padding-left: 1.5em;
+  text-indent: -1.5em; /* lange Verse: hängender Einzug */
+}
+.zelle.uebers {
+  position: relative;
+}
+.zelle.uebers::after {
+  content: '';
+  position: absolute;
+  left: -1.5rem;
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid var(--linie);
+}
+.synopse-nachweis {
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  color: var(--leise);
+  margin-top: 1rem;
+}
+@media (max-width: 44rem) {
+  .synopse-kopf {
+    display: none;
+  }
+  .synopse-zeile {
+    grid-template-columns: 1fr;
+    row-gap: 0.9rem;
+  }
+  .zelle::before {
+    content: attr(data-label);
+    display: block;
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--blau);
+    margin-bottom: 0.15rem;
+  }
+  .zelle.uebers::before {
+    color: var(--gruen);
+  }
+  .zelle.uebers::after {
+    display: none;
+  }
+}
+
+/* ---------- Fließtext aus Markdown (Aufsätze, Werkseiten) ---------- */
+.prosa {
+  max-width: var(--mass);
+}
+.prosa h2 {
+  margin-top: 2.5rem;
+}
+.prosa blockquote {
+  margin: 1.5rem 0;
+  padding: 0.1rem 0 0.1rem 1.25rem;
+  border-left: 3px solid var(--gruen);
+  font-style: italic;
+}
+.prosa ul,
+.prosa ol {
+  padding-left: 1.4rem;
+}
+.prosa hr {
+  border: 0;
+  border-top: 1px solid var(--linie);
+  margin: 2rem 0;
+}
+.prosa table {
+  border-collapse: collapse;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+.prosa th,
+.prosa td {
+  border: 1px solid var(--linie);
+  padding: 0.35rem 0.7rem;
+}
+
+/* Fußnoten (Markdown: Text[^1] und [^1]: Anmerkung) */
+.prosa sup a,
+.prosa a[data-footnote-ref] {
+  text-decoration: none;
+  font-family: var(--sans);
+  font-size: 0.8em;
+  padding: 0 0.1em;
+}
+.prosa section[data-footnotes],
+.prosa .footnotes {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--linie);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+/* Die englische Standardüberschrift "Footnotes" ausblenden und durch "Anmerkungen" ersetzen */
+.prosa section[data-footnotes] > h2,
+.prosa .footnotes > h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.prosa section[data-footnotes]::before,
+.prosa .footnotes::before {
+  content: 'Anmerkungen';
+  display: block;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--blau);
+  margin-bottom: 0.5rem;
+}
+.prosa section[data-footnotes] ol,
+.prosa .footnotes ol {
+  padding-left: 1.5rem;
+}
+.prosa section[data-footnotes] p,
+.prosa .footnotes p {
+  margin-bottom: 0.4rem;
+}
+
+/* ---------- Suche (Pagefind) ---------- */
+#suche {
+  --pagefind-ui-scale: 1;
+  --pagefind-ui-primary: #1d4f7a;
+  --pagefind-ui-text: #111111;
+  --pagefind-ui-background: #ffffff;
+  --pagefind-ui-border: rgba(17, 17, 17, 0.18);
+  --pagefind-ui-tag: #e8eff5;
+  --pagefind-ui-border-width: 1px;
+  --pagefind-ui-border-radius: 2px;
+  --pagefind-ui-font: 'Source Sans 3', system-ui, sans-serif;
+  max-width: var(--mass);
+}
+
+/* ---------- Seitenfuß ---------- */
+.fuss {
+  border-top: 1px solid var(--linie);
+  background: var(--weiss);
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  margin-top: 3rem;
+}
+.fuss-innen {
+  padding-block: 1.75rem;
+  display: grid;
+  gap: 0.75rem;
+}
+.fuss p {
+  margin: 0;
+}
+.fuss-hinweis {
+  color: var(--leise);
+}
+.fuss-liste {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+
+@media print {
+  .kopf,
+  .fuss,
+  .subnav,
+  .filter {
+    display: none;
+  }
+  body {
+    background: #fff;
+    font-size: 11pt;
+  }
+}
+
+/* ---------- Untermenüs (Aufklappmenü) ---------- */
+.hauptnav li {
+  position: relative;
+}
+.untermenue {
+  list-style: none;
+  margin: 0;
+  padding: 0.4rem 0;
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 100%;
+  z-index: 20;
+  min-width: 17rem;
+  max-height: 70vh;
+  overflow-y: auto;
+  background: var(--weiss);
+  border: 1px solid var(--linie);
+  border-top: 3px solid var(--blau);
+  box-shadow: 0 8px 20px rgba(17, 17, 17, 0.12);
+}
+.hat-untermenue:hover > .untermenue,
+.hat-untermenue:focus-within > .untermenue {
+  display: block;
+}
+.hauptnav .untermenue a {
+  display: block;
+  padding: 0.45rem 1rem;
+  border-bottom: 0;
+}
+.hauptnav .untermenue a:hover {
+  background: var(--blau-hell);
+}
+
+@media (max-width: 54rem) {
+  /* Auf dem Smartphone stehen die Untermenüs eingerückt direkt unter dem Hauptpunkt */
+  .untermenue {
+    display: block;
+    position: static;
+    min-width: 0;
+    max-height: none;
+    padding: 0 0 0 1rem;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+  .hauptnav .untermenue a {
+    padding: 0.55rem 0;
+    border-bottom: 1px solid var(--linie);
+    font-size: 0.9rem;
+  }
+}
+
+/* ---------- Blog: Kategorien und Archiv ---------- */
+.beitragsnav {
+  display: grid;
+  gap: 0.25rem;
+  margin-bottom: 1.5rem;
+}
+.beitragsnav .subnav {
+  margin: 0 0 0.5rem;
+}
+.beitragsnav .meta {
+  margin: 0 0 0.35rem;
+}
+
+/* Bilder mit Unterschrift (in Seitentexten als <figure class="bild"> eingefügt) */
+figure.bild { margin: 1.5rem 0; max-width: 22rem; }
+figure.bild.rechts { float: right; margin: 0.3rem 0 1rem 1.5rem; }
+figure.bild img { display: block; width: 100%; height: auto; }
+figure.bild figcaption { font-size: 0.85rem; color: var(--grau, #555); margin-top: 0.4rem; line-height: 1.4; }
+@media (max-width: 44rem) { figure.bild.rechts { float: none; margin: 1.2rem 0; } }
+
+/* Bildergalerie (Galicien) */
+.galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.galerie figure { margin: 0; }
+.galerie img { width: 100%; height: 12rem; object-fit: cover; display: block; }
+.galerie figcaption { font-size: 0.85rem; margin-top: 0.3rem; }
+.bildnachweis { font-size: 0.85rem; }
+
+.seitenmarke { font-size: 0.8rem; color: #666; margin: 1.5rem 0 0.3rem; }

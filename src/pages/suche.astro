@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout titel="Suche" beschreibung="Volltextsuche auf rosaliadecastro.de" indexieren={false}>
+  <link slot="head" rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+
+  <div class="seite inhalt">
+    <header class="seitenkopf">
+      <p class="oberzeile">Suche</p>
+      <h1>Volltextsuche</h1>
+      <p>Die Suche läuft vollständig in Ihrem Browser. Es werden keine Suchbegriffe an einen Server übermittelt.</p>
+    </header>
+
+    <div id="suche"></div>
+
+    <p id="suche-hinweis" class="kasten" hidden>
+      Der Suchindex ist noch nicht vorhanden. Er wird beim Befehl <code>npm run build</code> erzeugt.
+      Zum Ausprobieren: <code>npm run build</code> und danach <code>npm run preview</code>.
+    </p>
+  </div>
+
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (window.PagefindUI) {
+        new PagefindUI({ element: '#suche', showImages: false, showSubResults: true, resetStyles: false });
+      } else {
+        document.getElementById('suche-hinweis').hidden = false;
+      }
+    });
+  </script>
+</BaseLayout>

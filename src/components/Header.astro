@@ -1,0 +1,69 @@
+---
+import { getCollection } from 'astro:content';
+import { NAVIGATION, ZUSATZLINKS } from '../data/site';
+import type { Link } from '../data/site';
+import { sortiereWerke } from '../data/hilfen';
+
+const pfad = Astro.url.pathname;
+
+// Untermenü "Werke" wird automatisch aus den Werk-Dateien erzeugt (chronologisch)
+const werkLinks: Link[] = sortiereWerke(await getCollection('werke')).map((w) => ({
+  text: `${w.data.jahr} ${w.data.titel}`,
+  href: `/werke/${w.id}/`,
+}));
+
+const menue = NAVIGATION.map((p) => ({
+  ...p,
+  kinder: p.auto === 'werke' ? werkLinks : p.kinder,
+}));
+
+const istAktiv = (p: { href: string; bereich?: string }) => {
+  const b = p.bereich ?? p.href;
+  return b === '/' ? pfad === '/' : pfad.startsWith(b);
+};
+---
+
+<header class="kopf">
+  <div class="seite kopf-innen">
+    <a class="kopf-titel" href="/" aria-label="Rosalía de Castro – zur Startseite">
+      <span class="kopf-name">Rosalía de Castro</span>
+      <span class="kopf-zusatz">Galicische Dichterin · 1837–1885</span>
+    </a>
+
+    <button class="menue-knopf" type="button" aria-expanded="false" aria-controls="hauptnavigation">Menü</button>
+
+    <nav id="hauptnavigation" class="hauptnav" aria-label="Hauptnavigation">
+      <ul>
+        {
+          menue.map((p) => (
+            <li class={p.kinder && p.kinder.length > 0 ? 'hat-untermenue' : undefined}>
+              <a href={p.href} aria-current={istAktiv(p) ? 'page' : undefined}>
+                {p.text}
+              </a>
+              {p.kinder && p.kinder.length > 0 && (
+                <ul class="untermenue">
+                  {p.kinder.map((k) => (
+                    <li>
+                      <a href={k.href} aria-current={pfad === k.href ? 'page' : undefined}>
+                        {k.text}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </li>
+          ))
+        }
+        {
+          ZUSATZLINKS.map((z) => (
+            <li>
+              <a href={z.href} aria-current={pfad.startsWith(z.href) ? 'page' : undefined}>
+                {z.text}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </div>
+</header>

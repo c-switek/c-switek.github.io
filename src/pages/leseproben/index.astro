@@ -1,0 +1,34 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const leseproben = (await getCollection('leseproben')).sort((a, b) =>
+  a.data.titel.localeCompare(b.data.titel, 'de'),
+);
+const werke = await getCollection('werke');
+const werkTitel = (id?: string) => werke.find((w) => w.id === id)?.data.titel;
+---
+
+<BaseLayout
+  titel="Leseproben"
+  beschreibung="Zweisprachige Leseproben aus dem Werk Rosalía de Castros: links das galicische oder spanische Original, rechts die deutsche Übersetzung."
+>
+  <div class="seite inhalt">
+    <header class="seitenkopf">
+      <p class="oberzeile">Leseproben</p>
+      <h1>Zweisprachige Leseproben</h1>
+      <p>Links das Original, rechts die deutsche Übersetzung.</p>
+    </header>
+
+    <ul class="beitragsliste">
+      {
+        leseproben.map((l) => (
+          <li>
+            <h3><a href={`/leseproben/${l.id}/`}>{l.data.titel}</a></h3>
+            {l.data.werk && <span class="meta">Aus: {werkTitel(l.data.werk.id)}</span>}
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</BaseLayout>

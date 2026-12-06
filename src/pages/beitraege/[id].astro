@@ -1,0 +1,41 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../data/site';
+import { formatDatum, istEmail, kategorieSlug, sortiereBeitraege } from '../../data/hilfen';
+
+export async function getStaticPaths() {
+  const beitraege = sortiereBeitraege(await getCollection('beitraege'));
+  return beitraege.map((beitrag) => ({ params: { id: beitrag.id }, props: { beitrag } }));
+}
+
+const { beitrag } = Astro.props;
+const d = beitrag.data;
+const { Content } = await render(beitrag);
+---
+
+<BaseLayout titel={d.titel} beschreibung={d.zusammenfassung} typ="article" datum={d.datum}>
+  <div class="seite inhalt">
+    <article>
+      <header class="seitenkopf">
+        <p class="oberzeile">
+          <a href="/beitraege/">Beiträge</a> ·
+          <a href={`/beitraege/kategorie/${kategorieSlug(d.kategorie)}/`}>{d.kategorie}</a>
+        </p>
+        <h1>{d.titel}</h1>
+        <p><time datetime={d.datum.toISOString().slice(0, 10)}>{formatDatum(d.datum)}</time></p>
+      </header>
+      <div class="prosa">
+        <Content />
+      </div>
+      {
+        istEmail(SITE.email) && (
+          <p class="kasten">
+            Anmerkungen, Hinweise oder Ergänzungen zu diesem Beitrag?
+            Schreiben Sie mir gern: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+          </p>
+        )
+      }
+    </article>
+  </div>
+</BaseLayout>

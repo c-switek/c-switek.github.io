@@ -1,0 +1,32 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { formatDatum, kategorieSlug } from '../data/hilfen';
+
+interface Props {
+  beitraege: CollectionEntry<'beitraege'>[];
+}
+
+const { beitraege } = Astro.props;
+---
+
+{
+  beitraege.length > 0 ? (
+    <ul class="beitragsliste">
+      {beitraege.map((b) => (
+        <li>
+          <time datetime={b.data.datum.toISOString().slice(0, 10)}>{formatDatum(b.data.datum)}</time>
+          <span class="meta">
+            {' · '}
+            <a href={`/beitraege/kategorie/${kategorieSlug(b.data.kategorie)}/`}>{b.data.kategorie}</a>
+          </span>
+          <h3>
+            <a href={`/beitraege/${b.id}/`}>{b.data.titel}</a>
+          </h3>
+          {b.data.zusammenfassung && <p>{b.data.zusammenfassung}</p>}
+        </li>
+      ))}
+    </ul>
+  ) : (
+    <p>Hier gibt es noch keine Beiträge.</p>
+  )
+}

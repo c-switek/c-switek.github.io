@@ -1,0 +1,68 @@
+---
+/**
+ * Zweisprachige Synopse: links das Original, rechts die deutsche Übersetzung.
+ * Strophen bzw. Absätze werden durch eine Leerzeile getrennt und Zeile für Zeile
+ * nebeneinander gesetzt. Auf dem Smartphone stehen beide Fassungen untereinander.
+ *
+ * Verwendung (in einer .astro-Seite):
+ *   <Synopse original={originalText} uebersetzung={uebersetzungText} originalSprache="gl" />
+ */
+interface Props {
+  original: string;
+  uebersetzung: string;
+  originalSprache?: 'gl' | 'es';
+  uebersetzer?: string;
+  quelle?: string;
+}
+
+const { original, uebersetzung, originalSprache = 'gl', uebersetzer, quelle } = Astro.props;
+
+const SPRACHNAMEN = { gl: 'Galicisch', es: 'Spanisch' } as const;
+
+// Text in Blöcke (getrennt durch Leerzeilen) und diese in Zeilen zerlegen
+const zerlegen = (text: string): string[][] =>
+  text
+    .trim()
+    .split(/\r?\n\s*\r?\n/)
+    .map((block) => block.split(/\r?\n/).map((z) => z.trimEnd()))
+    .filter((block) => block.some((z) => z.trim() !== ''));
+
+const links = zerlegen(original);
+const rechts = zerlegen(uebersetzung);
+const anzahl = Math.max(links.length, rechts.length);
+const zeilen = Array.from({ length: anzahl }, (_, i) => ({
+  o: links[i] ?? [],
+  u: rechts[i] ?? [],
+}));
+---
+
+<figure class="synopse">
+  <div class="synopse-kopf" aria-hidden="true">
+    <span>{SPRACHNAMEN[originalSprache]} (Original)</span>
+    <span class="uebers">Deutsch</span>
+  </div>
+  {
+    zeilen.map((paar) => (
+      <div class="synopse-zeile">
+        <div class="zelle" lang={originalSprache} data-label={`${SPRACHNAMEN[originalSprache]} (Original)`}>
+          {paar.o.map((z) => (
+            <span class="zeile">{z}</span>
+          ))}
+        </div>
+        <div class="zelle uebers" lang="de" data-label="Deutsch">
+          {paar.u.map((z) => (
+            <span class="zeile">{z}</span>
+          ))}
+        </div>
+      </div>
+    ))
+  }
+  {
+    (uebersetzer || quelle) && (
+      <figcaption class="synopse-nachweis">
+        {quelle && <span>Textgrundlage: {quelle}. </span>}
+        {uebersetzer && <span>Deutsche Übersetzung: {uebersetzer}.</span>}
+      </figcaption>
+    )
+  }
+</figure>

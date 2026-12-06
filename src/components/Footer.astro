@@ -1,0 +1,26 @@
+---
+import { PFLICHTSEITEN, SITE } from '../data/site';
+
+const jahr = new Date().getFullYear();
+---
+
+<footer class="fuss">
+  <div class="seite fuss-innen">
+    <p class="fuss-hinweis">
+      Diese Seite ist werbefrei, setzt keine Cookies und verwendet weder Tracking noch externe Dienste.
+    </p>
+    <nav aria-label="Rechtliche Hinweise">
+      <ul class="fuss-liste">
+        {
+          PFLICHTSEITEN.map((p) => (
+            <li>
+              <a href={p.href}>{p.text}</a>
+            </li>
+          ))
+        }
+        <li><a href="/rss.xml">RSS-Feed</a></li>
+      </ul>
+    </nav>
+    <p class="fuss-copy">© {jahr} {SITE.autor}</p>
+  </div>
+</footer>

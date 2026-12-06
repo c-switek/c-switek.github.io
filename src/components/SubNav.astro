@@ -1,0 +1,26 @@
+---
+// Zeigt auf Seiten eines Bereichs (z. B. "Rezeption") die Unterpunkte als Schaltflächen.
+// Die Unterpunkte kommen aus dem Menü in src/data/site.ts.
+import { NAVIGATION } from '../data/site';
+
+const pfad = Astro.url.pathname;
+const bereich = NAVIGATION.find(
+  (p) => !p.auto && p.kinder && p.kinder.length > 0 && pfad.startsWith(p.bereich ?? p.href),
+);
+---
+
+{
+  bereich && bereich.kinder && (
+    <nav class="subnav" aria-label={bereich.text}>
+      <ul>
+        {bereich.kinder.map((k) => (
+          <li>
+            <a href={k.href} aria-current={pfad === k.href ? 'page' : undefined}>
+              {k.text}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}

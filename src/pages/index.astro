@@ -1,0 +1,124 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BeitragsListe from '../components/BeitragsListe.astro';
+import { SITE } from '../data/site';
+import { istEmail, sortiereBeitraege, sortiereWerke } from '../data/hilfen';
+
+const werke = sortiereWerke(await getCollection('werke'));
+// Auf der Startseite: Ihre eigenen Übersetzungen (Werk-Datei: uebersetzung → eigene: true)
+const eigene = werke.filter((w) => w.data.uebersetzung.eigene && w.data.uebersetzung.status === 'vorhanden');
+const beitraege = sortiereBeitraege(await getCollection('beitraege')).slice(0, 4);
+---
+
+<BaseLayout>
+  <section class="hero">
+    <div class="seite">
+      <p class="oberzeile">1837–1885</p>
+      <h1>Rosalía auf Deutsch</h1>
+      <p class="unterzeile">
+        Leben und Werk der galicischen Dichterin Rosalía de Castro, ihre Rezeption im deutschsprachigen
+        Raum und eine Werkausgabe in deutscher Übersetzung.
+      </p>
+    </div>
+  </section>
+
+  <section class="abschnitt">
+    <div class="seite zweispaltig">
+      <div class="lesetext">
+        <h2>Willkommen</h2>
+        <p>
+          Willkommen auf meiner Internetpräsenz rosaliadecastro.de!
+        </p>
+        <p>
+          Rosalía de Castro ist eine der faszinierendsten Gestalten der spanischen Literaturgeschichte, die auch im
+          deutschsprachigen Raum eine immer größere Bedeutung erlangt. So kann erfreulicherweise festgestellt werden,
+          dass es häufig die <a href="http://www.trasgu.romanica.de/rosalia/rosalia1.html">Pilger</a> auf dem
+          <a href="http://www.jakobus-wege.de/html/castro.html">Jakobsweg</a> sind, welche auf ihrer Reise nach Santiago de
+          Compostela auch der galicischen Nationalautorin begegnen und dann gern über diese großartige Dichterin
+          schreiben, die es hierzulande noch viel mehr zu entdecken gilt.
+        </p>
+        <p>
+          Rosalía de Castros Leben und Werk sollte im deutschen Sprachraum tatsächlich noch viel prominenter sein.
+          Diese Seite soll die Gelegenheit dazu bieten, sich über Rosalía de Castro näher zu informieren. Die Besucher
+          können hier aber nicht nur Rosalías Gedichte und Romane kennen lernen. Sie erhalten auch einen Überblick über
+          die deutschsprachige Rosalía-Literatur sowie biografische Angaben zu Rosalía de Castro auf Deutsch. Ein
+          besonderes Augenmerk wird natürlich auf die deutschen Übersetzungen gelegt, von denen es mittlerweile immer
+          mehr gibt.
+        </p>
+        <p>
+          Literatur lebt nur, wenn sie auch gelesen und über sie geredet oder geschrieben wird.
+        </p>
+        <p>
+          Zur ersten inhaltlichen Orientierung liste ich unter dem Menüpunkt
+          <a href="/rezeption/">Rezeption</a> deutschsprachige Publikationen auf und gebe, immer wenn es möglich ist
+          bzw. mir gestattet wurde, eine Leseprobe oder das Inhaltsverzeichnis des Titels an. Das soll den Besucherinnen
+          und Besuchern ermöglichen, sich direkt auf einen Aspekt der Literaturkritik oder der biographischen
+          Forschung bzw. auf ein bestimmtes Gedicht oder eine Textstelle in einem Roman zu beziehen. Einen weiteren
+          deutschsprachigen Überblick zu Leben und Werk von Rosalía de Castro und einige bibliographische Angaben findet
+          man auch auf <a href="https://de.wikipedia.org/wiki/Rosal%C3%ADa_de_Castro">Wikipedia</a>.
+        </p>
+        <p>Ich freue mich auf eine anregende Diskussion!</p>
+        <p>
+          <a href="/biografie/">Biografie</a> ·
+          <a href="/werke/">Alle Werke</a> ·
+          <a href="/leseproben/">Zweisprachige Leseproben</a> ·
+          <a href="/rezeption/">Rezeption</a>
+        </p>
+      </div>
+      <div>
+        <div class="kasten">
+          <p><strong>Werkausgabe in deutscher Übersetzung</strong></p>
+          <p>
+            Ich selbst habe bereits ihren ersten Roman, zwei Gedichtsammlungen und einige kurze Texte übersetzt.
+            Eine 2. Auflage der „Frühen Dichtungen“ ist in Vorbereitung.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {
+    eigene.length > 0 && (
+      <section class="abschnitt">
+        <div class="seite">
+          <h2>Meine Übersetzungen</h2>
+          <ul class="karten">
+            {eigene.map((w) => (
+              <li class="karte">
+                <span class="jahr">{w.data.jahr}</span>
+                <h3>
+                  <a href={`/werke/${w.id}/`}>{w.data.titel}</a>
+                </h3>
+                <p><em>{w.data.originaltitel}</em></p>
+                {w.data.uebersetzung.band && <p class="meta">{w.data.uebersetzung.band}</p>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="abschnitt">
+    <div class="seite">
+      <h2>Aktuelle Beiträge</h2>
+      <BeitragsListe beitraege={beitraege} />
+      <p><a href="/beitraege/">Alle Beiträge, Kategorien und Archiv</a></p>
+    </div>
+  </section>
+
+  {
+    istEmail(SITE.email) && (
+      <section class="abschnitt">
+        <div class="seite lesetext">
+          <h2>Kontakt</h2>
+          <p>
+            Fragen, Hinweise oder eigene Beiträge zu Rosalía de Castro sind willkommen:
+            <a href={`mailto:${SITE.email}`}>{SITE.email}</a>
+          </p>
+        </div>
+      </section>
+    )
+  }
+</BaseLayout>

@@ -1,0 +1,29 @@
+---
+import { SITE } from '../data/site';
+
+interface Props {
+  titel?: string;
+  beschreibung?: string;
+  typ?: 'website' | 'article';
+  bild?: string | null;
+  datum?: Date;
+}
+
+const { titel, beschreibung = SITE.beschreibung, typ = 'website', bild = SITE.ogBild, datum } = Astro.props;
+
+const vollerTitel = titel ? `${titel} – ${SITE.name}` : `${SITE.name} – ${SITE.untertitel}`;
+const kanonisch = new URL(Astro.url.pathname, SITE.url).href;
+const bildUrl = bild ? new URL(bild, SITE.url).href : null;
+---
+
+<title>{vollerTitel}</title>
+<meta name="description" content={beschreibung} />
+<link rel="canonical" href={kanonisch} />
+<meta property="og:site_name" content={SITE.name} />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:type" content={typ} />
+<meta property="og:title" content={titel ?? SITE.name} />
+<meta property="og:description" content={beschreibung} />
+<meta property="og:url" content={kanonisch} />
+{bildUrl && <meta property="og:image" content={bildUrl} />}
+{datum && <meta property="article:published_time" content={datum.toISOString()} />}

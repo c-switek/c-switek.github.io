@@ -1,0 +1,30 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { STATUS_TEXT, jahrText } from '../data/hilfen';
+
+interface Props {
+  werk: CollectionEntry<'werke'>;
+}
+
+const { werk } = Astro.props;
+const d = werk.data;
+---
+
+<li
+  class="werk"
+  data-gattung={d.gattung}
+  data-sprache={d.sprache}
+  data-jahr={d.jahr}
+  data-uebersetzt={d.uebersetzung.status === 'vorhanden' ? 'ja' : 'nein'}
+>
+  <span class="werk-jahr">{jahrText(d)}</span>
+  <div class="werk-text">
+    <h3 class="werk-titel"><a href={`/werke/${werk.id}/`}>{d.titel}</a></h3>
+    <p class="werk-original"><em>{d.originaltitel}</em></p>
+    <p class="werk-meta">
+      <span class="marke">{d.gattung}</span>
+      <span class="marke">{d.sprache}</span>
+      <span class={`marke status-${d.uebersetzung.status}`}>{STATUS_TEXT[d.uebersetzung.status]}</span>
+    </p>
+  </div>
+</li>
