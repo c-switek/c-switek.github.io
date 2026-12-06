@@ -827,3 +827,49 @@ figure.bild figcaption { font-size: 0.85rem; color: var(--grau, #555); margin-to
 .bildnachweis { font-size: 0.85rem; }
 
 .seitenmarke { font-size: 0.8rem; color: #666; margin: 1.5rem 0 0.3rem; }
+
+/* Collage als Hintergrund der Seitenköpfe (rechts, nach links ins Papierweiß ausgeblendet) */
+.hero,
+.seitenkopf {
+  position: relative;
+  isolation: isolate;
+}
+.hero::before,
+.seitenkopf::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(90deg, var(--papier) 0%, var(--papier) 32%, rgba(251, 250, 245, 0.55) 60%, rgba(251, 250, 245, 0) 100%),
+    url('/images/kopf-collage.jpg');
+  background-size: 100% 100%, auto 100%;
+  background-position: center, right center;
+  background-repeat: no-repeat;
+}
+/* Startseite: Collage nur in der rechten Hälfte, damit der Titel lesbar bleibt */
+.hero::before {
+  left: auto;
+  width: 62%;
+  background-image:
+    linear-gradient(90deg, var(--papier) 0%, rgba(251, 250, 245, 0.7) 28%, rgba(251, 250, 245, 0) 62%, rgba(251, 250, 245, 0) 86%, var(--papier) 100%),
+    url('/images/kopf-collage.jpg');
+  background-position: center, center;
+}
+@media (max-width: 40rem) {
+  .hero::before,
+  .seitenkopf::before {
+    background-image:
+      linear-gradient(90deg, var(--papier) 0%, rgba(251, 250, 245, 0.75) 100%),
+      url('/images/kopf-collage.jpg');
+  }
+  .hero::before {
+    width: 100%;
+  }
+}
+@media print {
+  .hero::before,
+  .seitenkopf::before {
+    display: none;
+  }
+}

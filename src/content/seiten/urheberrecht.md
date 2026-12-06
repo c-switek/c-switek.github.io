@@ -34,6 +34,7 @@ Die Bildnachweise stehen jeweils in der Bildunterschrift. Im Einzelnen:
 - **Fotografien aus Galicien** (u. a. Kathedrale von Santiago, Landschaftsaufnahmen, Galerie auf der Seite „Galicien“): mit freundlicher Genehmigung von Santiago Pazos Ramos ©. Eine Weiterverwendung ist nicht gestattet.
 - **Porträts Rosalía de Castros und weitere Archivbilder** der Real Academia Galega: „Real Academia Galega. Arquivo.“ Die Nutzung ist von der Real Academia Galega ausschließlich für diese Website gestattet.
 - **Historische Aufnahmen und Zeichnungen** (z. B. Zeichnung von Antonio Portela Paradela, Fotografien von Luis Sellier): gemeinfrei, Quelle jeweils Wikimedia Commons bzw. in der Bildunterschrift genannt.
+- **Collage im Seitenkopf:** zusammengestellt aus den oben genannten Porträts und Archivbildern sowie dem Gemälde von Modesto Brocos Gómez (1880, gemeinfrei, Wikimedia Commons) und Landschaftsfotos von Santiago Pazos Ramos ©.
 - **Texte aus Briesemeisters Darstellung** (Dietrich Briesemeister): Veröffentlichung von Auszügen mit freundlicher Genehmigung des Autors.
 
 *Hinweis zu diesem Entwurf: Dieser Text ist ein Muster und keine Rechtsberatung. Bitte im Zweifel
