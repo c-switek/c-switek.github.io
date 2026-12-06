@@ -1,0 +1,215 @@
+# ============================================================================
+# Pages CMS – Redaktionsformulare für rosaliadecastro.de
+# Diese Datei bestimmt, was Sie unter https://app.pagescms.org bearbeiten können.
+# Die Namen der Felder (name:) müssen genau den Feldern in den Textdateien entsprechen.
+# ============================================================================
+
+# Hochgeladene Bilder landen in public/images und werden mit /images/… eingebunden
+media:
+  input: public/images
+  output: /images
+
+content:
+  # --------------------------------------------------------------------------
+  - name: beitraege
+    label: Beiträge (Blog)
+    type: collection
+    path: src/content/beitraege
+    format: yaml-frontmatter
+    filename:
+      template: "{year}-{month}-{day}-{primary}.md"
+      field: create
+    view:
+      primary: titel
+      fields: [datum, kategorie, entwurf]
+      sort: datum
+      order: desc
+    fields:
+      - name: titel
+        label: Titel
+        type: string
+        required: true
+      - name: datum
+        label: Datum
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: kategorie
+        label: Kategorie
+        type: select
+        required: true
+        options:
+          # Muss mit KATEGORIEN in src/data/site.ts übereinstimmen
+          values:
+            - Allgemein
+            - Rosalía in deutschsprachiger Übersetzung
+            - Rezensionen
+      - name: zusammenfassung
+        label: Kurzfassung (erscheint in Listen und Link-Vorschauen)
+        type: text
+      - name: entwurf
+        label: Entwurf (wenn angehakt, wird der Beitrag noch nicht angezeigt)
+        type: boolean
+      - name: body
+        label: Text
+        type: rich-text
+        options:
+          format: markdown
+
+  # --------------------------------------------------------------------------
+  - name: seiten
+    label: Seiten (Biografie, Rezeption, Impressum …)
+    type: collection
+    path: src/content/seiten
+    format: yaml-frontmatter
+    subfolders: true
+    view:
+      primary: titel
+      fields: [rubrik]
+    fields:
+      - name: titel
+        label: Titel
+        type: string
+        required: true
+      - name: rubrik
+        label: Rubrik (kleine Zeile über der Überschrift)
+        type: string
+      - name: untertitel
+        label: Untertitel
+        type: string
+      - name: beschreibung
+        label: Beschreibung für Suchmaschinen und Link-Vorschauen
+        type: text
+      - name: indexieren
+        label: In die Suche aufnehmen
+        type: boolean
+      - name: body
+        label: Text
+        type: rich-text
+        options:
+          format: markdown
+
+  # --------------------------------------------------------------------------
+  - name: werke
+    label: Werke
+    type: collection
+    path: src/content/werke
+    format: yaml-frontmatter
+    view:
+      primary: titel
+      fields: [jahr, gattung]
+      sort: jahr
+      order: asc
+    fields:
+      - name: titel
+        label: Deutscher Titel
+        type: string
+        required: true
+      - name: originaltitel
+        label: Originaltitel
+        type: string
+        required: true
+      - name: jahr
+        label: Erscheinungsjahr
+        type: number
+        required: true
+      - name: jahrBis
+        label: Bis Jahr (nur bei Zeiträumen, sonst leer lassen)
+        type: number
+      - name: gattung
+        label: Gattung
+        type: select
+        required: true
+        options:
+          values: [Gedichte, Roman, Erzählung, Prosa, Essay]
+      - name: sprache
+        label: Sprache des Originals
+        type: select
+        required: true
+        options:
+          values: [Galicisch, Spanisch]
+      - name: kurzbeschreibung
+        label: Kurzbeschreibung
+        type: text
+      - name: uebersetzung
+        label: Deutsche Übersetzung
+        type: object
+        fields:
+          - name: status
+            label: Status
+            type: select
+            options:
+              values:
+                - name: vorhanden
+                  label: Übersetzung vorhanden
+                - name: in-arbeit
+                  label: In Arbeit
+                - name: geplant
+                  label: Geplant
+                - name: offen
+                  label: Noch offen
+          - name: eigene
+            label: Eigene Übersetzung (erscheint auf der Startseite)
+            type: boolean
+          - name: uebersetzer
+            label: Übersetzer/in (nur bei fremden Übersetzungen)
+            type: string
+          - name: titel
+            label: Titel der deutschen Ausgabe (falls abweichend)
+            type: string
+          - name: band
+            label: Band der Werkausgabe
+            type: string
+          - name: verlag
+            label: Verlag
+            type: string
+          - name: jahr
+            label: Erscheinungsjahr der Übersetzung
+            type: number
+          - name: isbn
+            label: ISBN
+            type: string
+          - name: hinweis
+            label: Hinweis (z. B. „2. Auflage in Vorbereitung“)
+            type: string
+      - name: body
+        label: Einführender Text zum Werk
+        type: rich-text
+        options:
+          format: markdown
+
+  # --------------------------------------------------------------------------
+  - name: leseproben
+    label: Leseproben (zweisprachig)
+    type: collection
+    path: src/content/leseproben
+    format: yaml-frontmatter
+    view:
+      primary: titel
+    fields:
+      - name: titel
+        label: Titel
+        type: string
+        required: true
+      - name: werk
+        label: Werk (Dateiname ohne .md, z. B. 1863-galicische-lieder; sonst leer lassen)
+        type: string
+      - name: originalSprache
+        label: Sprache des Originals
+        type: select
+        options:
+          values:
+            - name: gl
+              label: Galicisch
+            - name: es
+              label: Spanisch
+      - name: uebersetzer
+        label: Übersetzer/in
+        type: string
+      - name: quelle
+        label: Textgrundlage des Originals
+        type: string
+      - name: body
+        label: "Text: oben das Original, dann eine Zeile mit %%%, darunter die Übersetzung. Strophen/Absätze durch Leerzeile trennen."
+        type: text
