@@ -1,30 +1,36 @@
 ---
-titel: "Impressum"
-rubrik: "Rechtliches"
-beschreibung: "Impressum von rosaliadecastro.de"
+titel: Impressum
+rubrik: Rechtliches
+beschreibung: Impressum von rosaliadecastro.de
 indexieren: false
 ---
-
 ## Angaben gemäß § 5 DDG
 
-[Vor- und Nachname]  
-[Straße und Hausnummer]  
-[Postleitzahl und Ort]  
+Christian Switek  
+Spiegelberg 8  
+31020 Salzhemmendorf  
 Deutschland
 
 ## Kontakt
 
-E-Mail: c.switek@googlemail.com  
-[Telefon – freiwillig, aber es muss neben der E-Mail eine zweite schnelle Kontaktmöglichkeit bestehen]
+E-Mail: [c.switek@googlemail.com](mailto:c.switek@googlemail.com)
 
 ## Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV
 
-[Vor- und Nachname, Anschrift wie oben]
+Christian Switek  
+Spiegelberg 8  
+31020 Salzhemmendorf  
+Deutschland
 
 ## Haftung für Links
 
 Diese Seite enthält Links zu externen Websites. Auf deren Inhalte haben wir keinen Einfluss; für sie ist
 stets der jeweilige Anbieter verantwortlich. Zum Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar.
 
-*Hinweis zu diesem Entwurf: Bitte alle Angaben in eckigen Klammern ersetzen und den Text bei Unsicherheit
-rechtlich prüfen lassen. Dieser Text ist ein Muster und keine Rechtsberatung.*
+## Haftung für Inhalte
+
+Die Inhalte dieser Website werden mit Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität kann jedoch keine Gewähr übernommen werden. Namentlich gekennzeichnete Beiträge geben die Meinung der jeweiligen Autorin oder des jeweiligen Autors wieder.
+
+## Keine Werbung per E-Mail
+
+Die im Impressum veröffentlichten Kontaktdaten dürfen nicht für Werbung oder unverlangt zugesandte Informationen verwendet werden. Der Verwendung dieser Daten zu Werbezwecken wird ausdrücklich widersprochen.
