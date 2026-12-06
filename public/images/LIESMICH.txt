@@ -1,0 +1,7 @@
+In diesen Ordner kommen Ihre Bilder.
+
+Empfohlen:
+  rosalia.jpg        Porträt (z. B. die gemeinfreie Aufnahme von Luis Sellier, Wikimedia Commons)
+  og-standard.jpg    Vorschaubild für Link-Vorschauen (1200 x 630 Pixel)
+
+Wie Sie ein Bild in einen Text einbauen, steht in der Datei README.md (Abschnitt "Bilder").
