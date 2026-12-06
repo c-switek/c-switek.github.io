@@ -24,17 +24,7 @@ GitHub technisch notwendige Verbindungsdaten, insbesondere Ihre IP-Adresse, Datu
 die abgerufene Adresse sowie Browser- und Systeminformationen (Server-Logfiles). Wir haben auf diese
 Daten keinen Zugriff.
 
-Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und
-effizienten Bereitstellung der Website). Eine Übermittlung in die USA ist nicht auszuschließen.
-Weitere Informationen finden Sie in der Datenschutzerklärung von GitHub
-(docs.github.com, „GitHub General Privacy Statement“).
-
-
-EU-US Data Privacy Framework (DPF). GitHub, Inc. ist unter dem EU-U.S. Data Privacy Framework, der UK-Erweiterung sowie dem Swiss-U.S. DPF zertifiziert. Laut dem offiziellen DPF-Registereintrag von GitHub ist diese Zertifizierung aktiv (nächste Rezertifizierung fällig am 03.08.2027) und deckt Nicht-HR-Daten ab.
-
-Standardvertragsklauseln (SCCs). Für den Fall, dass das DPF nicht greift oder wegfallen sollte, integriert GitHub in seine DPA die EU-Standardvertragsklauseln (Durchführungsbeschluss (EU) 2021/914) als vertragliche Rückfalloption für Übermittlungen aus dem EWR, Großbritannien und der Schweiz.
-
-Zusatzgarantien bei Behördenanfragen. Im Anhang zur DPA (Additional Safeguards Addendum) verpflichtet sich GitHub, Kundendaten nicht ohne rechtliche Verpflichtung an Strafverfolgungs- oder Sicherheitsbehörden herauszugeben und Anfragen rechtlich zu prüfen sowie anzufechten, sofern sie nicht den gesetzlichen Anforderungen entsprechen.
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und effizienten Bereitstellung der Website). Eine Übermittlung von Daten in die USA ist nicht auszuschließen. Nach eigenen Angaben ist GitHub unter dem EU-U.S. Data Privacy Framework zertifiziert; außerdem stützt sich GitHub bei Übermittlungen in der Regel auf die Standardvertragsklauseln der EU-Kommission. Näheres finden Sie in der Datenschutzerklärung von GitHub („GitHub General Privacy Statement“, docs.github.com).
 
 
 ## 4. Domain und DNS
@@ -58,8 +48,7 @@ jeweiligen Anbieters.
 
 Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17),
 Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21).
-Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren,
-z. B. bei der für Ihren Wohnort zuständigen Landesdatenschutzbehörde.
+Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren.
 
 Für diese Website zuständig ist:
 
