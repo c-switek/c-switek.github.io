@@ -1,14 +1,48 @@
 ---
-titel: "Die Schriftstellerinnen. Brief an Eduarda"
+titel: "Blaustrümpfe. Brief an Eduarda"
 originaltitel: "Las literatas. Carta a Eduarda"
 jahr: 1865
 gattung: "Essay"
 sprache: "Spanisch"
 uebersetzung:
-  status: "offen"
+  status: "vorhanden"
+  eigene: true
+  band: "Werke V: Kurzprosa und Lyrik (1863–1865)"
+  verlag: "Edition Switek / tredition"
+  jahr: 2026
+  isbn: "978-3-384-87288-3"
 ---
 
-*Die Schriftstellerinnen. Brief an Eduarda* (sp.: *Las literatas. Carta a Eduarda*) wurde 1865 zusammen mit *Der Mann aus Cádiz* (sp.: *El cadiceño*) und dem Gedicht *Poesía* vom Verlag Soto Freire (Lugo) im *Galicien-Almanach* veröffentlicht.
+*Blaustrümpfe. Brief an Eduarda* (sp.: *Las literatas. Carta a Eduarda*) wurde 1865 zusammen mit *Der Mann aus Cádiz* (sp.: *El cadiceño*) und dem Gedicht *Poesía* vom Verlag Soto Freire (Lugo) im *Galicien-Almanach* veröffentlicht.
 
-*Anmerkung: Der Titel „Las literatas“ soll künftig mit „Blaustrümpfe“ übersetzt werden.*
+Die Autorin veröffentlichte den Brief mit einer Anmerkung, in der sie erklärt, sie habe bei einem Spaziergang am Stadtrand eine Aktentasche mit diesem Schreiben gefunden und angesichts der Analogie zwischen der Autorin und Nicanora beschlossen, den Brief zu publizieren. Vermutlich wählte sie diese distanzierende narrative Lösung, um Kontroversen zu vermeiden, da sie das verteidigte, was in ihrer Zeit als das Ungeheuerlichste galt, was eine Frau werden konnte: Schriftstellerin. Zudem verstärkt die Wahl des epistolaren Genres die realistische Wirkung, da es für wohlhabende, gebildete Frauen üblich war, sich gegenseitig Briefe zu schreiben, um Wissen, Sorgen und literarische Gedanken auszutauschen.
 
+Die erste ausführliche Einzelanalyse von Las literatas — Carta a Eduarda stammt von Carmen Blanco (1985). Blanco betont, dass die Problematik der Frau zwar das gesamte Werk Rosalía de Castros durchzieht, in Die Blaustrümpfe jedoch erstmals konzentriert und explizit auf die Figur der schreibenden Frau bezogen wird (Blanco 1985a: 13). Der Text analysiere die soziale Lage der Schriftstellerin, indem er das Geflecht von Vorurteilen offenlege, durch das die literarische Tätigkeit von Frauen systematisch behindert werde. Blanco zieht dabei Vergleiche zu Virginia Woolfs späterem Essay A Room of One’s Own (1929), da beide Texte die materiellen, sozialen und psychologischen Bedingungen weiblichen Schreibens untersuchten (Blanco 1985a: 13).
+
+Im Abschnitt Una crítica tímida pero radical (dt.: Eine ängstliche, aber radikale Kritik) beschreibt Blanco den Grundton des Essays als zurückhaltend, aber tiefgreifend kritisch, unter Einsatz stilistischer Mittel, die sie als Ausdruck von Marginalität und Femininität interpretiert: Ironie, Ambiguität und das Spiel mit Widersprüchen (Blanco 1985a: 13-14). Diese indirekte Strategie ermögliche es Rosalía, gesellschaftliche Normen infrage zu stellen, ohne offen polemisch zu wirken.
+
+Ein zentrales Argument Blancos betrifft die Ablehnung der öffentlichen Dimension weiblichen Schreibens: Problematisch sei nicht das Schreiben selbst, sondern dessen Veröffentlichung, also der Moment, in dem eine Frau öffentlich sichtbar werde und symbolisch den privaten Raum verlasse (Blanco 1985a: 14). Damit rückt Las literatas die Frage nach Öffentlichkeit und Autorinnenschaft ins Zentrum. Weiterhin hebt Blanco die im Text thematisierte hyperkritische Haltung von Frauen gegenüber der eigenen und fremden literarischen Produktion hervor, die sie als internalisierte Folge gesellschaftlicher Abwertung deutet. Im Fall Rosalía de Castros habe diese Haltung nachweislich zur Selbstzensur und zur Vernichtung eigener Texte geführt (Blanco 1985a: 14-15).
+
+Im umfangreichsten Abschnitt analysiert Blanco schließlich die soziale Situation der Schriftstellerin, insbesondere ihre Abhängigkeit von der Ehe: Sowohl die Ehe mit einem talentierten Mann als auch mit einem durchschnittlichen oder dominanten Ehemann stelle ein strukturelles Hindernis für weibliche Autorschaft dar (Blanco 1985a: 15-17). Abschließend betont Blanco die literaturhistorische Bedeutung des Textes für Galicien: Ohne Die Blaustrümpfe sei das Verständnis weiblichen literarischen Schaffens in Galicien unvollständig, da viele der darin beschriebenen Vorurteile bis in die Gegenwart fortwirkten (Blanco 1985a: 18).
+
+In einem zeitnahen journalistischen Beitrag unterstreicht Blanco den Stellenwert von Die Blaustrümpfe als „hellsichtigen literatursoziologischen Essay“ (gal.: „clarividente ensaio de socioloxía literaria“), der die Komplexität gesellschaftlicher Vorurteile gegenüber Schriftstellerinnen freilegt (Blanco 1985b: 220). Auch wenn sich dieser Artikel schwerpunktmäßig dem Prolog von Die Tochter des Meeres (sp.: La hija del mar) widmet, bestätigt Blanco darin die zentrale Rolle von Die Blaustrümpfe für das Verständnis von Rosalías feministischer Perspektive, die sich ironischer Strategien bedient, um von scheinbarer Bescheidenheit zu einer radikalen Kritik an der Einschränkung weiblicher Ausdrucksfreiheit zu gelangen (Blanco 1985b: 220-221).
+
+Kathleen N. March misst in ihrer 1994 veröffentlichten Monografie De musa a literata: El feminismo en la narrativa de Rosalía de Castro (dt.: Von der Muse zur Blaustrumpf: Feminismus in der Prosa Rosalía de Castros) Rosalía de Castros Text in dem Kapitel „Las literatas: Clave literaria, Clavo Rosaliano (dt.: „Blaustrümpfe: Schlüssel zur Literatur und Rosalías Stachel, March 1994: 217-230) eine Schlüsselrolle für das Verständnis der feministischen Dimension ihres Gesamtwerks bei. Der Text behandelt ausschließlich die Situation der schreibenden Frau im 19. Jahrhundert und reflektiert zugleich die sozialen, literarischen und geschlechtsspezifischen Machtstrukturen, denen sie ausgesetzt ist.
+
+### Epistolarität, Fiktionalisierung und strategische Distanzierung
+
+March betont zunächst die epistolare Form des Textes (Carta a Eduarda, dt.: Brief an Eduarda) als bewusstes literarisches Verfahren. Die Versuchung, Las literatas entweder wörtlich zu lesen oder direkt mit Rosalía de Castros eigener Biografie zu identifizieren, sei problematisch. Zwar erinnere der Name „Eduarda“ an Rosalías früh verstorbene Freundin Eduarda Pondal, doch könne diese schon aus zeitlichen Gründen nicht reale Adressatin der 1865 datierten „Carta“ gewesen sein. Der Name fungiere vielmehr als affektives Erinnerungszeichen, nicht als biografische Referenz.
+
+Zusätzlich wird die Autorinnenfigur durch die Signatur „Nicanora“ weiter verfremdet. March sieht hierin eine symbolische Figur ohne klaren autobiografischen Bezug, möglicherweise mit einer lautlichen Nähe zu canora (stimmhaft), die ironisch gerade jene repräsentiert, die Stimmen zum Schweigen bringt (March 1994: 217).
+
+Die in Las literatas praktizierte Subversion lässt sich als eine strategische ‚Rhetorik des Schweigens‘ begreifen, mit der Rosalía de Castro auf die systematische Marginalisierung der schreibenden Frau reagiert (Lama  2024: 139). Indem sie ihre Kritik hinter der Maske der fiktiven Nicanora verbirgt und gleichzeitig zur Geheimhaltung weiblicher Texte rät, unterläuft sie die patriarchale Kontrolle des literarischen Feldes (Lama 2024: 156). Dieser Essay ist somit weit mehr als eine biographische Notiz; er ist eine hellsichtige Analyse der materiellen und psychologischen Bedingungen, die Frauen zur Selbstzensur zwangen (Blanco 1985a: 13).
+
+Diese Distanzierung wird durch eine fiktionale Herausgeberinnenstimme verstärkt, die vorgibt, den Brief zufällig gefunden und nicht wegen seines literarischen Werts, sondern allein wegen seiner „Intention“ veröffentlicht zu haben: „Er gefiel mir, nicht wegen seines literarischen Wertes, sondern wegen der Absicht, mit der er geschrieben wurde“ (sp.: „Parecióme de mi gusto, no por su mérito literario, sino por la intención con que ha sido escrita“). March interpretiert diese editoriale Geste der Bescheidenheit als Teil einer strategischen Selbstverkleinerung, die es Rosalía ermöglicht, radikale Aussagen über die Lage schreibender Frauen zu formulieren und zugleich der Zensur sowie öffentlicher Ablehnung zu entgehen. Es entstehe eine „chamäleonartige“ Erzählerinnenstimme, die zugleich Ich und Nicht-Ich sei (March 1994: 218).
+
+Die in Las literatas praktizierte Subversion lässt sich als eine strategische „Rhetorik des Schweigens“ begreifen, mit der Rosalía de Castro auf die systematische Marginalisierung der schreibenden Frau reagiert (Lama 2024: 139). Indem sie ihre Kritik hinter der Maske der fiktiven Nicanora verbirgt und gleichzeitig zur Geheimhaltung weiblicher Texte rät, unterläuft sie die patriarchale Kontrolle des literarischen Feldes (Lama 2024: 156). Dieser Essay ist somit weit mehr als eine biographische Notiz; er ist eine hellsichtige Analyse der materiellen und psychologischen Bedingungen, die Frauen zur Selbstzensur zwangen (Blanco 1985a: 13).
+
+### Literatur als Beruf und als soziales Konfliktfeld
+
+Die US-amerikanische Literaturwissenschaftlerin widerspricht entschieden der Vorstellung einer „naiven“ oder spontanen Rosalía. Las literatas zeige vielmehr eine Autorin mit ausgeprägtem literarischem Bewusstsein und einem klaren ethisch-ästhetischen Anspruch. Wie auch in anderen Werken — etwa Ruinas oder El caballero de las botas azules — verhandle Rosalía hier die Degeneration der Literatur zu einer kommerziellen, inhaltsarmen Massenproduktion. Nicanora beklagt eine Überproduktion schlechter Bücher: „Siehst du denn nicht, dass die Welt davon überquillt?“ (sp.: „...el mundo está lleno de esas cosas“), „Jeder schreibt über alles Mögliche.“ (sp.: „Todos escriben y de todo“), sowie eine Inflation inkompetenter Kritiker: Es gäbe „mehr Kritiker, als es Kräuter auf den Feldern“ (sp.: „más críticos que hierbas en los campos“).
+
+March deutet diese Aussagen nicht als pauschale Literaturfeindlichkeit, sondern als scharfe Kritik an einer männlich dominierten literarischen Öffentlichkeit, in der Schreiben zum Geschäft und Kritik zur parasitären Tätigkeit geworden sei. Wenn Nicanora fragt: „Was können wir ihnen geben, du und ich, in diesem verheerenden Durcheinander?“ (sp.: „¿Qué falta hacemos, pues, tú y yo entre ese tumulto devastador?“) impliziere sie gerade die Überlegenheit weiblicher literarischer Produktion, die nicht aus Eitelkeit oder Gewinnstreben, sondern aus inhaltlicher Notwendigkeit entstehe.

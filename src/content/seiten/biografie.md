@@ -8,11 +8,6 @@ beschreibung: "Biografie der galicischen Dichterin Rosalía de Castro (1837–18
 >
 > – Klappentext zu *An den Ufern des Sar*, Insel Verlag, 1987
 
-<figure class="bild rechts">
-  <img src="/images/rosalia-sellier.jpg" alt="Porträtfoto Rosalía de Castros" width="465" height="600" loading="lazy">
-  <figcaption>Rosalía de Castro: Foto von Luis Sellier, wahrscheinlich um 1880 (PD). Mit freundlicher Genehmigung der Real Academia Galega (RAG). Quelle: Real Academia Galega. Arquivo.</figcaption>
-</figure>
-
 ## Herkunft
 
 Die am 24. Februar 1837 als „Tochter unbekannter Eltern“ in Santiago de Compostela getaufte Rosalía de Castro erfährt schon kurz nach der Geburt die Seltsamkeiten ihrer Zeit. Denn ihre Eltern sind keineswegs „unbekannt“: Die Adlige Teresa de Castro und der Priesterseminarist José Martínez Viojo befürchteten wahrscheinlich gesellschaftliche und klerikale Sanktionen. Denn dass ein Kind im Zölibat gezeugt wird, gilt als Schande und Sünde. So beauftragen die Eltern die Schwester des Vaters, María Francisca Martínez, zur Taufpatin.
@@ -23,6 +18,7 @@ Die am 24. Februar 1837 als „Tochter unbekannter Eltern“ in Santiago de Comp
   <img src="/images/rosalia-encausse.jpg" alt="Rosalía de Castro, Foto von Encausse" width="449" height="600" loading="lazy">
   <figcaption>Rosalía de Castro: Foto von Encausse in den 1860er Jahren in Santiago de Compostela (PD). Mit freundlicher Genehmigung von Mercedes Fernández-Couto Tellader, Mitglied der Königlich Galicischen Akademie – Real Academia Galega (RAG). Quelle: Real Academia Galega. Arquivo.</figcaption>
 </figure>
+
 Rosalía de Castro entgeht dem Schicksal, welches unehelich geborene Kinder normalerweise erfahren: die Zeit bis zur Heirat des ersten Elternteils im Waisenhaus zu fristen. Lange Zeit glaubte man, dass sie bei der Familie ihres Vaters in Ortoño, einem kleinen Ort in der Nähe Santiago de Compostelas, unter der Obhut ihrer Taufpatin aufwächst. Woher diese Annahme stammt, kann nicht nachvollzogen werden. Die Rosalía-Forschung geht davon aus, dass diese These von der Familie väterlicherseits in den Diskurs hineingetragen worden ist.
 
 Es gilt als bewiesen, dass Castros leibliche Mutter Teresa ihre einzige Tochter schon vor 1850 zu sich genommen hat und dann mit ihr zusammen nach Santiago de Compostela zieht. Dort leben sie weiterhin zusammen mit ihrer Taufpatin María Martínez.
@@ -36,18 +32,14 @@ Es gilt als bewiesen, dass Castros leibliche Mutter Teresa ihre einzige Tochter 
 
 Die Außergewöhnlichkeit ihres Charakters, ihre Intelligenz und ihr kulturelles Interesse führen Castro schon bald in die Kreise des Liceo de Santiago, wo Studenten und Intellektuelle wie Eduardo Pondal oder die intimen Freunde Aurelio Aguirre und Manuel Murguía ein und aus gehen.
 
-1852 spielt sie dort erstmals die Hauptrolle im Stück *Rosmunda* von Gil y Zárate.
-
-<figure class="bild rechts">
-  <img src="/images/rosalia-cardarelly.jpg" alt="Rosalía de Castro, Foto von María Cardarelly" width="433" height="600" loading="lazy">
-  <figcaption>Rosalía de Castro: Foto von María Cardarelly um 1863 in Santiago de Compostela (PD). Mit freundlicher Genehmigung von Mercedes Fernández-Couto Tellader, Mitglied der Königlich Galicischen Akademie – Real Academia Galega (RAG). Quelle: Real Academia Galega. Arquivo.</figcaption>
-</figure>
-Ihr ethnologisches Interesse lässt sich zum Beispiel am Besuch des Marienfestes „Nosa Señora da Barca“ (Unsere Liebe Frau vom Nachen) in Muxía (ein Fischerdorf an der sogenannten Todesküste im Norden Galiciens) im September 1853 ablesen. Sie ist dort zusammen mit dem später berühmt werdenden galicischen Dichter Eduardo Pondal und seiner Schwester Eduarda.
-
 <figure class="bild rechts">
   <img src="/images/eduardo-pondal.jpg" alt="Der Dichter Eduardo Pondal" width="300" height="467" loading="lazy">
   <figcaption>Eduardo María González Pondal Abente (1835–1917) ist als Dichter der galicischen Nationalhymne berühmt geworden. Auf 1859 datiertes Foto unbekannter Herkunft. [Public domain], via <a href="https://gl.wikipedia.org/wiki/Ficheiro:Eduardopondal.jpg">Wikimedia Commons</a>.</figcaption>
 </figure>
+
+1852 spielt sie dort erstmals die Hauptrolle im Stück *Rosmunda* von Gil y Zárate.
+
+Ihr ethnologisches Interesse lässt sich zum Beispiel am Besuch des Marienfestes „Nosa Señora da Barca“ (Unsere Liebe Frau vom Nachen) in Muxía (ein Fischerdorf an der sogenannten Todesküste im Norden Galiciens) im September 1853 ablesen. Sie ist dort zusammen mit dem später berühmt werdenden galicischen Dichter Eduardo Pondal und seiner Schwester Eduarda.
 
 Die jungen Frauen infizieren sich dort mit Typhus. Castro überlebt die tödliche Krankheit, Eduarda jedoch nicht. Schon sehr früh kommt Castro mit dem Tod hautnah in Berührung.
 
@@ -59,12 +51,14 @@ Die jungen Frauen infizieren sich dort mit Typhus. Castro überlebt die tödlich
   <img src="/images/manuel-murguia.jpg" alt="Manuel Murguía in den 1850er Jahren" width="464" height="900" loading="lazy">
   <figcaption>Manuel Murguía (1833–1923) in den 1850er Jahren. Abbildung unbekannter Herkunft nach dem Gemälde des Malers Ignacio León y Escosura (1834–1901).</figcaption>
 </figure>
+
 Im Frühjahr 1857 veröffentlicht sie [*La flor* – *Die Blume*](/werke/1857-die-blume/). Ihr Erstlingswerk wird von Manuel Murguía in einer Zeitungskritik sehr wohlwollend besprochen, und so scheint der Grundstein für eine nicht nur literarische Zusammenarbeit gelegt worden zu sein: Im Juli 1858 veröffentlicht sie den für die Literatur von Frauen wichtigen Text *Lieders* (sic), und am 10. Oktober des nämlichen Jahres findet die Heirat mit Manuel Murguía statt.
 
 <figure class="bild rechts">
   <img src="/images/rosalia-unbekannt.jpg" alt="Rosalía de Castro, Foto unbekannter Herkunft" width="425" height="600" loading="lazy">
   <figcaption>Rosalía de Castro: Foto unbekannter Herkunft (PD). 1850er–1860er Jahre?</figcaption>
 </figure>
+
 Nach dem Umzug der Familie nach Santiago de Compostela bringt Castro dort sieben Monate später, am 12. Mai 1859, ihr erstes von sechs Kindern zur Welt: die Tochter Alejandra.
 
 ## Die ersten Romane
@@ -73,6 +67,7 @@ Nach dem Umzug der Familie nach Santiago de Compostela bringt Castro dort sieben
   <img src="/images/la-hija-del-mar-titelblatt.jpg" alt="Titelblatt von La hija del mar" width="675" height="900" loading="lazy">
   <figcaption>Titelblatt von <em>La hija del mar</em>, Madrid: Librería de C. Bailly-Baillière.</figcaption>
 </figure>
+
 Und noch im gleichen Jahr veröffentlicht Castro in Vigo mit Hilfe ihres Gatten ihren ersten Roman, der nicht nur das galicische Leben costumbristisch beschreibt, sondern auch die Problematik der Waisenkinder, der alleinstehenden Frauen und der maskulinen Unberechenbarkeit aufnimmt. [*La hija del mar* – *Die Tochter des Meeres*](/werke/1859-die-tochter-des-meeres/) steht eine persönliche Dankwidmung an Murguía voran.
 
 1861 veröffentlicht Castro in Madrid den langen Feuilletonroman [*Flavio*](/werke/1861-flavio/) in der Zeitschrift *Crónica de ambos mundos* – *Chronik beider Welten*, der bald darauf auch in Buchform erscheint: Die Wankelmütigkeit der Gefühle des Helden führt zu einem desillusionierenden, ja schockierenden Ende. Liebe und Ehre von Mann und Frau werden hier als zwei genderspezifisch gegensätzliche Konstanten der spanischen Gesellschaft im 19. Jahrhundert vorgestellt.
@@ -86,6 +81,11 @@ Und noch im gleichen Jahr veröffentlicht Castro in Vigo mit Hilfe ihres Gatten 
 
 Nach ihrer Reise mit ihrem Gatten nach Alicante und Murcia veröffentlicht Castro im November 1861 ihr erstes Gedicht auf Galicisch: *¡Adiós qu’eu voume!* in der Madrider Zeitschrift *El Museo Universal* – *Das Universalmuseum*. Hier thematisiert sie erstmals die Schönheit Galiciens und ihre Liebe zur Heimat. Sie wird schwer krank und kehrt im Dezember zu Mutter und Tochter nach Santiago de Compostela zurück.
 
+<figure class="bild rechts">
+  <img src="/images/rosalia-cardarelly.jpg" alt="Rosalía de Castro, Foto von María Cardarelly" width="433" height="600" loading="lazy">
+  <figcaption>Rosalía de Castro: Foto von María Cardarelly um 1863 in Santiago de Compostela (PD). Mit freundlicher Genehmigung von Mercedes Fernández-Couto Tellader, Mitglied der Königlich Galicischen Akademie – Real Academia Galega (RAG). Quelle: Real Academia Galega. Arquivo.</figcaption>
+</figure>
+
 Der Tod der Mutter im darauffolgenden Jahr (1862) trifft Castro sehr hart. Sie verarbeitet diese Erfahrung literarisch in ihrer 1863 veröffentlichten Gedichtsammlung [*A mi madre* – *Für meine Mutter*](/werke/1863-fuer-meine-mutter/).
 
 ## *Cantares gallegos*
@@ -94,6 +94,7 @@ Der Tod der Mutter im darauffolgenden Jahr (1862) trifft Castro sehr hart. Sie v
   <img src="/images/cantares-gallegos-1863.jpg" alt="Titelblatt der Cantares Gallegos, 1863" width="455" height="739" loading="lazy">
   <figcaption>Titelblatt der <em>Cantares Gallegos</em>, 1863. Kopie der Faksimileausgabe der Xunta de Galicia aus dem Jahr 2013.</figcaption>
 </figure>
+
 1863 erscheint auch Rosalía de Castros erste galicische Gedichtsammlung: [*Cantares gallegos* – *Galicische Lieder*](/werke/1863-galicische-lieder/). An der Veröffentlichung ist maßgeblich Manuel Murguía beteiligt. Er initiierte das Projekt anfänglich ohne das Wissen der Autorin, was zu Zwistigkeiten unter den Eheleuten führt. Castro und Murguía verfolgen verschiedene Absichten mit ihren schriftstellerischen Tätigkeiten. Die *Cantares gallegos* gelten in der galicischen Literaturgeschichte als Neubeginn der galicischen Literatur der Neuzeit. Denn seit dem ausklingenden Mittelalter wurde immer weniger auf Galicisch geschrieben. Das ehemalige Prestige des Galicischen als Literatursprache war bis ins 19. Jahrhundert zunehmend verfallen. Castro erweckt durch die Verschriftlichung der oral tradierten Volkslieder (den sogenannten *cantigas*, *cantares* oder *coplas*) in eigenen Variationen das Interesse an der traditionellen Lyrik. Galicische Gedichtsammlungen wie die des mittelalterlichen Königs Alfons des Weisen schlummern zu dieser Zeit noch in Vergessenheit.
 
 ## Erzählungen und Romane
@@ -109,6 +110,7 @@ In [*Ruinas* – *Ruinen*](/werke/1866-ruinen/), einer Erzählung, die Castro 18
   <img src="/images/offenes-buch-fraktur-muschel.jpg" alt="Foto von Christian Switek, 2015" width="900" height="675" loading="lazy">
   <figcaption>Foto Christian Switek © 2015.</figcaption>
 </figure>
+
 Auf dem 1985 in Santiago de Compostela zur Erinnerung an Rosalía de Castros Todestag abgehaltenen Kongress entdeckt die Literaturwissenschaft schließlich auch den Wert von Castros Werken in Prosa. Das mag auch ein Grund dafür sein, dass ihr 1867 veröffentlichter Roman [*El caballero de las botas azules* – *Der Ritter mit den blauen Stiefeln*](/werke/1867-der-ritter-mit-den-blauen-stiefeln/) 1995 eine moderne Edition erlebt und so wieder von einem breiten spanischsprachigen Publikum rezipiert werden kann.
 
 ## Simancas und La Coruña
@@ -126,6 +128,7 @@ Von 1871 bis 1875 lebt Castro in La Coruña. Nachdem Castro 1872 zum Ehrenmitgli
   <img src="/images/follas-novas-buchdeckel.jpg" alt="Buchdeckel der Follas Novas" width="363" height="568" loading="lazy">
   <figcaption>Kopie des Buchdeckels von Rosalía de Castros zweiter Gedichtsammlung auf Galicisch, <em>Follas novas</em> – <em>Neue Blätter</em>.</figcaption>
 </figure>
+
 1872 bringt sie auch die erweiterte zweite Auflage der *Cantares gallegos* heraus. 1881 wird ein Jahr, in dem Castro eine ganze Reihe von Texten veröffentlicht. Zusammen in einem Band kommen die Novelle tiefenpsychologischen Charakters [*El primer loco (Cuento extraño)* – *Der erste Wahnsinnige (Seltsame Erzählung)*](/werke/1881-der-erste-wahnsinnige/) und die costumbristische Erzählung [*El Domingo de Ramos (Costumbres gallegas)* – *Der Palmsonntag (Galicische Sitten)*](/werke/1881-der-palmsonntag/) heraus. Die ökologischen Auswirkungen des Raubbaus am Wald durch die Stahlindustrie stellt Castro mit [*Padrón y las inundaciones* – *Padrón und die Überschwemmungen*](/werke/1881-padron-und-die-ueberschwemmungen/) literarisch in ihren sozioökonomischen und historischen Zusammenhängen dar.
 
 ## Der Skandal von 1881
@@ -134,7 +137,21 @@ Von 1871 bis 1875 lebt Castro in La Coruña. Nachdem Castro 1872 zum Ehrenmitgli
   <img src="/images/rosalia-und-familie-1883.jpg" alt="Rosalía de Castro mit ihrer Familie in A Matanza, Padrón" width="445" height="600" loading="lazy">
   <figcaption>Rosalía und Familie (1883–1884) in ihrem letzten Wohnort A Matanza, in Padrón. Foto von Juan Palmeiro e hijos, wahrscheinlich um 1883–84 (PD). [Public domain], via <a href="https://gl.wikipedia.org/wiki/Ficheiro:Rosal%C3%ADa_e_familia_por_Juan_Palmeiro_e_fillos,_A_Matanza._1883-4.jpg">Wikimedia Commons</a>.</figcaption>
 </figure>
+
 Mit der Erwähnung der angeblichen galicischen Sitte des Beischlafs als Gastgeschenk in *Costumbres gallegas* kommt es dann zu einem Skandal um ihre Person und zum Bruch mit den Kulturträgern der galicischen Renaissance-Bewegung. Im Brief vom 26. Juli 1881 lehnt sie folglich auch Murguías dringliches Bitten entschieden ab, wieder etwas auf Galicisch zu veröffentlichen. Sie wird dieser Haltung bis zu ihrem Tode im Jahre 1885 treu bleiben.
+
+## Murguía, die galicische Sprache und die Ehe
+
+<figure class="bild rechts">
+  <img src="/images/rosalia-sellier.jpg" alt="Porträtfoto Rosalía de Castros" width="465" height="600" loading="lazy">
+  <figcaption>Rosalía de Castro: Foto von Luis Sellier, wahrscheinlich um 1880 (PD). Mit freundlicher Genehmigung der Real Academia Galega (RAG). Quelle: Real Academia Galega. Arquivo.</figcaption>
+</figure>
+
+Murguía sah in der literarischen Begabung Rosalía de Castros, auf Galicisch, also im ‚Volkston‘ zu dichten, eine Möglichkeit, die galicische Landbevölkerung stärker zu vereinen und politisch zu mobilisieren. Auch sie pflegte eine enge Verbundenheit mit der galicischen Kultur und Sprache. Doch während ihre frühen Werke in galicischer Sprache dieses Engagement deutlich zum Ausdruck brachten, lässt sich in ihren späteren Arbeiten eine zunehmende Orientierung zur Innerlichkeit beobachten. Diese Entwicklung verweist auf die komplexen Wechselwirkungen zwischen sprachlicher Identität und den sozialen sowie kulturellen Herausforderungen ihrer Zeit. In diesem Kontext kann man Rosalía de Castros Werke auch im Hinblick auf Murguías Auffassung von Sprache und Nation verstehen. Für ihn war eine eigene Sprache unverzichtbar für die Propagierung seiner Vision einer galicischen Nation. Dieser Gedanke war eng verknüpft mit Murguías politischem Denken, das von den nationalistischen und völkischen Ideologien des 19. Jahrhunderts geprägt war, in denen Rassismus und Antisemitismus eine zentrale Rolle spielten, da sie häufig mit der Vorstellung verknüpft waren, dass Nationen auf einer gemeinsamen ‚Rasse‘ und Kultur basieren sollten. Diese Denkweise spiegelt sich in seinem Werk wider, in dem er bestimmte ethnische Gruppen wie arabische Muslime und Juden oder marokkanische Afrikaner als nicht geeignet für die nationale Zugehörigkeit betrachtete.
+
+Trotz seiner Position als ‚moderner‘ Denker seiner Zeit war er tief in diesen Denktraditionen verwurzelt. Murguía erkannte in den Werken seiner Frau eine Gelegenheit, seine Vorstellung von Nation durch das Element der Sprache zu erweitern, und nutzte ihre Texte auf eine Weise, die seiner politischen Agenda entsprach – eine Verwendung, die nicht unbedingt mit den ursprünglichen Intentionen Rosalía de Castros übereinstimmte. Es ist bekannt, dass die Ehe zwischen Murguía und de Castro nicht immer harmonisch verlief. Verschiedene Erklärungen versuchen zu ergründen, warum das Paar gegen Ende ihres Lebens getrennt lebte.
+
+*Quelle: Miguel Salas Díaz: „Racismo nacionalista en la literatura galleguista de los siglos XIX y XX“, in: Tonos digital: revista de estudios filológicos, ISSN-e 1577-6921, Nr. 16, 2008.*
 
 ## *An den Ufern des Sar*
 
@@ -167,3 +184,4 @@ Weitere Informationen finden sich in den Einleitungen zu den einzelnen [Werken](
   <img src="/images/kathedrale-von-der-alameda.jpg" alt="Die Kathedrale von Santiago de Compostela von der Alameda aus gesehen" width="768" height="476" loading="lazy">
   <figcaption>Die Kathedrale in Santiago de Compostela von der Alameda aus gesehen. Foto mit freundlicher Genehmigung von Santiago Pazos Ramos © 2011.</figcaption>
 </figure>
+

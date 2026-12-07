@@ -873,3 +873,26 @@ figure.bild figcaption { font-size: 0.85rem; color: var(--grau, #555); margin-to
     display: none;
   }
 }
+
+/* Anmerkungen unter zweisprachigen Leseproben */
+.anmerkungen {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--linie);
+  font-size: 0.95rem;
+  max-width: 46rem;
+}
+.anmerkungen h2 {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--leise);
+  margin-bottom: 0.8rem;
+}
+.anmerkungen p {
+  margin-bottom: 0.8rem;
+}
+
+/* Überschriften beginnen unterhalb schwebender Bilder */
+.prosa h2 { clear: right; }
