@@ -1,10 +1,11 @@
 ---
-titel: "Urheberrechtshinweis"
-rubrik: "Rechtliches"
-beschreibung: "Hinweise zum Urheberrecht: gemeinfreie Originaltexte und geschützte Übersetzungen."
+titel: Urheberrechtshinweis
+rubrik: Rechtliches
+beschreibung: >-
+  Hinweise zum Urheberrecht: gemeinfreie Originaltexte und geschützte
+  Übersetzungen.
 indexieren: false
 ---
-
 ## Originaltexte: gemeinfrei
 
 Rosalía de Castro starb 1885. Die urheberrechtliche Schutzfrist ihrer Werke (in Deutschland 70 Jahre nach
@@ -36,6 +37,3 @@ Die Bildnachweise stehen jeweils in der Bildunterschrift. Im Einzelnen:
 - **Historische Aufnahmen und Zeichnungen** (z. B. Zeichnung von Antonio Portela Paradela, Fotografien von Luis Sellier): gemeinfrei, Quelle jeweils Wikimedia Commons bzw. in der Bildunterschrift genannt.
 - **Collage im Seitenkopf:** zusammengestellt aus den oben genannten Porträts und Archivbildern sowie dem Gemälde von Modesto Brocos Gómez (1880, gemeinfrei, Wikimedia Commons) und Landschaftsfotos von Santiago Pazos Ramos ©.
 - **Texte aus Briesemeisters Darstellung** (Dietrich Briesemeister): Veröffentlichung von Auszügen mit freundlicher Genehmigung des Autors.
-
-*Hinweis zu diesem Entwurf: Dieser Text ist ein Muster und keine Rechtsberatung. Bitte im Zweifel
-rechtlich prüfen lassen.*
