@@ -8,7 +8,8 @@ indexieren: false
 
 Christian Switek  
 Spiegelberg 8  
-31020 Salzhemmendorf  
+31020 Salzhemmendorf
++4917677322821  
 Deutschland
 
 ## Kontakt
