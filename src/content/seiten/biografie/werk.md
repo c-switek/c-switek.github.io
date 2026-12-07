@@ -4,6 +4,11 @@ rubrik: "Biografie"
 beschreibung: "Überblick über das Gesamtwerk Rosalía de Castros: Gedichte, Romane, Erzählungen und Prosa."
 ---
 
+<figure class="bild rechts">
+  <img src="/images/obras-completas.jpg" alt="Rosalía de Castro: Obras completas, drei Bände" width="900" height="475" loading="lazy">
+  <figcaption>Rosalía de Castro: <em>Obras completas</em>.</figcaption>
+</figure>
+
 Rosalía de Castro wird zumeist als Lyrikerin rezipiert. Dabei ist ihr Werk weit vielfältiger:
 
 Ob als Romanautorin oder Lyrikerin, auf Spanisch oder Galicisch, Rosalía de Castros Werk nimmt einen wichtigen Platz in der spanischsprachigen und galicischen Literatur des 19. Jahrhunderts ein und obwohl sie schon 1885 gestorben ist, gilt sie doch als eine Wegbereiterin der Moderne. Ihre feministischen Manifeste (“Lieders” - Lieder und “Las literatas” - Die Literatinnen), ihr fortschrittliches sozial-politisches Denken (*Follas novas* – *Neue Blätter*, *El caballero de las botas azules* – *Der Ritter mit den blauen Stiefeln*) oder ihre dezidierte kritische Haltung gegenüber den Ungerechtigkeiten ihrer Zeit in *En las orillas del Sar* – *An den Ufern des Sar*), die im Übrigen aber ihr gesamtes Werk durchzieht, machen sie zu einer Schriftstellerin, die ihrer Zeit weit voraus gewesen ist und Leserinnen und Leser seit mehr als 150 Jahren immer wieder in ihren Bann schlägt. So werden ihre Werke in Spanien und Galicien bis heute nicht nur gelesen, rezitiert oder nachgeahmt, sondern erleben auch mannigfaltige musikalische oder kineastische Interpretationen. Kein Jahrestag wird vergessen, so dass schließlich Rosalía selbst zu einem literarischen Thema geworden ist. Mit ihrem einzigartigen sprachlichen Subjektivismus und besonderen Schreibstrategien gelingt es ihr, einen Pakt mit den Lesern herzustellen, um die in der Wirklichkeit existierenden Übel zu verringern und gleichzeitig die Sprachkunst soweit zu modernisieren, dass Romantik und Realismus überwunden werden. Der Galicierin gelingt dies obwohl oder gerade weil, sie eine einzigartige Sensibilität für die komplexen politischen, sozioökonomischen und kulturellen Konflikte ihrer abgründigen Zeit besitzt und sie sich immer in diejenigen hat einfühlen können, welche von der Gesellschaft benachteiligt worden sind. Die von ihr berührten Themen weisen dabei immer wieder eine erschreckende Aktualität auf.
@@ -14,8 +19,3 @@ Rosalía de Castro schrieb Gedichte in galicischer und in spanischer Sprache sow
 
 Eine chronologische Übersicht mit Filter nach Gattung, Jahr und Übersetzungsstatus finden Sie unter
 [Werke](/werke/).
-
-<figure class="bild">
-  <img src="/images/obras-completas.jpg" alt="Rosalía de Castro: Obras completas, drei Bände" width="900" height="475" loading="lazy">
-  <figcaption>Rosalía de Castro: <em>Obras completas</em>.</figcaption>
-</figure>

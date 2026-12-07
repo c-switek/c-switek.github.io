@@ -4,6 +4,11 @@ rubrik: "Rosalía de Castro"
 beschreibung: "Biografie der galicischen Dichterin Rosalía de Castro (1837–1885)."
 ---
 
+<figure class="bild rechts">
+  <img src="/images/rosalia-sellier.jpg" alt="Porträtfoto Rosalía de Castros" width="465" height="600" loading="lazy">
+  <figcaption>Rosalía de Castro: Foto von Luis Sellier, wahrscheinlich um 1880 (PD). Mit freundlicher Genehmigung der Real Academia Galega (RAG). Quelle: Real Academia Galega. Arquivo.</figcaption>
+</figure>
+
 > *Die Droste mit ihren Versen kraftvoller Herbheit ist uns Deutschen vertraut; Rilke hat die leidenschaftlichen Sonette der Elizabeth Browning-Barrett in unsere Sprache übertragen; Emily Dickinson, die Amerikanerin, ist in den letzten Jahren mit Bewunderung auch hier gelesen worden – aber die Gestalt Rosalia de Castros ist von deutschen Lesern noch zu entdecken. Sie, die in ihrem Lebensgefühl und in ihrem Werk diesen Dichterinnen wohl wesensverwandter war als den damaligen spanischen Dichterkollegen, wurde erst nach ihrem frühen Tod im Jahr 1885 in ihrer Bedeutung erkannt. Mit nichts war sie angetreten: weder Vermögen noch Schönheit, keine soziale Stellung und auch kein literarischer Salon gaben ihrem Schreiben einen wirksamen Hintergrund. Mit drei Gedichtbänden aber schuf sie ein Werk, das einzigartig ist in der spanischen Lyrik. Denn niemand sprach mit ähnlicher Eindringlichkeit wie sie in ihren Gedichten vom verborgensten, angstvollen Inneren des Menschen.*
 >
 > – Klappentext zu *An den Ufern des Sar*, Insel Verlag, 1987
@@ -25,14 +30,14 @@ Es gilt als bewiesen, dass Castros leibliche Mutter Teresa ihre einzige Tochter 
 
 ## Das Liceo und die Freunde
 
-<figure class="bild rechts">
+<figure class="bild rechts klein">
   <img src="/images/aurelio-aguirre.jpg" alt="Porträt des Dichters Aurelio Aguirre" width="728" height="900" loading="lazy">
   <figcaption>Aurelio Aguirre (1833–1858): Porträt des Dichters, welches mit Thomas V. firmiert ist. Die Abbildung entstammt den sehr selten gewordenen Teildrucken zu dem von Aurelio Aguirre geplanten Werk „Ensayos poéticos“ – „Poetische Essays“, welche das Instituto de Estudos Galegos Padre Sarmiento – Institut für Galicien-Studien Pater Sarmiento in Teilen aufbewahrt. Die Teildrucke der „Ensayos poéticos“ sind zwischen 1858 und 1859 veröffentlicht worden. [Public domain], via <a href="https://gl.wikipedia.org/wiki/Ficheiro:AurelioAguirre_4.jpg">Wikimedia Commons</a>.</figcaption>
 </figure>
 
 Die Außergewöhnlichkeit ihres Charakters, ihre Intelligenz und ihr kulturelles Interesse führen Castro schon bald in die Kreise des Liceo de Santiago, wo Studenten und Intellektuelle wie Eduardo Pondal oder die intimen Freunde Aurelio Aguirre und Manuel Murguía ein und aus gehen.
 
-<figure class="bild rechts">
+<figure class="bild rechts klein">
   <img src="/images/eduardo-pondal.jpg" alt="Der Dichter Eduardo Pondal" width="300" height="467" loading="lazy">
   <figcaption>Eduardo María González Pondal Abente (1835–1917) ist als Dichter der galicischen Nationalhymne berühmt geworden. Auf 1859 datiertes Foto unbekannter Herkunft. [Public domain], via <a href="https://gl.wikipedia.org/wiki/Ficheiro:Eduardopondal.jpg">Wikimedia Commons</a>.</figcaption>
 </figure>
@@ -45,16 +50,16 @@ Die jungen Frauen infizieren sich dort mit Typhus. Castro überlebt die tödlich
 
 ## Madrid, *La flor* und die Heirat
 
-Über die Gründe, warum Castro 1856 nach Madrid und dort an den königlichen Hof geht, wurde viel spekuliert. Sicher ist aber, dass sie dort die revolutionären Unruhen erlebt. Schon bald kann sie in Madrid mit einer Gedichtsammlung ans Licht der Öffentlichkeit treten.
-
-<figure class="bild rechts">
+<figure class="bild rechts klein">
   <img src="/images/manuel-murguia.jpg" alt="Manuel Murguía in den 1850er Jahren" width="464" height="900" loading="lazy">
   <figcaption>Manuel Murguía (1833–1923) in den 1850er Jahren. Abbildung unbekannter Herkunft nach dem Gemälde des Malers Ignacio León y Escosura (1834–1901).</figcaption>
 </figure>
 
+Über die Gründe, warum Castro 1856 nach Madrid und dort an den königlichen Hof geht, wurde viel spekuliert. Sicher ist aber, dass sie dort die revolutionären Unruhen erlebt. Schon bald kann sie in Madrid mit einer Gedichtsammlung ans Licht der Öffentlichkeit treten.
+
 Im Frühjahr 1857 veröffentlicht sie [*La flor* – *Die Blume*](/werke/1857-die-blume/). Ihr Erstlingswerk wird von Manuel Murguía in einer Zeitungskritik sehr wohlwollend besprochen, und so scheint der Grundstein für eine nicht nur literarische Zusammenarbeit gelegt worden zu sein: Im Juli 1858 veröffentlicht sie den für die Literatur von Frauen wichtigen Text *Lieders* (sic), und am 10. Oktober des nämlichen Jahres findet die Heirat mit Manuel Murguía statt.
 
-<figure class="bild rechts">
+<figure class="bild rechts klein">
   <img src="/images/rosalia-unbekannt.jpg" alt="Rosalía de Castro, Foto unbekannter Herkunft" width="425" height="600" loading="lazy">
   <figcaption>Rosalía de Castro: Foto unbekannter Herkunft (PD). 1850er–1860er Jahre?</figcaption>
 </figure>
@@ -138,20 +143,7 @@ Von 1871 bis 1875 lebt Castro in La Coruña. Nachdem Castro 1872 zum Ehrenmitgli
   <figcaption>Rosalía und Familie (1883–1884) in ihrem letzten Wohnort A Matanza, in Padrón. Foto von Juan Palmeiro e hijos, wahrscheinlich um 1883–84 (PD). [Public domain], via <a href="https://gl.wikipedia.org/wiki/Ficheiro:Rosal%C3%ADa_e_familia_por_Juan_Palmeiro_e_fillos,_A_Matanza._1883-4.jpg">Wikimedia Commons</a>.</figcaption>
 </figure>
 
-Mit der Erwähnung der angeblichen galicischen Sitte des Beischlafs als Gastgeschenk in *Costumbres gallegas* kommt es dann zu einem Skandal um ihre Person und zum Bruch mit den Kulturträgern der galicischen Renaissance-Bewegung. Im Brief vom 26. Juli 1881 lehnt sie folglich auch Murguías dringliches Bitten entschieden ab, wieder etwas auf Galicisch zu veröffentlichen. Sie wird dieser Haltung bis zu ihrem Tode im Jahre 1885 treu bleiben.
-
-## Murguía, die galicische Sprache und die Ehe
-
-<figure class="bild rechts">
-  <img src="/images/rosalia-sellier.jpg" alt="Porträtfoto Rosalía de Castros" width="465" height="600" loading="lazy">
-  <figcaption>Rosalía de Castro: Foto von Luis Sellier, wahrscheinlich um 1880 (PD). Mit freundlicher Genehmigung der Real Academia Galega (RAG). Quelle: Real Academia Galega. Arquivo.</figcaption>
-</figure>
-
-Murguía sah in der literarischen Begabung Rosalía de Castros, auf Galicisch, also im ‚Volkston‘ zu dichten, eine Möglichkeit, die galicische Landbevölkerung stärker zu vereinen und politisch zu mobilisieren. Auch sie pflegte eine enge Verbundenheit mit der galicischen Kultur und Sprache. Doch während ihre frühen Werke in galicischer Sprache dieses Engagement deutlich zum Ausdruck brachten, lässt sich in ihren späteren Arbeiten eine zunehmende Orientierung zur Innerlichkeit beobachten. Diese Entwicklung verweist auf die komplexen Wechselwirkungen zwischen sprachlicher Identität und den sozialen sowie kulturellen Herausforderungen ihrer Zeit. In diesem Kontext kann man Rosalía de Castros Werke auch im Hinblick auf Murguías Auffassung von Sprache und Nation verstehen. Für ihn war eine eigene Sprache unverzichtbar für die Propagierung seiner Vision einer galicischen Nation. Dieser Gedanke war eng verknüpft mit Murguías politischem Denken, das von den nationalistischen und völkischen Ideologien des 19. Jahrhunderts geprägt war, in denen Rassismus und Antisemitismus eine zentrale Rolle spielten, da sie häufig mit der Vorstellung verknüpft waren, dass Nationen auf einer gemeinsamen ‚Rasse‘ und Kultur basieren sollten. Diese Denkweise spiegelt sich in seinem Werk wider, in dem er bestimmte ethnische Gruppen wie arabische Muslime und Juden oder marokkanische Afrikaner als nicht geeignet für die nationale Zugehörigkeit betrachtete.
-
-Trotz seiner Position als ‚moderner‘ Denker seiner Zeit war er tief in diesen Denktraditionen verwurzelt. Murguía erkannte in den Werken seiner Frau eine Gelegenheit, seine Vorstellung von Nation durch das Element der Sprache zu erweitern, und nutzte ihre Texte auf eine Weise, die seiner politischen Agenda entsprach – eine Verwendung, die nicht unbedingt mit den ursprünglichen Intentionen Rosalía de Castros übereinstimmte. Es ist bekannt, dass die Ehe zwischen Murguía und de Castro nicht immer harmonisch verlief. Verschiedene Erklärungen versuchen zu ergründen, warum das Paar gegen Ende ihres Lebens getrennt lebte.
-
-*Quelle: Miguel Salas Díaz: „Racismo nacionalista en la literatura galleguista de los siglos XIX y XX“, in: Tonos digital: revista de estudios filológicos, ISSN-e 1577-6921, Nr. 16, 2008.*
+Mit der Erwähnung der angeblichen galicischen Sitte des Beischlafs als Gastgeschenk in *Costumbres gallegas* kommt es dann zu einem Skandal um ihre Person und zum Bruch mit den Kulturträgern der galicischen Renaissance-Bewegung. Im Brief vom 26. Juli 1881 lehnt sie folglich auch Murguías dringliches Bitten entschieden ab, wieder etwas auf Galicisch zu veröffentlichen. Sie wird dieser Haltung bis zu ihrem Tode im Jahre 1885 treu bleiben. Zu Murguías Verständnis von Sprache und Nation und zur Ehe des Paares siehe auch die Seite [Postkolonialismus](/postkolonialismus/).
 
 ## *An den Ufern des Sar*
 
@@ -170,6 +162,11 @@ Der auch in Deutschland bekannte andalusische Dichter Federico García Lorca (18
 
 ## Eckdaten
 
+<figure class="bild rechts">
+  <img src="/images/kathedrale-von-der-alameda.jpg" alt="Die Kathedrale von Santiago de Compostela von der Alameda aus gesehen" width="768" height="476" loading="lazy">
+  <figcaption>Die Kathedrale in Santiago de Compostela von der Alameda aus gesehen. Foto mit freundlicher Genehmigung von Santiago Pazos Ramos © 2011.</figcaption>
+</figure>
+
 - **1837** – Rosalía de Castro wird in Santiago de Compostela geboren.
 - **1857** – Erster Gedichtband *La flor*.
 - **1858** – Heirat mit dem Schriftsteller und Historiker Manuel Murguía.
@@ -179,9 +176,4 @@ Der auch in Deutschland bekannte andalusische Dichter Federico García Lorca (18
 - **1885** – Rosalía de Castro stirbt in Padrón.
 
 Weitere Informationen finden sich in den Einleitungen zu den einzelnen [Werken](/werke/).
-
-<figure class="bild">
-  <img src="/images/kathedrale-von-der-alameda.jpg" alt="Die Kathedrale von Santiago de Compostela von der Alameda aus gesehen" width="768" height="476" loading="lazy">
-  <figcaption>Die Kathedrale in Santiago de Compostela von der Alameda aus gesehen. Foto mit freundlicher Genehmigung von Santiago Pazos Ramos © 2011.</figcaption>
-</figure>
 
