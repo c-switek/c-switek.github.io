@@ -1,0 +1,33 @@
+---
+// Zeigt alle festen Seiten aus src/content/seiten/ an.
+// Der Dateiname bestimmt die Adresse: seiten/biografie.md  →  /biografie/
+import { getCollection, render } from 'astro:content';
+import { kopfStil } from '../data/kopf';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SubNav from '../components/SubNav.astro';
+
+export async function getStaticPaths() {
+  const seiten = await getCollection('seiten');
+  return seiten.map((seite) => ({ params: { slug: seite.id }, props: { seite } }));
+}
+
+const { seite } = Astro.props;
+const d = seite.data;
+const { Content } = await render(seite);
+---
+
+<BaseLayout titel={d.titel} beschreibung={d.beschreibung} indexieren={d.indexieren}>
+  <div class="seite inhalt">
+    <header class="seitenkopf" style={kopfStil(seite.id)}>
+      {d.rubrik && <p class="oberzeile">{d.rubrik}</p>}
+      <h1>{d.titel}</h1>
+      {d.untertitel && <p>{d.untertitel}</p>}
+    </header>
+
+    <SubNav />
+
+    <div class="prosa">
+      <Content />
+    </div>
+  </div>
+</BaseLayout>

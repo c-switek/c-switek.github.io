@@ -1,0 +1,30 @@
+---
+import { getCollection } from 'astro:content';
+import { kopfStil } from '../../../data/kopf';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import BeitragsListe from '../../../components/BeitragsListe.astro';
+import BeitragsNav from '../../../components/BeitragsNav.astro';
+import { jahrVon, sortiereBeitraege } from '../../../data/hilfen';
+
+export async function getStaticPaths() {
+  const alle = sortiereBeitraege(await getCollection('beitraege'));
+  const jahre = [...new Set(alle.map((b) => jahrVon(b.data.datum)))];
+  return jahre.map((j) => ({ params: { jahr: String(j) }, props: { jahr: j } }));
+}
+
+const { jahr } = Astro.props;
+const alle = sortiereBeitraege(await getCollection('beitraege'));
+const beitraege = alle.filter((b) => jahrVon(b.data.datum) === jahr);
+---
+
+<BaseLayout titel={`Archiv ${jahr}`} beschreibung={`Beiträge aus dem Jahr ${jahr}.`}>
+  <div class="seite inhalt">
+    <header class="seitenkopf" style={kopfStil('beitraege')}>
+      <p class="oberzeile"><a href="/beitraege/">Beiträge</a> · Archiv</p>
+      <h1>{jahr}</h1>
+    </header>
+
+    <BeitragsNav beitraege={alle} />
+    <BeitragsListe beitraege={beitraege} />
+  </div>
+</BaseLayout>

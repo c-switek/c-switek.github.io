@@ -1,0 +1,70 @@
+---
+import { getCollection } from 'astro:content';
+import { kopfStil } from '../../data/kopf';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Synopse from '../../components/Synopse.astro';
+
+export async function getStaticPaths() {
+  const leseproben = await getCollection('leseproben');
+  const werke = await getCollection('werke');
+  return leseproben.map((leseprobe) => ({
+    params: { id: leseprobe.id },
+    props: {
+      leseprobe,
+      werk: werke.find((w) => w.id === leseprobe.data.werk?.id) ?? null,
+    },
+  }));
+}
+
+const { leseprobe, werk } = Astro.props;
+const d = leseprobe.data;
+
+// Der Text der Datei besteht aus zwei Teilen, getrennt durch eine Zeile mit %%%:
+// oben das Original, unten die deutsche Übersetzung.
+const teile = (leseprobe.body ?? '').split(/^[ \t]*%%%[ \t]*$/m);
+const original = (teile[0] ?? '').trim();
+const uebersetzung = (teile[1] ?? '').trim();
+// Optional: ein dritter Teil (nach einer zweiten %%%-Zeile) enthält Anmerkungen.
+// Absätze werden durch Leerzeilen getrennt.
+const anmerkungen = (teile[2] ?? '')
+  .trim()
+  .split(/\r?\n\s*\r?\n/)
+  .map((absatz) => absatz.split(/\r?\n/).map((z) => z.trim()).filter(Boolean))
+  .filter((absatz) => absatz.length > 0);
+---
+
+<BaseLayout titel={d.titel} beschreibung={`Zweisprachige Leseprobe: ${d.titel}`} typ="article">
+  <div class="seite inhalt">
+    <header class="seitenkopf" style={kopfStil('leseproben')}>
+      <p class="oberzeile"><a href="/leseproben/">Leseproben</a></p>
+      <h1>{d.titel}</h1>
+      {werk && <p>Aus: <a href={`/werke/${werk.id}/`}>{werk.data.titel}</a> (<em>{werk.data.originaltitel}</em>)</p>}
+    </header>
+
+    <Synopse
+      original={original}
+      uebersetzung={uebersetzung}
+      originalSprache={d.originalSprache}
+      uebersetzer={d.uebersetzer}
+      quelle={d.quelle}
+    />
+
+    {
+      anmerkungen.length > 0 && (
+        <section class="anmerkungen">
+          <h2>Anmerkungen</h2>
+          {anmerkungen.map((absatz) => (
+            <p>
+              {absatz.map((z, i) => (
+                <>
+                  {i > 0 && <br />}
+                  {z}
+                </>
+              ))}
+            </p>
+          ))}
+        </section>
+      )
+    }
+  </div>
+</BaseLayout>

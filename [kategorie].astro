@@ -1,0 +1,29 @@
+---
+import { getCollection } from 'astro:content';
+import { kopfStil } from '../../../data/kopf';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import BeitragsListe from '../../../components/BeitragsListe.astro';
+import BeitragsNav from '../../../components/BeitragsNav.astro';
+import { KATEGORIEN } from '../../../data/site';
+import { kategorieSlug, sortiereBeitraege } from '../../../data/hilfen';
+
+export function getStaticPaths() {
+  return KATEGORIEN.map((k) => ({ params: { kategorie: kategorieSlug(k) }, props: { kategorie: k } }));
+}
+
+const { kategorie } = Astro.props;
+const alle = sortiereBeitraege(await getCollection('beitraege'));
+const beitraege = alle.filter((b) => b.data.kategorie === kategorie);
+---
+
+<BaseLayout titel={`Kategorie: ${kategorie}`} beschreibung={`Beiträge in der Kategorie „${kategorie}“.`}>
+  <div class="seite inhalt">
+    <header class="seitenkopf" style={kopfStil('beitraege')}>
+      <p class="oberzeile"><a href="/beitraege/">Beiträge</a> · Kategorie</p>
+      <h1>{kategorie}</h1>
+    </header>
+
+    <BeitragsNav beitraege={alle} />
+    <BeitragsListe beitraege={beitraege} />
+  </div>
+</BaseLayout>

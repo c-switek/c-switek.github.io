@@ -1,0 +1,39 @@
+---
+import { getCollection } from 'astro:content';
+import { kopfStil } from '../../data/kopf';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const leseproben = (await getCollection('leseproben')).sort((a, b) =>
+  a.data.titel.localeCompare(b.data.titel, 'de'),
+);
+const werke = await getCollection('werke');
+const werkTitel = (id?: string) => werke.find((w) => w.id === id)?.data.titel;
+---
+
+<BaseLayout
+  titel="Leseproben"
+  beschreibung="Zweisprachige Leseproben aus dem Werk Rosalía de Castros: links das galicische oder spanische Original, rechts die deutsche Übersetzung."
+>
+  <div class="seite inhalt">
+    <header class="seitenkopf" style={kopfStil('leseproben')}>
+      <p class="oberzeile">Leseproben</p>
+      <h1>Zweisprachige Leseproben</h1>
+      <p>Links das Original, rechts die deutsche Übersetzung.</p>
+      <p>
+        Zur Übersetzung der <em>Galicischen Lieder</em> siehe die
+        <a href="https://follasnovas.rosalia.gal/wp-content/uploads/2025/05/BibliografiaAuroraPocinha.pdf">Rezension von Aurora López und Andrés Pociña</a> in <em>Follas Novas</em> 9.
+      </p>
+    </header>
+
+    <ul class="beitragsliste">
+      {
+        leseproben.map((l) => (
+          <li>
+            <h3><a href={`/leseproben/${l.id}/`}>{l.data.titel}</a></h3>
+            {l.data.werk && <span class="meta">Aus: {werkTitel(l.data.werk.id)}</span>}
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</BaseLayout>
