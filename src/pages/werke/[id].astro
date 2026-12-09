@@ -1,5 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
+import { kopfStil } from '../../data/kopf';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { STATUS_TEXT, jahrText, sortiereWerke } from '../../data/hilfen';
 
@@ -25,7 +26,7 @@ const beschreibung =
 <BaseLayout titel={d.titel} beschreibung={beschreibung} typ="article">
   <div class="seite inhalt">
     <article>
-      <header class="seitenkopf">
+      <header class="seitenkopf" style={kopfStil('werke')}>
         <p class="oberzeile"><a href="/werke/">Werke</a> · {jahrText(d)}</p>
         <h1>{d.titel}</h1>
         <p><em>{d.originaltitel}</em></p>

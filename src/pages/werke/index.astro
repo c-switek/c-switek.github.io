@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { kopfStil } from '../../data/kopf';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import WerkEintrag from '../../components/WerkEintrag.astro';
 import { sortiereWerke } from '../../data/hilfen';
@@ -16,7 +17,7 @@ const letztesJahr = jahre[jahre.length - 1];
   beschreibung="Chronologische Übersicht über die Werke Rosalía de Castros von 1857 bis 1884 – mit Originaltiteln, Gattungen und Angaben zu den deutschen Übersetzungen."
 >
   <div class="seite inhalt">
-    <header class="seitenkopf">
+    <header class="seitenkopf" style={kopfStil('werke')}>
       <p class="oberzeile">Werke</p>
       <h1>Werke {ersteJahr}–{letztesJahr}</h1>
       <p>Chronologische Übersicht mit Originaltitel, Gattung und Angaben zur deutschen Übersetzung.</p>

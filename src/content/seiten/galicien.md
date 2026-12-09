@@ -3,6 +3,16 @@ titel: "Galicien – Galicia"
 beschreibung: "Der Jakobsweg, Santiago de Compostela, Finisterre: Galicien und seine Dichterin Rosalía de Castro."
 ---
 
+<figure class="bild rechts klein">
+  <img src="/images/kathedrale-santiago.jpg" alt="Die Kathedrale von Santiago de Compostela" width="767" height="887" loading="lazy">
+  <figcaption>Catedral de Santiago de Compostela. Foto mit freundlicher Genehmigung von Santiago Pazos Ramos © 2012.</figcaption>
+</figure>
+
+<figure class="bild rechts klein">
+  <img src="/images/galicien/santiago-altstadt-und-kathedrale.jpg" alt="Altstadt und Kathedrale von Santiago de Compostela" width="1400" height="1048" loading="lazy">
+  <figcaption>Altstadt und Kathedrale von Santiago de Compostela. Foto: Santiago Pazos Ramos ©.</figcaption>
+</figure>
+
 Der Jakobsweg. Santiago de Compostela und seine Kathedrale. Finisterre. Galicien! Mittlerweile sind diese Orte in Deutschland wieder bekannt, denn der Nordwesten Spaniens hat in den letzten zwanzig Jahren eine Renaissance bei uns erfahren.
 
 Zur Verbreitung der galicischen Kultur, Sprache und Literatur tragen weltweit viele galicische [Institutionen und Lektoratsprogramme](http://www.uni-heidelberg.de/fakultaeten/neuphil/iask/sued/iaz/an2/cer_programadelectorados_de.html) bei.
@@ -17,21 +27,21 @@ Aber wer kennt [Rosalía de Castro](/biografie/) (1837–1885)?
 
 Einige interessierte Pilgerreisende und Literaturliebhaberinnen mögen Rosalía de Castro wohl kennen, schließlich liegt ihr Gedichtband *En las orillas del Sar* – *An den Ufern des Sar* seit 1987 in der Übersetzung von Fritz Vogelgsang vor.
 
+<figure class="bild rechts klein">
+  <img src="/images/rosalia-zeichnung-paradela.jpg" alt="Zeichnung Rosalía de Castros" width="215" height="300" loading="lazy">
+  <figcaption>Posthume Zeichnung Rosalía de Castros von Antonio Portela Paradela (1865–1927), entstanden 1902. [Public domain], via Wikimedia Commons.</figcaption>
+</figure>
+
 Auf dem Frontispiz der Ausgabe Vogelgsangs befindet sich eine fototechnische Bearbeitung nach der Zeichnung, die Antonio Portela Paradela 1902 posthum von Rosalía de Castro angefertigt hat. Sie zeigt die Dichterin in den 1880er Jahren.
 
 Gedichte aus ihren beiden galicischsprachigen Hauptwerken (*Cantares Gallegos* – *Galicische Lieder* und *Follas Novas* – *Neue Blätter*), welche die Wiedergeburt bzw. das „Wiedererscheinen“ (Rexurdimento) der modernen galicischen Literatur markieren, sind nur schwer zu finden. Immerhin sind hier und da verstreut bereits Einzelübersetzungen erschienen. Dennoch: Die spanische und galicische Lyrik Rosalía de Castros nicht zu kennen und nach Galicien zu gehen ist in etwa so, wie Spanien zu bereisen, ohne Cervantes und seinen Don Quijote zu kennen. Das geht, zweifellos. Aber denjenigen entgeht auch sehr viel.
 
+<figure class="bild rechts klein">
+  <img src="/images/galicien/otono-a-seara.jpg" alt="Herbst in A Seara" width="900" height="600" loading="lazy">
+  <figcaption>Herbst in A Seara. Foto: Santiago Pazos Ramos ©.</figcaption>
+</figure>
+
 Das kollektive Bewusstsein Galiciens als Nation gründet sich auf Rosalía de Castro und ihre beiden genannten Gedichtbände *Cantares Gallegos* und *Follas Novas*. Und dass die Lyrik Rosalías bis heute fasziniert, inspiriert und ihre literarische Gültigkeit bewahrt hat, davon legen so unterschiedliche Musikerinnen und Musiker wie der Folkmusiker Carlos Núñez und die Rock-Pop-Sängerin Luz Casal, die Liedermacherin Najla Shami oder die Rapperin AID beredtes Zeugnis ab.
-
-<figure class="bild">
-  <img src="/images/kathedrale-santiago.jpg" alt="Die Kathedrale von Santiago de Compostela" width="767" height="887" loading="lazy">
-  <figcaption>Catedral de Santiago de Compostela. Foto mit freundlicher Genehmigung von Santiago Pazos Ramos © 2012.</figcaption>
-</figure>
-
-<figure class="bild">
-  <img src="/images/rosalia-zeichnung-paradela.jpg" alt="Zeichnung Rosalía de Castros" width="215" height="300" loading="lazy">
-  <figcaption>Posthume Zeichnung Rosalía de Castros von Antonio Portela Paradela (1865–1927), entstanden 1902. [Public domain], via Wikimedia Commons.</figcaption>
-</figure>
 
 ## Galicien in Bildern
 

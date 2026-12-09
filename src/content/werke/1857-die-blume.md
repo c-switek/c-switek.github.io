@@ -16,6 +16,11 @@ uebersetzung:
   # TODO: Erscheinungsjahr der Übersetzung ergänzen (jahr: ...)
 ---
 
+<figure class="bild rechts">
+  <img src="/images/die-blume-titelblatt.jpg" alt="Titelblatt der deutschen Übersetzung Die Blume" width="675" height="900" loading="lazy">
+  <figcaption>Titelblatt der deutschen Übersetzung <em>Die Blume</em> von Christian Switek.</figcaption>
+</figure>
+
 Zu den Frühen Dichtungen zählen *La flor* – *Die Blume* (1857), der kurze literaturtheoretische Text „Lieders“ (1858) und das elegische Sonett auf den Tod Aurelio Aguirres (1858).
 
 Die Übersetzung ist unter dem Titel *Rosalía de Castro: Werke I – Frühe Dichtungen: Die Blume, Lieder, Zum Gedenken an den zu früh verstorbenen Dichter Aurelio Aguirre Galarraga* erschienen. Sie enthält:
@@ -34,8 +39,3 @@ Die Übersetzung ist unter dem Titel *Rosalía de Castro: Werke I – Frühe Dic
 **III. Zum Gedenken an den zu früh verstorbenen Dichter Aurelio Aguirre Galarraga**
 
 Eine Vorschau auf den Band finden Sie bei Google Books. Über Kommentare zu den Übersetzungen freue ich mich; Informationen zur deutschen Übersetzung erhalten Sie unter c.switek@googlemail.com.
-
-<figure class="bild rechts">
-  <img src="/images/die-blume-titelblatt.jpg" alt="Titelblatt der deutschen Übersetzung Die Blume" width="675" height="900" loading="lazy">
-  <figcaption>Titelblatt der deutschen Übersetzung <em>Die Blume</em> von Christian Switek.</figcaption>
-</figure>

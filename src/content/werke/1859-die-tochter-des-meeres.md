@@ -17,12 +17,12 @@ uebersetzung:
 
 ## Handlung
 
-Die Handlung spielt an der Todesküste Galiciens, der Costa da Morte, und am sagenumwobenen Ort Finisterre, dem Ende der Welt. Rosalía behandelt hier Frauenschicksale in der patriarchalen Gesellschaft des 19. Jahrhunderts: Teresa nimmt das Findelkind Esperanza bei sich auf, ohne zu wissen, dass es sich bei ihrem Stiefkind um die uneheliche Tochter ihres Ehemannes, des Piraten Alberto Ansot, handelt. Als Alberto nach jahrelanger Abwesenheit an die galicische Küste zurückkehrt, ist er von Esperanza fasziniert, ohne zu bemerken, dass sie seine leibliche Tochter ist, die er nach ihrer Geburt dem sicheren Tod auf dem Meer ausgeliefert hatte. Als er seine Liebe zu Esperanza offenbart, kommt es zum Konflikt, der durch das Auftauchen von Candora, Esperanzas Mutter und ehemaliger Geliebter des Piraten, zur Katastrophe führt.
-
-<figure class="bild">
+<figure class="bild rechts">
   <img src="/images/atlantik-costa-da-morte.jpg" alt="Der Atlantik vor der galicischen Küste" width="640" height="480" loading="lazy">
   <figcaption>Der Atlantik vor der galicischen Küste, der Schauplatz des Romans. Foto: Christian Switek © 2023, aufgenommen bei einer Bootsfahrt vor der Costa da Morte.</figcaption>
 </figure>
+
+Die Handlung spielt an der Todesküste Galiciens, der Costa da Morte, und am sagenumwobenen Ort Finisterre, dem Ende der Welt. Rosalía behandelt hier Frauenschicksale in der patriarchalen Gesellschaft des 19. Jahrhunderts: Teresa nimmt das Findelkind Esperanza bei sich auf, ohne zu wissen, dass es sich bei ihrem Stiefkind um die uneheliche Tochter ihres Ehemannes, des Piraten Alberto Ansot, handelt. Als Alberto nach jahrelanger Abwesenheit an die galicische Küste zurückkehrt, ist er von Esperanza fasziniert, ohne zu bemerken, dass sie seine leibliche Tochter ist, die er nach ihrer Geburt dem sicheren Tod auf dem Meer ausgeliefert hatte. Als er seine Liebe zu Esperanza offenbart, kommt es zum Konflikt, der durch das Auftauchen von Candora, Esperanzas Mutter und ehemaliger Geliebter des Piraten, zur Katastrophe führt.
 
 ## Inhaltsverzeichnis
 

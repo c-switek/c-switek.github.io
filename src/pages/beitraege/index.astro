@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { kopfStil } from '../../data/kopf';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import BeitragsListe from '../../components/BeitragsListe.astro';
 import BeitragsNav from '../../components/BeitragsNav.astro';
@@ -13,7 +14,7 @@ const beitraege = sortiereBeitraege(await getCollection('beitraege'));
   beschreibung="Neuigkeiten, Rezensionen und weitere Beiträge rund um Rosalía de Castro und ihre deutschen Übersetzungen."
 >
   <div class="seite inhalt">
-    <header class="seitenkopf">
+    <header class="seitenkopf" style={kopfStil('beitraege')}>
       <p class="oberzeile">Beiträge</p>
       <h1>Neuigkeiten, Rezensionen etc.</h1>
     </header>

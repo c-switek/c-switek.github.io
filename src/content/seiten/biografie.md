@@ -4,7 +4,7 @@ rubrik: "Rosalía de Castro"
 beschreibung: "Biografie der galicischen Dichterin Rosalía de Castro (1837–1885)."
 ---
 
-<figure class="bild rechts">
+<figure class="bild rechts gross">
   <img src="/images/rosalia-sellier.jpg" alt="Porträtfoto Rosalía de Castros" width="465" height="600" loading="lazy">
   <figcaption>Rosalía de Castro: Foto von Luis Sellier, wahrscheinlich um 1880 (PD). Mit freundlicher Genehmigung der Real Academia Galega (RAG). Quelle: Real Academia Galega. Arquivo.</figcaption>
 </figure>
@@ -19,7 +19,7 @@ Die am 24. Februar 1837 als „Tochter unbekannter Eltern“ in Santiago de Comp
 
 ## Kindheit in Santiago
 
-<figure class="bild rechts">
+<figure class="bild rechts klein">
   <img src="/images/rosalia-encausse.jpg" alt="Rosalía de Castro, Foto von Encausse" width="449" height="600" loading="lazy">
   <figcaption>Rosalía de Castro: Foto von Encausse in den 1860er Jahren in Santiago de Compostela (PD). Mit freundlicher Genehmigung von Mercedes Fernández-Couto Tellader, Mitglied der Königlich Galicischen Akademie – Real Academia Galega (RAG). Quelle: Real Academia Galega. Arquivo.</figcaption>
 </figure>
@@ -86,7 +86,7 @@ Und noch im gleichen Jahr veröffentlicht Castro in Vigo mit Hilfe ihres Gatten 
 
 Nach ihrer Reise mit ihrem Gatten nach Alicante und Murcia veröffentlicht Castro im November 1861 ihr erstes Gedicht auf Galicisch: *¡Adiós qu’eu voume!* in der Madrider Zeitschrift *El Museo Universal* – *Das Universalmuseum*. Hier thematisiert sie erstmals die Schönheit Galiciens und ihre Liebe zur Heimat. Sie wird schwer krank und kehrt im Dezember zu Mutter und Tochter nach Santiago de Compostela zurück.
 
-<figure class="bild rechts">
+<figure class="bild rechts klein">
   <img src="/images/rosalia-cardarelly.jpg" alt="Rosalía de Castro, Foto von María Cardarelly" width="433" height="600" loading="lazy">
   <figcaption>Rosalía de Castro: Foto von María Cardarelly um 1863 in Santiago de Compostela (PD). Mit freundlicher Genehmigung von Mercedes Fernández-Couto Tellader, Mitglied der Königlich Galicischen Akademie – Real Academia Galega (RAG). Quelle: Real Academia Galega. Arquivo.</figcaption>
 </figure>

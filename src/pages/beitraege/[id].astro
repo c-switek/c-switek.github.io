@@ -1,5 +1,6 @@
 ---
 import { getCollection, render } from 'astro:content';
+import { kopfStil } from '../../data/kopf';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE } from '../../data/site';
 import { formatDatum, istEmail, kategorieSlug, sortiereBeitraege } from '../../data/hilfen';
@@ -17,7 +18,7 @@ const { Content } = await render(beitrag);
 <BaseLayout titel={d.titel} beschreibung={d.zusammenfassung} typ="article" datum={d.datum}>
   <div class="seite inhalt">
     <article>
-      <header class="seitenkopf">
+      <header class="seitenkopf" style={kopfStil('beitraege')}>
         <p class="oberzeile">
           <a href="/beitraege/">Beiträge</a> ·
           <a href={`/beitraege/kategorie/${kategorieSlug(d.kategorie)}/`}>{d.kategorie}</a>

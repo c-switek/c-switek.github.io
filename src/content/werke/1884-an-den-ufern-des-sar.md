@@ -19,6 +19,11 @@ uebersetzung:
 >
 > (Klappentext zu *Rosalía de Castro: En las orillas del Sar – An den Ufern des Sar. Gedichte spanisch und deutsch*, nach der Übersetzung von Fritz Vogelgsang, Insel Verlag, 1987)
 
+<figure class="bild rechts">
+  <img src="/images/an-den-ufern-des-sar-im-regal.jpg" alt="Buchrücken An den Ufern des Sar im Regal" width="900" height="675" loading="lazy">
+  <figcaption><em>An den Ufern des Sar</em> im Bücherregal.</figcaption>
+</figure>
+
 Im Folgenden gebe ich das Inhaltsverzeichnis der Inselausgabe wieder (Quelle: Deutsche Nationalbibliothek).
 
 <details>
@@ -243,8 +248,3 @@ Nachwort 321
 ```
 
 </details>
-
-<figure class="bild">
-  <img src="/images/an-den-ufern-des-sar-im-regal.jpg" alt="Buchrücken An den Ufern des Sar im Regal" width="900" height="675" loading="lazy">
-  <figcaption><em>An den Ufern des Sar</em> im Bücherregal.</figcaption>
-</figure>

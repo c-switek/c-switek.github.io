@@ -14,9 +14,19 @@ uebersetzung:
   isbn: "978-3-384-07070-8"
 ---
 
+<figure class="bild rechts">
+  <img src="/images/letras-galegas-1963-plakat.jpg" alt="Plakat zum Día das Letras Galegas 1963" width="1000" height="750" loading="lazy">
+  <figcaption>Plakat zum Día das Letras Galegas 1963, dem ersten Tag der galicischen Literatur, der Rosalía de Castro und den <em>Cantares gallegos</em> gewidmet war (100 Jahre nach Erscheinen).</figcaption>
+</figure>
+
 Der Gedichtband *Galicische Lieder* – *Cantares gallegos* aus dem Jahr 1863 wird auch als die Bibel oder der Heilige Gral der Galicier bezeichnet. In ihren Variationen zu dem mündlich überlieferten Liedgut arbeitet Rosalía de Castro die Essenz Galiciens heraus.
 
 Die *Galicischen Lieder* markieren zugleich den Ausgangspunkt für eine Renaissance der kulturpolitischen Bewegung in Galicien, die als *rexurdimento* in die Geschichte eingegangen ist, und den Beginn der modernen galicischen Literatur. Die in der Tat wenigen Veröffentlichungen auf Galicisch in der Zeit vom 15. bis zum 18. Jahrhundert rechtfertigen nicht die Marginalisierung durch die Literaturgeschichtsschreibung. Das Galicische wurde bis weit ins 19. Jahrhundert hinein diskreditiert, indem z. B. behauptet wurde, es sei lediglich ein Dialekt und keine Literatursprache. Diese sprachwissenschaftlich nicht haltbare Provokation könnte als ein Grund für die späteren Autonomiebestrebungen gesehen werden, die sich unter anderem auf das Argument einer eigenen Sprache berufen.
+
+<figure class="bild rechts">
+  <img src="/images/fluss-anllons-verdes.jpg" alt="Der Fluss Anllóns in Verdes" width="1000" height="669" loading="lazy">
+  <figcaption>Der Fluss Anllóns in Verdes – Coristanco. Foto mit freundlicher Genehmigung von Santiago Pazos Ramos © 2000.</figcaption>
+</figure>
 
 Die Thematisierung des soziokulturellen Brauchtums, die Begeisterung für die galicische Landschaft, Natur und Folklore dominieren in den *Galicischen Liedern*. Neben Gedichten der Lobpreisung Galiciens stehen aber auch einige, die in deutlichen Worten die herrschenden Vorurteile widerlegen und die Verachtung gegenüber Galicien zurückweisen.
 
@@ -70,16 +80,10 @@ Die Thematisierung des soziokulturellen Brauchtums, die Begeisterung für die ga
 
 </details>
 
-**Buchausgabe:** Rosalía de Castro: *Werke IV. Gedichte (1863/1872): Galicische Lieder.* Galicisch/Deutsch. Übersetzung, Vorwort, Einleitung und Anmerkungen von Christian Switek. Edition Switek 0004, 1. Auflage 2023. Druck und Distribution: tredition. ISBN 978-3-384-07070-8 (Printausgabe).
+**Buchausgabe:** Rosalía de Castro: *Werke IV. Gedichte (1863/1872): Galicische Lieder.* Galicisch/Deutsch. Übersetzung, Vorwort, Einleitung und Anmerkungen von Christian Switek. Edition Switek 0004, Erste Auflage 2023. Druck und Distribution: tredition GmbH, Heinz-Beusen-Stieg 5, 22926 Ahrensburg. ISBN 978-3-384-07070-8 (Printausgabe). Titel des Originals: *Cantares gallegos*; die Urausgabe erschien 1863 in Vigo, die zweite, erweiterte Ausgabe 1872 in Madrid.
+
+**Rezension:** Aurora López und Andrés Pociña haben die Übersetzung in *Follas Novas* 9 besprochen: [Rezension (PDF)](https://follasnovas.rosalia.gal/wp-content/uploads/2025/05/BibliografiaAuroraPocinha.pdf).
+
+**Leseproben:** [Widmung / Dedicatoria](/leseproben/widmung-galicische-lieder/), [Prolog](/leseproben/prolog-der-galicischen-lieder/), [Gedicht 15: Adiós, ríos; adiós, fontes](/leseproben/adios-rios-adios-fontes/).
 
 Weitere Informationen zur deutschen Übersetzung: c.switek@googlemail.com.
-
-<figure class="bild">
-  <img src="/images/letras-galegas-1963-plakat.jpg" alt="Plakat zum Día das Letras Galegas 1963" width="1000" height="750" loading="lazy">
-  <figcaption>Plakat zum Día das Letras Galegas 1963, dem ersten Tag der galicischen Literatur, der Rosalía de Castro und den <em>Cantares gallegos</em> gewidmet war (100 Jahre nach Erscheinen).</figcaption>
-</figure>
-
-<figure class="bild">
-  <img src="/images/fluss-anllons-verdes.jpg" alt="Der Fluss Anllóns in Verdes" width="1000" height="669" loading="lazy">
-  <figcaption>Der Fluss Anllóns in Verdes – Coristanco. Foto mit freundlicher Genehmigung von Santiago Pazos Ramos © 2000.</figcaption>
-</figure>

@@ -842,7 +842,7 @@ figure.bild figcaption { font-size: 0.85rem; color: var(--grau, #555); margin-to
   z-index: -1;
   background-image:
     linear-gradient(90deg, var(--papier) 0%, var(--papier) 32%, rgba(251, 250, 245, 0.55) 60%, rgba(251, 250, 245, 0) 100%),
-    url('/images/kopf-collage.jpg');
+    var(--kopfbild, url('/images/kopf-collage.jpg'));
   background-size: 100% 100%, auto 100%;
   background-position: center, right center;
   background-repeat: no-repeat;
@@ -853,7 +853,7 @@ figure.bild figcaption { font-size: 0.85rem; color: var(--grau, #555); margin-to
   width: 62%;
   background-image:
     linear-gradient(90deg, var(--papier) 0%, rgba(251, 250, 245, 0.7) 28%, rgba(251, 250, 245, 0) 62%, rgba(251, 250, 245, 0) 86%, var(--papier) 100%),
-    url('/images/kopf-collage.jpg');
+    var(--kopfbild, url('/images/kopf-collage.jpg'));
   background-position: center, center;
 }
 @media (max-width: 40rem) {
@@ -861,7 +861,7 @@ figure.bild figcaption { font-size: 0.85rem; color: var(--grau, #555); margin-to
   .seitenkopf::before {
     background-image:
       linear-gradient(90deg, var(--papier) 0%, rgba(251, 250, 245, 0.75) 100%),
-      url('/images/kopf-collage.jpg');
+      var(--kopfbild, url('/images/kopf-collage.jpg'));
   }
   .hero::before {
     width: 100%;
@@ -900,3 +900,35 @@ figure.bild.klein { max-width: 13rem; }
 /* Startseite: Bandliste */
 .baende { padding-left: 1.2rem; font-size: 0.92rem; line-height: 1.5; }
 .baende li { margin-bottom: 0.8rem; }
+
+/* Seiten mit Bildern: Text links, Bilder in fester Spalte rechts */
+figure.bild.gross { max-width: 22rem; }
+.prosa:has(figure.bild) { max-width: var(--breit); }
+.prosa:has(figure.bild) > *:not(figure) { max-width: 44rem; }
+.prosa:has(figure.bild) figure.bild.rechts {
+  float: right;
+  clear: right;
+  width: 18rem;
+  max-width: 18rem;
+  margin: 0.3rem 0 1.2rem 2rem;
+}
+.prosa:has(figure.bild) figure.bild.rechts.klein { width: 14rem; max-width: 14rem; }
+.prosa:has(figure.bild) figure.bild.rechts.gross { width: 20rem; max-width: 20rem; }
+/* mittlere Bildschirmbreite: Bilder wieder im Text, Text nutzt die Breite */
+@media (max-width: 70rem) {
+  .prosa:has(figure.bild) > *:not(figure) { max-width: none; }
+  .prosa:has(figure.bild) figure.bild.rechts,
+  .prosa:has(figure.bild) figure.bild.rechts.gross { width: 16rem; max-width: 16rem; margin-left: 1.5rem; }
+  .prosa:has(figure.bild) figure.bild.rechts.klein { width: 13rem; max-width: 13rem; }
+}
+@media (max-width: 44rem) {
+  .prosa:has(figure.bild) figure.bild.rechts,
+  .prosa:has(figure.bild) figure.bild.rechts.klein,
+  .prosa:has(figure.bild) figure.bild.rechts.gross { float: none; width: auto; max-width: 22rem; margin: 1.2rem 0; }
+}
+
+/* Floats nicht über das Seitenende hinausragen lassen; Galerie in voller Breite */
+.prosa::after { content: ''; display: table; clear: both; }
+.prosa:has(figure.bild) > .galerie,
+.prosa:has(figure.bild) > .bildnachweis { max-width: none; clear: both; }
+.prosa:has(figure.bild) h2 { clear: both; }
