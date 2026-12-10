@@ -34,6 +34,6 @@ Rosalía de Castro de Murguía
 
 %%%
 
-Die Widmung eröffnet meine Ausgabe der Galicischen Lieder (Werke IV, Edition Switek 0004, Erste Auflage 2023, Druck und Distribution: tredition GmbH, Ahrensburg; ISBN 978-3-384-07070-8). Titel des Originals: Cantares gallegos. Die Urausgabe erschien 1863 in Vigo, die zweite, erweiterte Ausgabe 1872 in Madrid.
+Die Widmung eröffnet Rosalía de Castros Ausgabe der Galicischen Lieder (Werke IV, Edition Switek 0004, Erste Auflage 2023, Druck und Distribution: tredition GmbH, Ahrensburg; ISBN 978-3-384-07070-8). Titel des Originals: Cantares gallegos. Die Urausgabe erschien 1863 in Vigo, die zweite, erweiterte Ausgabe 1872 in Madrid.
 
 Zu dieser Übersetzung liegt eine ausführliche Besprechung von Aurora López und Andrés Pociña vor, erschienen in Follas Novas 9: https://follasnovas.rosalia.gal/wp-content/uploads/2025/05/BibliografiaAuroraPocinha.pdf
