@@ -584,7 +584,13 @@ p {
   color: var(--leise);
   margin-top: 1rem;
 }
+@media (max-width: 70rem) {
+  .prosa:has(figure.bild) .bildpaar { width: 20rem; margin-left: 1.5rem; }
+  .prosa:has(figure.bild) .bildpaar figure.bild.rechts, .prosa:has(figure.bild) .bildpaar figure.bild.rechts.klein { width: 9.6rem; max-width: 9.6rem; }
+}
 @media (max-width: 44rem) {
+  .prosa:has(figure.bild) .bildpaar { float: none; display: block; width: auto; margin: 1.2rem 0; }
+  .prosa:has(figure.bild) .bildpaar figure.bild.rechts { margin: 0 0 1.2rem; }
   .synopse-kopf {
     display: none;
   }
@@ -910,9 +916,29 @@ figure.bild.gross { max-width: 22rem; }
   width: 12rem;
   max-width: 12rem;
   margin: 0.3rem 0 1.2rem 0.8rem;
+  clear: right;
 }
 .prosa:has(figure.bild) figure.bild.rechts.klein { width: 10.5rem; max-width: 10.5rem; }
 .prosa:has(figure.bild) figure.bild.rechts.gross { width: 20rem; max-width: 20rem; clear: right; margin-left: 2rem; }
+
+/* Zwei Bilder nebeneinander in der Randspalte */
+.prosa:has(figure.bild) .bildpaar {
+  float: right;
+  clear: right;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  width: 24.8rem;
+  margin: 0.3rem 0 1.2rem 1.2rem;
+}
+.prosa:has(figure.bild) .bildpaar figure.bild.rechts,
+.prosa:has(figure.bild) .bildpaar figure.bild.rechts.klein {
+  float: none;
+  clear: none;
+  width: 12rem;
+  max-width: 12rem;
+  margin: 0;
+}
 @media (max-width: 70rem) {
   .prosa:has(figure.bild) > *:not(figure) { max-width: none; }
   .prosa:has(figure.bild) figure.bild.rechts,

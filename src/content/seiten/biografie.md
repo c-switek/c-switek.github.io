@@ -30,17 +30,18 @@ Es gilt als bewiesen, dass Castros leibliche Mutter Teresa ihre einzige Tochter 
 
 ## Das Liceo und die Freunde
 
+<div class="bildpaar">
 <figure class="bild rechts klein">
   <img src="/images/aurelio-aguirre.jpg" alt="Porträt des Dichters Aurelio Aguirre" width="728" height="900" loading="lazy">
   <figcaption>Aurelio Aguirre (1833–1858): Porträt des Dichters, welches mit Thomas V. firmiert ist. Die Abbildung entstammt den sehr selten gewordenen Teildrucken zu dem von Aurelio Aguirre geplanten Werk „Ensayos poéticos“ – „Poetische Essays“, welche das Instituto de Estudos Galegos Padre Sarmiento – Institut für Galicien-Studien Pater Sarmiento in Teilen aufbewahrt. Die Teildrucke der „Ensayos poéticos“ sind zwischen 1858 und 1859 veröffentlicht worden. [Public domain], via <a href="https://gl.wikipedia.org/wiki/Ficheiro:AurelioAguirre_4.jpg">Wikimedia Commons</a>.</figcaption>
 </figure>
-
-Die Außergewöhnlichkeit ihres Charakters, ihre Intelligenz und ihr kulturelles Interesse führen Castro schon bald in die Kreise des Liceo de Santiago, wo Studenten und Intellektuelle wie Eduardo Pondal oder die intimen Freunde Aurelio Aguirre und Manuel Murguía ein und aus gehen.
-
 <figure class="bild rechts klein">
   <img src="/images/eduardo-pondal.jpg" alt="Der Dichter Eduardo Pondal" width="300" height="467" loading="lazy">
   <figcaption>Eduardo María González Pondal Abente (1835–1917) ist als Dichter der galicischen Nationalhymne berühmt geworden. Auf 1859 datiertes Foto unbekannter Herkunft. [Public domain], via <a href="https://gl.wikipedia.org/wiki/Ficheiro:Eduardopondal.jpg">Wikimedia Commons</a>.</figcaption>
 </figure>
+</div>
+
+Die Außergewöhnlichkeit ihres Charakters, ihre Intelligenz und ihr kulturelles Interesse führen Castro schon bald in die Kreise des Liceo de Santiago, wo Studenten und Intellektuelle wie Eduardo Pondal oder die intimen Freunde Aurelio Aguirre und Manuel Murguía ein und aus gehen.
 
 1852 spielt sie dort erstmals die Hauptrolle im Stück *Rosmunda* von Gil y Zárate.
 
@@ -63,17 +64,18 @@ Nach dem Umzug der Familie nach Santiago de Compostela bringt Castro dort sieben
 
 ## Die ersten Romane
 
+<div class="bildpaar">
 <figure class="bild rechts">
   <img src="/images/la-hija-del-mar-titelblatt.jpg" alt="Titelblatt von La hija del mar" width="675" height="900" loading="lazy">
   <figcaption>Titelblatt von <em>La hija del mar</em>, Madrid: Librería de C. Bailly-Baillière.</figcaption>
 </figure>
-
-Und noch im gleichen Jahr veröffentlicht Castro in Vigo mit Hilfe ihres Gatten ihren ersten Roman, der nicht nur das galicische Leben costumbristisch beschreibt, sondern auch die Problematik der Waisenkinder, der alleinstehenden Frauen und der maskulinen Unberechenbarkeit aufnimmt. [*La hija del mar* – *Die Tochter des Meeres*](/werke/1859-die-tochter-des-meeres/) steht eine persönliche Dankwidmung an Murguía voran.
-
 <figure class="bild rechts klein">
   <img src="/images/rosalia-unbekannt.jpg" alt="Rosalía de Castro, Foto unbekannter Herkunft" width="425" height="600" loading="lazy">
   <figcaption>Rosalía de Castro: Foto unbekannter Herkunft (PD). 1850er–1860er Jahre?</figcaption>
 </figure>
+</div>
+
+Und noch im gleichen Jahr veröffentlicht Castro in Vigo mit Hilfe ihres Gatten ihren ersten Roman, der nicht nur das galicische Leben costumbristisch beschreibt, sondern auch die Problematik der Waisenkinder, der alleinstehenden Frauen und der maskulinen Unberechenbarkeit aufnimmt. [*La hija del mar* – *Die Tochter des Meeres*](/werke/1859-die-tochter-des-meeres/) steht eine persönliche Dankwidmung an Murguía voran.
 
 1861 veröffentlicht Castro in Madrid den langen Feuilletonroman [*Flavio*](/werke/1861-flavio/) in der Zeitschrift *Crónica de ambos mundos* – *Chronik beider Welten*, der bald darauf auch in Buchform erscheint: Die Wankelmütigkeit der Gefühle des Helden führt zu einem desillusionierenden, ja schockierenden Ende. Liebe und Ehre von Mann und Frau werden hier als zwei genderspezifisch gegensätzliche Konstanten der spanischen Gesellschaft im 19. Jahrhundert vorgestellt.
 
@@ -90,31 +92,33 @@ Der Tod der Mutter im darauffolgenden Jahr (1862) trifft Castro sehr hart. Sie v
 
 ## *Cantares gallegos*
 
-<figure class="bild rechts">
-  <img src="/images/cantares-gallegos-1863.jpg" alt="Titelblatt der Cantares Gallegos, 1863" width="455" height="739" loading="lazy">
-  <figcaption>Titelblatt der <em>Cantares Gallegos</em>, 1863. Kopie der Faksimileausgabe der Xunta de Galicia aus dem Jahr 2013.</figcaption>
-</figure>
-
+<div class="bildpaar">
 <figure class="bild rechts klein">
   <img src="/images/rosalia-cardarelly.jpg" alt="Rosalía de Castro, Foto von María Cardarelly" width="433" height="600" loading="lazy">
   <figcaption>Rosalía de Castro: Foto von María Cardarelly um 1863 in Santiago de Compostela (PD). Mit freundlicher Genehmigung von Mercedes Fernández-Couto Tellader, Mitglied der Königlich Galicischen Akademie – Real Academia Galega (RAG). Quelle: Real Academia Galega. Arquivo.</figcaption>
 </figure>
+<figure class="bild rechts">
+  <img src="/images/cantares-gallegos-1863.jpg" alt="Titelblatt der Cantares Gallegos, 1863" width="455" height="739" loading="lazy">
+  <figcaption>Titelblatt der <em>Cantares Gallegos</em>, 1863. Kopie der Faksimileausgabe der Xunta de Galicia aus dem Jahr 2013.</figcaption>
+</figure>
+</div>
 
 1863 erscheint auch Rosalía de Castros erste galicische Gedichtsammlung: [*Cantares gallegos* – *Galicische Lieder*](/werke/1863-galicische-lieder/). An der Veröffentlichung ist maßgeblich Manuel Murguía beteiligt. Er initiierte das Projekt anfänglich ohne das Wissen der Autorin, was zu Zwistigkeiten unter den Eheleuten führt. Castro und Murguía verfolgen verschiedene Absichten mit ihren schriftstellerischen Tätigkeiten. Die *Cantares gallegos* gelten in der galicischen Literaturgeschichte als Neubeginn der galicischen Literatur der Neuzeit. Denn seit dem ausklingenden Mittelalter wurde immer weniger auf Galicisch geschrieben. Das ehemalige Prestige des Galicischen als Literatursprache war bis ins 19. Jahrhundert zunehmend verfallen. Castro erweckt durch die Verschriftlichung der oral tradierten Volkslieder (den sogenannten *cantigas*, *cantares* oder *coplas*) in eigenen Variationen das Interesse an der traditionellen Lyrik. Galicische Gedichtsammlungen wie die des mittelalterlichen Königs Alfons des Weisen schlummern zu dieser Zeit noch in Vergessenheit.
 
 ## Erzählungen und Romane
 
+<div class="bildpaar">
 <figure class="bild rechts">
   <img src="/images/a-seara-serra-do-courel.jpg" alt="A Seara in der Serra do Courel" width="570" height="622" loading="lazy">
   <figcaption>A Seara. Serra do Courel. Foto mit freundlicher Genehmigung von Santiago Pazos Ramos © 2010.</figcaption>
 </figure>
-
-In [*Ruinas* – *Ruinen*](/werke/1866-ruinen/), einer Erzählung, die Castro 1866 in mehreren Folgen wiederum in der Zeitschrift *El Museo Universal* veröffentlicht, beschreibt sie mittels dreier Figuren drei für Galicien typische Charaktere und ihre bewegenden Schicksale.
-
 <figure class="bild rechts">
   <img src="/images/offenes-buch-fraktur-muschel.jpg" alt="Foto von Christian Switek, 2015" width="900" height="675" loading="lazy">
   <figcaption>Foto Christian Switek © 2015.</figcaption>
 </figure>
+</div>
+
+In [*Ruinas* – *Ruinen*](/werke/1866-ruinen/), einer Erzählung, die Castro 1866 in mehreren Folgen wiederum in der Zeitschrift *El Museo Universal* veröffentlicht, beschreibt sie mittels dreier Figuren drei für Galicien typische Charaktere und ihre bewegenden Schicksale.
 
 Auf dem 1985 in Santiago de Compostela zur Erinnerung an Rosalía de Castros Todestag abgehaltenen Kongress entdeckt die Literaturwissenschaft schließlich auch den Wert von Castros Werken in Prosa. Das mag auch ein Grund dafür sein, dass ihr 1867 veröffentlichter Roman [*El caballero de las botas azules* – *Der Ritter mit den blauen Stiefeln*](/werke/1867-der-ritter-mit-den-blauen-stiefeln/) 1995 eine moderne Edition erlebt und so wieder von einem breiten spanischsprachigen Publikum rezipiert werden kann.
 
@@ -122,17 +126,18 @@ Auf dem 1985 in Santiago de Compostela zur Erinnerung an Rosalía de Castros Tod
 
 Nach der September-Revolution von 1868 verlässt Castro zusammen mit Murguía Galicien und lebt mit ihm bis 1870 in Simancas. Dort entsteht der Großteil der Gedichte, die sie 1880 in [*Follas novas* – *Neue Blätter*](/werke/1880-neue-blaetter/) zusammenfasst, ihrer zweiten und letzten Gedichtsammlung auf Galicisch.
 
+<div class="bildpaar">
 <figure class="bild rechts">
   <img src="/images/marinehafen-la-coruna.jpg" alt="Der Marinehafen in La Coruña" width="900" height="616" loading="lazy">
   <figcaption>Marinehafen in La Coruña. Foto mit freundlicher Genehmigung von Santiago Pazos Ramos © 2009.</figcaption>
 </figure>
-
-Von 1871 bis 1875 lebt Castro in La Coruña. Nachdem Castro 1872 zum Ehrenmitglied der „Wohltätigkeitsgesellschaft der Galiciengebürtigen auf Havanna“ ernannt wird, beginnt sie mit der Publikationsvorbereitung von *Follas novas*.
-
 <figure class="bild rechts">
   <img src="/images/follas-novas-buchdeckel.jpg" alt="Buchdeckel der Follas Novas" width="363" height="568" loading="lazy">
   <figcaption>Kopie des Buchdeckels von Rosalía de Castros zweiter Gedichtsammlung auf Galicisch, <em>Follas novas</em> – <em>Neue Blätter</em>.</figcaption>
 </figure>
+</div>
+
+Von 1871 bis 1875 lebt Castro in La Coruña. Nachdem Castro 1872 zum Ehrenmitglied der „Wohltätigkeitsgesellschaft der Galiciengebürtigen auf Havanna“ ernannt wird, beginnt sie mit der Publikationsvorbereitung von *Follas novas*.
 
 1872 bringt sie auch die erweiterte zweite Auflage der *Cantares gallegos* heraus. 1881 wird ein Jahr, in dem Castro eine ganze Reihe von Texten veröffentlicht. Zusammen in einem Band kommen die Novelle tiefenpsychologischen Charakters [*El primer loco (Cuento extraño)* – *Der erste Wahnsinnige (Seltsame Erzählung)*](/werke/1881-der-erste-wahnsinnige/) und die costumbristische Erzählung [*El Domingo de Ramos (Costumbres gallegas)* – *Der Palmsonntag (Galicische Sitten)*](/werke/1881-der-palmsonntag/) heraus. Die ökologischen Auswirkungen des Raubbaus am Wald durch die Stahlindustrie stellt Castro mit [*Padrón y las inundaciones* – *Padrón und die Überschwemmungen*](/werke/1881-padron-und-die-ueberschwemmungen/) literarisch in ihren sozioökonomischen und historischen Zusammenhängen dar.
 
