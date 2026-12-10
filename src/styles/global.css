@@ -901,25 +901,23 @@ figure.bild.klein { max-width: 13rem; }
 .baende { padding-left: 1.2rem; font-size: 0.92rem; line-height: 1.5; }
 .baende li { margin-bottom: 0.8rem; }
 
-/* Seiten mit Bildern: Text links, Bilder in fester Spalte rechts */
+/* Seiten mit Bildern: Text links, Bilder in der rechten Randspalte (bis zu zwei nebeneinander) */
 figure.bild.gross { max-width: 22rem; }
 .prosa:has(figure.bild) { max-width: var(--breit); }
 .prosa:has(figure.bild) > *:not(figure) { max-width: 44rem; }
 .prosa:has(figure.bild) figure.bild.rechts {
   float: right;
-  clear: right;
-  width: 18rem;
-  max-width: 18rem;
-  margin: 0.3rem 0 1.2rem 2rem;
+  width: 12rem;
+  max-width: 12rem;
+  margin: 0.3rem 0 1.2rem 0.8rem;
 }
-.prosa:has(figure.bild) figure.bild.rechts.klein { width: 14rem; max-width: 14rem; }
-.prosa:has(figure.bild) figure.bild.rechts.gross { width: 20rem; max-width: 20rem; }
-/* mittlere Bildschirmbreite: Bilder wieder im Text, Text nutzt die Breite */
+.prosa:has(figure.bild) figure.bild.rechts.klein { width: 10.5rem; max-width: 10.5rem; }
+.prosa:has(figure.bild) figure.bild.rechts.gross { width: 20rem; max-width: 20rem; clear: right; margin-left: 2rem; }
 @media (max-width: 70rem) {
   .prosa:has(figure.bild) > *:not(figure) { max-width: none; }
   .prosa:has(figure.bild) figure.bild.rechts,
-  .prosa:has(figure.bild) figure.bild.rechts.gross { width: 16rem; max-width: 16rem; margin-left: 1.5rem; }
-  .prosa:has(figure.bild) figure.bild.rechts.klein { width: 13rem; max-width: 13rem; }
+  .prosa:has(figure.bild) figure.bild.rechts.gross { width: 14rem; max-width: 14rem; margin-left: 1.5rem; clear: right; }
+  .prosa:has(figure.bild) figure.bild.rechts.klein { width: 12rem; max-width: 12rem; }
 }
 @media (max-width: 44rem) {
   .prosa:has(figure.bild) figure.bild.rechts,
@@ -931,4 +929,3 @@ figure.bild.gross { max-width: 22rem; }
 .prosa::after { content: ''; display: table; clear: both; }
 .prosa:has(figure.bild) > .galerie,
 .prosa:has(figure.bild) > .bildnachweis { max-width: none; clear: both; }
-.prosa:has(figure.bild) h2 { clear: both; }

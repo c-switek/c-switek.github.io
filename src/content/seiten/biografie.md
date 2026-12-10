@@ -59,11 +59,6 @@ Die jungen Frauen infizieren sich dort mit Typhus. Castro überlebt die tödlich
 
 Im Frühjahr 1857 veröffentlicht sie [*La flor* – *Die Blume*](/werke/1857-die-blume/). Ihr Erstlingswerk wird von Manuel Murguía in einer Zeitungskritik sehr wohlwollend besprochen, und so scheint der Grundstein für eine nicht nur literarische Zusammenarbeit gelegt worden zu sein: Im Juli 1858 veröffentlicht sie den für die Literatur von Frauen wichtigen Text *Lieders* (sic), und am 10. Oktober des nämlichen Jahres findet die Heirat mit Manuel Murguía statt.
 
-<figure class="bild rechts klein">
-  <img src="/images/rosalia-unbekannt.jpg" alt="Rosalía de Castro, Foto unbekannter Herkunft" width="425" height="600" loading="lazy">
-  <figcaption>Rosalía de Castro: Foto unbekannter Herkunft (PD). 1850er–1860er Jahre?</figcaption>
-</figure>
-
 Nach dem Umzug der Familie nach Santiago de Compostela bringt Castro dort sieben Monate später, am 12. Mai 1859, ihr erstes von sechs Kindern zur Welt: die Tochter Alejandra.
 
 ## Die ersten Romane
@@ -74,6 +69,11 @@ Nach dem Umzug der Familie nach Santiago de Compostela bringt Castro dort sieben
 </figure>
 
 Und noch im gleichen Jahr veröffentlicht Castro in Vigo mit Hilfe ihres Gatten ihren ersten Roman, der nicht nur das galicische Leben costumbristisch beschreibt, sondern auch die Problematik der Waisenkinder, der alleinstehenden Frauen und der maskulinen Unberechenbarkeit aufnimmt. [*La hija del mar* – *Die Tochter des Meeres*](/werke/1859-die-tochter-des-meeres/) steht eine persönliche Dankwidmung an Murguía voran.
+
+<figure class="bild rechts klein">
+  <img src="/images/rosalia-unbekannt.jpg" alt="Rosalía de Castro, Foto unbekannter Herkunft" width="425" height="600" loading="lazy">
+  <figcaption>Rosalía de Castro: Foto unbekannter Herkunft (PD). 1850er–1860er Jahre?</figcaption>
+</figure>
 
 1861 veröffentlicht Castro in Madrid den langen Feuilletonroman [*Flavio*](/werke/1861-flavio/) in der Zeitschrift *Crónica de ambos mundos* – *Chronik beider Welten*, der bald darauf auch in Buchform erscheint: Die Wankelmütigkeit der Gefühle des Helden führt zu einem desillusionierenden, ja schockierenden Ende. Liebe und Ehre von Mann und Frau werden hier als zwei genderspezifisch gegensätzliche Konstanten der spanischen Gesellschaft im 19. Jahrhundert vorgestellt.
 
@@ -86,11 +86,6 @@ Und noch im gleichen Jahr veröffentlicht Castro in Vigo mit Hilfe ihres Gatten 
 
 Nach ihrer Reise mit ihrem Gatten nach Alicante und Murcia veröffentlicht Castro im November 1861 ihr erstes Gedicht auf Galicisch: *¡Adiós qu’eu voume!* in der Madrider Zeitschrift *El Museo Universal* – *Das Universalmuseum*. Hier thematisiert sie erstmals die Schönheit Galiciens und ihre Liebe zur Heimat. Sie wird schwer krank und kehrt im Dezember zu Mutter und Tochter nach Santiago de Compostela zurück.
 
-<figure class="bild rechts klein">
-  <img src="/images/rosalia-cardarelly.jpg" alt="Rosalía de Castro, Foto von María Cardarelly" width="433" height="600" loading="lazy">
-  <figcaption>Rosalía de Castro: Foto von María Cardarelly um 1863 in Santiago de Compostela (PD). Mit freundlicher Genehmigung von Mercedes Fernández-Couto Tellader, Mitglied der Königlich Galicischen Akademie – Real Academia Galega (RAG). Quelle: Real Academia Galega. Arquivo.</figcaption>
-</figure>
-
 Der Tod der Mutter im darauffolgenden Jahr (1862) trifft Castro sehr hart. Sie verarbeitet diese Erfahrung literarisch in ihrer 1863 veröffentlichten Gedichtsammlung [*A mi madre* – *Für meine Mutter*](/werke/1863-fuer-meine-mutter/).
 
 ## *Cantares gallegos*
@@ -98,6 +93,11 @@ Der Tod der Mutter im darauffolgenden Jahr (1862) trifft Castro sehr hart. Sie v
 <figure class="bild rechts">
   <img src="/images/cantares-gallegos-1863.jpg" alt="Titelblatt der Cantares Gallegos, 1863" width="455" height="739" loading="lazy">
   <figcaption>Titelblatt der <em>Cantares Gallegos</em>, 1863. Kopie der Faksimileausgabe der Xunta de Galicia aus dem Jahr 2013.</figcaption>
+</figure>
+
+<figure class="bild rechts klein">
+  <img src="/images/rosalia-cardarelly.jpg" alt="Rosalía de Castro, Foto von María Cardarelly" width="433" height="600" loading="lazy">
+  <figcaption>Rosalía de Castro: Foto von María Cardarelly um 1863 in Santiago de Compostela (PD). Mit freundlicher Genehmigung von Mercedes Fernández-Couto Tellader, Mitglied der Königlich Galicischen Akademie – Real Academia Galega (RAG). Quelle: Real Academia Galega. Arquivo.</figcaption>
 </figure>
 
 1863 erscheint auch Rosalía de Castros erste galicische Gedichtsammlung: [*Cantares gallegos* – *Galicische Lieder*](/werke/1863-galicische-lieder/). An der Veröffentlichung ist maßgeblich Manuel Murguía beteiligt. Er initiierte das Projekt anfänglich ohne das Wissen der Autorin, was zu Zwistigkeiten unter den Eheleuten führt. Castro und Murguía verfolgen verschiedene Absichten mit ihren schriftstellerischen Tätigkeiten. Die *Cantares gallegos* gelten in der galicischen Literaturgeschichte als Neubeginn der galicischen Literatur der Neuzeit. Denn seit dem ausklingenden Mittelalter wurde immer weniger auf Galicisch geschrieben. Das ehemalige Prestige des Galicischen als Literatursprache war bis ins 19. Jahrhundert zunehmend verfallen. Castro erweckt durch die Verschriftlichung der oral tradierten Volkslieder (den sogenannten *cantigas*, *cantares* oder *coplas*) in eigenen Variationen das Interesse an der traditionellen Lyrik. Galicische Gedichtsammlungen wie die des mittelalterlichen Königs Alfons des Weisen schlummern zu dieser Zeit noch in Vergessenheit.
