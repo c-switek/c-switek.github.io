@@ -63,7 +63,8 @@ export const NAVIGATION: MenuItem[] = [
     href: '/literatur/',
     kinder: [
       { text: 'Literatur', href: '/literatur/' },
-      { text: 'Etymologien Isidors von Sevilla', href: '/literatur/etymologien-isidors-von-sevilla/' },
+      { text: 'Ausgaben 1857–1863', href: '/literatur/ausgaben/' },
+      { text: 'Sekundärliteratur', href: '/literatur/sekundaerliteratur/' },
       { text: 'Rosalía in deutscher Übersetzung', href: '/literatur/uebersetzungen/' },
     ],
   },
