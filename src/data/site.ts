@@ -51,9 +51,8 @@ export const NAVIGATION: MenuItem[] = [
     href: '/rezeption/',
     kinder: [
       { text: 'Rezeption', href: '/rezeption/' },
-      { text: 'Zitate', href: '/rezeption/zitate/' },
       { text: 'Briesemeister (1959)', href: '/rezeption/briesemeister/' },
-      { text: 'Forschungsvorhaben', href: '/rezeption/forschung/' },
+      { text: 'Notizen zur deutschsprachigen Rezeption', href: '/beitraege/notizen-zur-deutschsprachigen-rezeption/' },
     ],
   },
   { text: 'Musik', href: '/musik/' },
@@ -63,7 +62,7 @@ export const NAVIGATION: MenuItem[] = [
     href: '/literatur/',
     kinder: [
       { text: 'Literatur', href: '/literatur/' },
-      { text: 'Ausgaben 1857–1863', href: '/literatur/ausgaben/' },
+      { text: 'Ausgaben 1857–1885', href: '/literatur/ausgaben/' },
       { text: 'Sekundärliteratur', href: '/literatur/sekundaerliteratur/' },
       { text: 'Rosalía in deutscher Übersetzung', href: '/literatur/uebersetzungen/' },
     ],
