@@ -9,6 +9,8 @@ Im Folgenden liste ich chronologisch Publikationen auf, die für die deutschspra
 
 Ich freue mich über Hinweise zu weiteren deutschsprachigen Veröffentlichungen über Rosalía de Castro, die in dieser Liste fehlen: c.switek@googlemail.com
 
+Einen Blick in deutschsprachige Literaturlexika von 1923 bis 2009 bietet der Beitrag [Notizen zur deutschsprachigen Rezeption Rosalía de Castros in Deutschland](/beitraege/notizen-zur-deutschsprachigen-rezeption/). Weitere Beiträge zur Rezeption folgen.
+
 Die deutschsprachigen Übersetzungen finden Sie gesondert unter [Rosalía in deutscher Übersetzung](/literatur/uebersetzungen/). Einen weiteren Überblick zu Leben und Werk sowie einige bibliografische Angaben bietet [Wikipedia](https://de.wikipedia.org/wiki/Rosal%C3%ADa_de_Castro).
 
 ## 1959 – Dietrich Briesemeister
