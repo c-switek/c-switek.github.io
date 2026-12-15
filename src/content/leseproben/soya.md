@@ -1,11 +1,12 @@
 ---
-titel: "¡Soya! – Soya!"
-werk: "1880-neue-blaetter"
-originalSprache: "gl"
-uebersetzer: "Christian Switek"
-quelle: "Rosalía de Castro: Follas novas, 1880 (Buch II, „Do íntimo“, S. 77); Orthografie der Erstausgabe"
+titel: ¡Soya! – Soya!
+werk: 1880-neue-blaetter
+originalSprache: gl
+uebersetzer: Christian Switek
+quelle: >-
+  Rosalía de Castro: Follas novas, 1880 (Buch II, „Do íntimo“, S. 77);
+  Orthografie der Erstausgabe
 ---
-
 Eran craro los-dias,¹
 Risoña-l’as mañáns,
 Y era a tristeza sua
@@ -50,4 +51,4 @@ liegt Soya begraben.
 
 %%%
 
-¹ Das Gedicht steht in *Follas novas* am Ende des zweiten Buchs, „Do íntimo“ (dt.: „Aus dem Innersten“). Soya ist hier ein Frauenname. Die Verse sind in der Schreibung der Erstausgabe wiedergegeben, die Apostrophe und Bindestriche (z. B. „craro los-dias“) folgen dem Druck.
+¹ Das Gedicht steht in <em>Follas novas</em> am Ende des zweiten Buchs, „Do íntimo“ (dt.: „Aus dem Innersten“). Soya ist hier ein Frauenname. Die Verse sind in der Schreibung der Erstausgabe wiedergegeben, die Apostrophe und Bindestriche (z. B. „craro los-dias“) folgen dem Druck.
