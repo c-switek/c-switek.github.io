@@ -67,4 +67,21 @@ const seiten = defineCollection({
   }),
 });
 
-export const collections = { werke, beitraege, leseproben, seiten };
+// 5) LESEFASSUNG – vollständige zweisprachige Ausgabe eines Werkes, Kapitel für Kapitel
+// Ordner = Dateiname des Werks, Datei = Kapitel: lesefassung/1859-die-tochter-des-meeres/kapitel-01.md
+// → Adresse /werke/1859-die-tochter-des-meeres/kapitel-01/
+const lesefassung = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/lesefassung' }),
+  schema: z.object({
+    titel: z.string(), // z. B. "Kapitel I. Petri Heil!"
+    titelOriginal: z.string().optional(), // z. B. "Capítulo I. ¡Buena pesca!"
+    kurztitel: z.string().optional(), // für Verzeichnis und Blättern, z. B. "I. Petri Heil!"
+    reihenfolge: z.number(), // 1, 2, 3 … bestimmt die Reihenfolge im Buch
+    originalSprache: z.enum(['gl', 'es']).default('es'),
+    uebersetzer: z.string().optional(),
+    quelle: z.string().optional(), // Textgrundlage des Originals
+    vorspann: z.string().optional(), // Zeilen über dem Text, z. B. Titelblatt; Fußnotenmarken als {1}
+  }),
+});
+
+export const collections = { werke, beitraege, leseproben, seiten, lesefassung };

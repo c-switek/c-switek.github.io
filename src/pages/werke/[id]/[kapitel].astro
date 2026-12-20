@@ -1,0 +1,61 @@
+---
+import { getCollection } from 'astro:content';
+import { kopfStil } from '../../../data/kopf';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Lesetext from '../../../components/Lesetext.astro';
+
+// Dateien liegen unter src/content/lesefassung/<werk-id>/<kapitel>.md
+export async function getStaticPaths() {
+  const alle = await getCollection('lesefassung');
+  const werke = await getCollection('werke');
+  return alle.map((eintrag) => {
+    const [werkId, kapitel] = eintrag.id.split('/');
+    const gleiche = alle
+      .filter((e) => e.id.startsWith(`${werkId}/`))
+      .sort((a, b) => a.data.reihenfolge - b.data.reihenfolge);
+    const i = gleiche.findIndex((e) => e.id === eintrag.id);
+    return {
+      params: { id: werkId, kapitel },
+      props: {
+        eintrag,
+        werk: werke.find((w) => w.id === werkId)!,
+        vorher: gleiche[i - 1] ?? null,
+        nachher: gleiche[i + 1] ?? null,
+      },
+    };
+  });
+}
+
+const { eintrag, werk, vorher, nachher } = Astro.props;
+const d = eintrag.data;
+const adresse = (e: { id: string }) => `/werke/${e.id}/`;
+
+// Dreiteilige Datei: Original %%% Deutsch %%% Anmerkungen
+const teile = (eintrag.body ?? '').split(/^[ \t]*%%%[ \t]*$/m);
+---
+
+<BaseLayout titel={`${d.titel} – ${werk.data.titel}`} beschreibung={`Zweisprachige Lesefassung: ${werk.data.titel}, ${d.titel}`} typ="article">
+  <div class="seite inhalt">
+    <header class="seitenkopf" style={kopfStil('werke')}>
+      <p class="oberzeile"><a href={`/werke/${werk.id}/`}>{werk.data.titel}</a> · Zweisprachige Lesefassung</p>
+      <h1>{d.titel}</h1>
+      {d.titelOriginal && <p><em>{d.titelOriginal}</em></p>}
+    </header>
+
+    <Lesetext
+      original={(teile[0] ?? '').trim()}
+      uebersetzung={(teile[1] ?? '').trim()}
+      anmerkungen={(teile[2] ?? '').trim()}
+      vorspann={d.vorspann}
+      originalSprache={d.originalSprache}
+      uebersetzer={d.uebersetzer}
+      quelle={d.quelle}
+    />
+
+    <nav class="blaettern" aria-label="Kapitel">
+      {vorher ? <a href={adresse(vorher)}>← {vorher.data.kurztitel ?? vorher.data.titel}</a> : <span />}
+      <a href={`/werke/${werk.id}/#lesefassung`}>Inhaltsverzeichnis</a>
+      {nachher ? <a href={adresse(nachher)}>{nachher.data.kurztitel ?? nachher.data.titel} →</a> : <span />}
+    </nav>
+  </div>
+</BaseLayout>

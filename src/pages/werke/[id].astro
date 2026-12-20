@@ -18,6 +18,9 @@ const u = d.uebersetzung;
 const { Content } = await render(werk);
 
 const leseproben = (await getCollection('leseproben')).filter((l) => l.data.werk?.id === werk.id);
+const lesefassung = (await getCollection('lesefassung'))
+  .filter((e) => e.id.startsWith(`${werk.id}/`))
+  .sort((a, b) => a.data.reihenfolge - b.data.reihenfolge);
 
 const beschreibung =
   d.kurzbeschreibung ?? `${d.titel} (${d.originaltitel}, ${jahrText(d)}) von Rosalía de Castro.`;
@@ -58,6 +61,22 @@ const beschreibung =
       <div class="prosa">
         <Content />
       </div>
+
+      {
+        lesefassung.length > 0 && (
+          <section id="lesefassung">
+            <h2>Zweisprachige Lesefassung</h2>
+            <p>Original und deutsche Übersetzung, Absatz für Absatz, mit Anmerkungen. Bereits online:</p>
+            <ul>
+              {lesefassung.map((e) => (
+                <li>
+                  <a href={`/werke/${e.id}/`}>{e.data.titel}</a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
 
       {
         leseproben.length > 0 && (

@@ -1,0 +1,147 @@
+---
+/**
+ * Zweisprachiger Lesetext (Prosa): links das Original, rechts die deutsche Übersetzung,
+ * Absatz für Absatz nebeneinander. Fußnotenmarken stehen im deutschen Text als {1}, {2} …
+ * Die Anmerkungen stehen im dritten Teil der Datei, jede beginnt mit [1], [2] …
+ * Eine Anmerkung darf mehrere Absätze haben (Folgeabsätze ohne Nummer).
+ * In Anmerkungen: *kursiv*, [Text](/interner/link/).
+ */
+interface Props {
+  original: string;
+  uebersetzung: string;
+  anmerkungen?: string;
+  vorspann?: string;
+  originalSprache?: 'gl' | 'es';
+  uebersetzer?: string;
+  quelle?: string;
+}
+const { original, uebersetzung, anmerkungen = '', vorspann = '', originalSprache = 'es', uebersetzer, quelle } = Astro.props;
+const SPRACHNAMEN = { gl: 'Galicisch', es: 'Spanisch' } as const;
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const kursiv = (s: string) => s.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+const verweise = (s: string) =>
+  s.replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a href="$2">$1</a>');
+const marken = (s: string) =>
+  s.replace(/\{(\d+)\}/g, '<sup class="fn"><a id="ref-$1" href="#anm-$1" aria-label="Anmerkung $1">$1</a></sup>');
+const zeilenHtml = (block: string[], mitMarken: boolean) => {
+  const t = block.map((z) => {
+    const e = esc(z.trim());
+    return mitMarken ? marken(e) : e;
+  });
+  return t.join('<br>');
+};
+const zerlegen = (text: string): string[][] =>
+  text
+    .trim()
+    .split(/\r?\n\s*\r?\n/)
+    .map((block) => block.split(/\r?\n/).filter((z) => z.trim() !== ''))
+    .filter((block) => block.length > 0);
+
+const links = zerlegen(original);
+const rechts = zerlegen(uebersetzung);
+const anzahl = Math.max(links.length, rechts.length);
+const paare = Array.from({ length: anzahl }, (_, i) => ({ o: links[i] ?? [], u: rechts[i] ?? [] }));
+
+// Anmerkungen einlesen
+const noten: { nr: number; absaetze: string[] }[] = [];
+for (const block of anmerkungen.trim().split(/\r?\n\s*\r?\n/)) {
+  const b = block.trim();
+  if (!b) continue;
+  const m = b.match(/^\[(\d+)\]\s*([\s\S]*)$/);
+  if (m) noten.push({ nr: Number(m[1]), absaetze: [m[2].replace(/\s*\r?\n\s*/g, ' ')] });
+  else if (noten.length) noten[noten.length - 1].absaetze.push(b.replace(/\s*\r?\n\s*/g, ' '));
+}
+const notenHtml = (s: string) => verweise(kursiv(esc(s)));
+const vorspannZeilen = vorspann.split(/\r?\n/).filter((z) => z.trim() !== '');
+---
+
+<div class="lesetext">
+  {
+    vorspannZeilen.length > 0 && (
+      <p class="vorspann" lang="de" set:html={vorspannZeilen.map((z) => marken(esc(z))).join('<br>')} />
+    )
+  }
+  <figure class="synopse">
+    <div class="synopse-kopf" aria-hidden="true">
+      <span>{SPRACHNAMEN[originalSprache]} (Original)</span>
+      <span class="uebers">Deutsch</span>
+    </div>
+    {
+      paare.map((paar) => (
+        <div class="synopse-zeile">
+          <div class="zelle" lang={originalSprache} data-label={`${SPRACHNAMEN[originalSprache]} (Original)`}>
+            {paar.o.length > 0 && <p set:html={zeilenHtml(paar.o, false)} />}
+          </div>
+          <div class="zelle uebers" lang="de" data-label="Deutsch">
+            {paar.u.length > 0 && <p set:html={zeilenHtml(paar.u, true)} />}
+          </div>
+        </div>
+      ))
+    }
+    {
+      (uebersetzer || quelle) && (
+        <figcaption class="synopse-nachweis">
+          {quelle && <span>Text: {quelle}. </span>}
+          {uebersetzer && <span>Übersetzung: {uebersetzer}.</span>}
+        </figcaption>
+      )
+    }
+  </figure>
+
+  {
+    noten.length > 0 && (
+      <section class="anmerkungen" aria-labelledby="anmerkungen-titel">
+        <h2 id="anmerkungen-titel">Anmerkungen</h2>
+        <ol class="fussnoten">
+          {noten.map((n) => (
+            <li id={`anm-${n.nr}`} value={n.nr}>
+              {n.absaetze.map((a, i) => (
+                <p>
+                  <Fragment set:html={notenHtml(a)} />
+                  {i === n.absaetze.length - 1 && (
+                    <>
+                      {' '}
+                      <a class="zurueck" href={`#ref-${n.nr}`} aria-label={`Zurück zur Textstelle ${n.nr}`}>↩</a>
+                    </>
+                  )}
+                </p>
+              ))}
+            </li>
+          ))}
+        </ol>
+      </section>
+    )
+  }
+</div>
+
+<style is:global>
+  .lesetext .zelle p {
+    margin: 0;
+    line-height: 1.65;
+  }
+  .lesetext .vorspann {
+    text-align: center;
+    margin: 0 0 1.5rem;
+    line-height: 1.7;
+  }
+  .lesetext sup.fn {
+    font-size: 0.7em;
+    line-height: 0;
+    margin-left: 0.1em;
+  }
+  .lesetext sup.fn a,
+  .lesetext .zurueck {
+    text-decoration: none;
+  }
+  .lesetext ol.fussnoten {
+    padding-left: 2rem;
+  }
+  .lesetext ol.fussnoten li {
+    margin-bottom: 0.8rem;
+    padding-left: 0.3rem;
+  }
+  .lesetext ol.fussnoten li p {
+    margin: 0 0 0.5rem;
+  }
+</style>
