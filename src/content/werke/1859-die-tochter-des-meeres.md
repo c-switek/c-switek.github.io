@@ -9,7 +9,7 @@ uebersetzung:
   status: "vorhanden"
   eigene: true
   uebersetzer: "Christian Switek"
-  band: "Werke II: Die Tochter des Meeres"
+  band: "Werke II"
   # TODO: Erscheinungsjahr und ISBN der Übersetzung ergänzen (jahr: ..., isbn: "...")
 ---
 

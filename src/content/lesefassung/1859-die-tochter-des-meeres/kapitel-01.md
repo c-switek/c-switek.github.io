@@ -4,8 +4,8 @@ titelOriginal: "Capítulo I. ¡Buena pesca!"
 kurztitel: "Kapitel I"
 reihenfolge: 2
 originalSprache: "es"
-uebersetzer: "Christian Switek"
-quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung und Anmerkungen: Christian Switek, überarbeitet 2026."
+uebersetzer: "© Christian Switek"
+quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung und Anmerkungen: © Christian Switek, überarbeitet 2026"
 ---
 Era amable y graciosa como un ángel...
 
@@ -207,7 +207,7 @@ Am Strand hörte man Rufen und Gejohle.
 
 »Ein herrlicher Wein!«, rief einer. »Und wenn uns unser guter Kamerad damit beschenken und uns einen Festtag bereiten will, dann schwöre ich bei euch allen und auch bei mir selbst, dass wir trinken werden, und sei es einen ganzen Azumbre{5}.«
 
-»Wir sind fünfundzwanzig«, fügte ein Zweiter hinzu. »Fünfundzwanzig, Andrés..., zähl mal zusammen... das ergibt eine glatte Rechnung, fünfundzwanzig Azumbres..., wir hingegen werden mitnehmen...«
+»Wir sind fünfundzwanzig«, fügte ein Zweiter hinzu. »Fünfundzwanzig, Andrés..., zähl mal zusammen... das ergibt eine glatte Rechnung, fünfundzwanzig Azumbres..., wir hingegen werden...«
 
 Und als der Seemann dies gerade gesagt hatte, machte Andrés eine argwöhnische Geste. Seine Kameraden antworteten seinem Missmut mit fröhlichem Gelächter.
 
@@ -215,7 +215,7 @@ Und als der Seemann dies gerade gesagt hatte, machte Andrés eine argwöhnische 
 
 Feixen und bedeutungsvolle Blicke begleiteten diese Worte, welche sie rasch miteinander wechselten.
 
-»Feuer über meine Kameraden!«, rief Andrés verärgert aus, da er wusste, wem dieses Getuschel galt. »Wenn ihr Durst habt, werde ich euch mit Vergnügen ins Meer tauchen, um euch nach Herzenslust zu betrinken, aber niemals mit meinem wohlgelagerten Wein, es sei denn, er wäre zu Gift geworden.«
+»Zum Henker mit euch!«, rief Andrés verärgert aus, da er wusste, wem dieses Getuschel galt. »Wenn ihr Durst habt, werde ich euch mit Vergnügen ins Meer tauchen, um euch nach Herzenslust zu betrinken, aber niemals mit meinem wohlgelagerten Wein, es sei denn, er wäre zu Gift geworden.«
 
 Einige Männer hoben gleich die Fäuste, um ihm eine passende Antwort auf diese Drohung zu geben; aber die Fischer mussten diese doch sofort wieder herunternehmen, um die Seile wieder festzuhalten, die das Gewicht des Netzes und die Brandung ins Meer zurückzuziehen drohten.
 
@@ -305,7 +305,7 @@ Sanft und süß wie eine Melodie konnte man das kraftlose Jammern eines Neugebor
 
 Was dann in den Seelen jener einfachen Fischer und jener Frauen vorging, von denen die meisten Dichterinnen sind, ohne es zu wissen, und bis zur Erhabenheit empfänglich, ohne es zu bemerken, das seltsame Gefühl, das ihre Herzen angesichts dieser beiden Bilder von Stille und Sturm erfüllte, von unendlicher Reinheit, erhellt von einem Licht voll verheerender Ausdünstungen, wäre unmöglich zu beschreiben; denn es gibt Dinge, die allein die Inspiration hervorbringen, aber nicht enträtseln kann.
 
-Stellt euch ein Geschöpf im Halbschlaf vor, in den Armen jenes rauen Seemannes, der, unempfindlich gegen Stürme, vom Lächeln eines unschuldigen Kindes tief bewegt wird, das ihn ansieht, als flehe es um Mitleid; stellt euch einen vom Himmel herabgestiegenen Engel vor mit seinem goldenen Haar, seinen rosigen Wangen, seinem Mündchen, winzig wie das Blatt der Knospe rosafarbener Margeriten, ein namenloses Ding schließlich, das jedoch berauscht und zugleich läutert mit dem Schein von Unschuld und Heiligkeit, den es um sich verbreitet, und ihr werdet euch eine unvollständige Vorstellung von jenem Bild machen können, das würdig wäre, vom Pinsel Murillos{11} und Rembrandts{12} auf die Leinwand gebracht zu werden, so gegensätzlich sind die Farbtöne, die man darin verwenden müsste.
+Stellt euch ein Geschöpf im Halbschlaf vor, in den Armen jenes rauen Seemannes, der, unempfindlich gegen Stürme, vom Lächeln eines unschuldigen Kindes tief bewegt wird, das ihn ansieht, als flehe es um Mitleid; stellt euch einen vom Himmel herabgestiegenen Engel vor mit seinem goldenen Haar, seinen rosigen Wangen, seinem Mündchen, winzig wie das Blatt der Knospe rosafarbener Margeriten, ein namenloses Ding schließlich, das jedoch berauscht und zugleich läutert mit dem Schein von Unschuld und Heiligkeit, den es um sich verbreitet, und ihr werdet euch eine unvollständige Vorstellung von jenem Bild machen können, das würdig wäre, von der Hand Murillos{11} und Rembrandts{12} auf die Leinwand gebracht zu werden, so gegensätzlich sind die Farbtöne, die man darin verwenden müsste.
 
 »Woher in aller Welt habt ihr dieses Geschöpf?«, fragten einige zugleich. »Hat es eine Meiga{13} in euren Schoß gelegt, oder habt ihr es schlafend auf dem Deck des Bootes gefunden?«
 
@@ -385,9 +385,9 @@ Den Stoff findet Van der Velde in einer alten schlesischen Volkssage vom Mord an
 
 Zur Handlung der spanischen Fassung: Prinzessin Adelma wird gezwungen, den brutalen Batu Khan zu heiraten, und flieht in die schlesische Stadt Neumarkt. Sie konvertiert zum Christentum, nimmt den Namen Dorothea an und heiratet den Ritter Hans von Rothkirch, dem sie ihre Herkunft verschweigt. Der Knecht Kruko, der ihr Geheimnis kennt, verrät sie, als sie seine Annäherungen abweist, an Batu Khan, der nun in Schlesien einfällt. Adelma folgt ihrem Gatten als Mann verkleidet in die Schlacht bei Liegnitz, tötet den Verräter und rettet ihren verwundeten Mann. Als die Christen dennoch unterliegen, erdolcht sie sich vor den Augen des Mongolenfürsten, um ihn zum Abzug zu bewegen. Ihr Mann wird Mönch und stirbt im Kloster an gebrochenem Herzen.
 
-Marina Mayoral (1988, S. 86) versteht die vorangestellten Autorenzitate der Kapitel als Hommage an verehrte Schriftsteller und nicht als literarische Einflüsse. Eine genaue Untersuchung der Epigraphe im Kontext der Novelle lag lange nicht vor; erst García Candeira (2024) und Switek (2026) haben sie systematisch untersucht. Dass Rosalía de Castro, die auch Lyrikerin ist, ihre Prosa ohne Formwillen gestaltet haben soll, scheint wenig plausibel. Drei Hinweise auf eine bewusste Textkonzeption: Van der Velde eröffnet seine Erzählung ebenfalls mit einem Sturm („Un viento oeste agitaba las frondosas selvas de Silesia“, S. 5); beide Erzählungen enden mit dem Selbstmord der Protagonistin; und Rosalía wandelt das Motiv der unbekannten Herkunft ab (Adelma – Esperanza).
+Marina Mayoral (1988, S. 86) versteht die vorangestellten Autorenzitate der Kapitel als Hommage an verehrte Schriftsteller und nicht als literarische Einflüsse. Eine genaue Untersuchung der Epigraphe im Kontext der Novelle lag lange nicht vor; erst García Candeira (2024) und Switek (2025) haben sie systematisch untersucht. Dass Rosalía de Castro, die auch Lyrikerin ist, ihre Prosa ohne Formwillen gestaltet haben soll, scheint wenig plausibel. Drei Hinweise auf eine bewusste Textkonzeption: Van der Velde eröffnet seine Erzählung ebenfalls mit einem Sturm („Un viento oeste agitaba las frondosas selvas de Silesia“, S. 5); beide Erzählungen enden mit dem Selbstmord der Protagonistin; und Rosalía wandelt das Motiv der unbekannten Herkunft ab (Adelma – Esperanza).
 
-Literatur: García Candeira, Margarita (2024), „Sobre los epígrafes de *La hija del mar* (1859). Cartografía intertextual, circulación literaria e ‚imagen de autora‘ de la joven Rosalía de Castro“, *Revista de Literatura* 86 (171), e07, DOI 10.3989/revliteratura.2024.01.007. – Matthey, Walther (1928), *Die historischen Erzählungen des Carl Franz van der Velde (1779–1824)*, Stuttgart: Kohlhammer. – Mayoral, Marina (1988), „*La hija del mar*: biografía, confesión lírica y folletín“, *Romanticismo* 3–4, Genova, S. 80–89. – Ribao Pereira, Montserrat (2012), „A biblioteca de Rosalía de Castro“, *Grial* 50, Nr. 194, S. 42–47. – Switek, Christian (2026), „As fontes dos epígrafes en *La hija del mar*“, *Follas Novas* 10, hg. von der Fundación Rosalía de Castro, Santiago de Compostela.
+Literatur: García Candeira, Margarita (2024), „Sobre los epígrafes de *La hija del mar* (1859). Cartografía intertextual, circulación literaria e ‚imagen de autora‘ de la joven Rosalía de Castro“, *Revista de Literatura* 86 (171), e07, DOI 10.3989/revliteratura.2024.01.007. – Matthey, Walther (1928), *Die historischen Erzählungen des Carl Franz van der Velde (1779–1824)*, Stuttgart: Kohlhammer. – Mayoral, Marina (1988), „*La hija del mar*: biografía, confesión lírica y folletín“, *Romanticismo* 3–4, Genova, S. 80–89. – Ribao Pereira, Montserrat (2012), „A biblioteca de Rosalía de Castro“, *Grial* 50, Nr. 194, S. 42–47. – Switek, Christian (2025), „As fontes dos epígrafes en *La hija del mar*“, S. 106–146. *Follas Novas* 10, hg. von der Fundación Rosalía de Castro, Santiago de Compostela.
 
 [2] Der zitierte Autor ist Carl (auch: Karl) Franz van der Velde (1779–1824); den Hinweis gibt bereits Mayoral (1988, S. 80 u. 87). Ihr zusätzlicher Verweis auf die spanische Übersetzung von *Der Flibustier* (*El pirata generoso*, Valencia 1833) führt jedoch nicht weiter, da das Zitat, wie oben ausgeführt, aus *Los Tártaros de Silesia* stammt. Die fehlerhafte Schreibung „Van der Welde“ geht vermutlich darauf zurück, dass Rosalía den Namen vom Einband dieser spanischen Ausgabe übernommen hat („POR VAN DER WELDE“); auf dem Titelblatt steht „C. F. VAN DER VELDE“.
 

@@ -5,8 +5,8 @@ kurztitel: "Widmung, Prolog"
 reihenfolge: 1
 originalSprache: "es"
 vorspann: "DIE TOCHTER DES MEERES · Novelle · Von Rosalía Castro{1} · Vigo 1859"
-uebersetzer: "Christian Switek"
-quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung und Anmerkungen: Christian Switek, überarbeitet 2026."
+uebersetzer: "© Christian Switek"
+quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung und Anmerkungen: © Christian Switek, überarbeitet 2026"
 ---
 A Manuel Murguía
 
@@ -56,7 +56,7 @@ Es wäre mir darüber hinaus auch möglich, noch berühmte Frauen hinzuzufügen,
 
 Ich will das nicht leugnen, denn vielleicht stimme ich ja als diejenige, welche das hier schreibt, mit dieser Meinung überein.
 
-Allerdings sind die Zeiten vorbei, als man noch ernsthaft darüber diskutierte, ob die Frau eine Seele habe oder nicht beziehungsweise, ob sie überhaupt denken könne. —Schrieb man vielleicht, verglichen mit Rousseaus{16} Werken, schönere und geistreichere Seiten als die der Autorin der Lélia{17}!?— Man erlaubt uns zwar die Krone der Unsterblichkeit anzustreben und man macht uns auch das Geschenk zu glauben, dass wir Bücher schreiben dürfen, aber letztendlich haben wir heute, als neue Lazarusse{18}, nur diese Brosamen der Freiheit am Fuße des Tisches des Reichen aufgelesen, der das 19. Jahrhundert heißt.
+Allerdings sind die Zeiten vorbei, als man noch ernsthaft darüber diskutierte, ob die Frau eine Seele habe oder nicht beziehungsweise, ob sie überhaupt denken könne. —Schrieb man vielleicht, verglichen mit Rousseaus{16} Werken, schönere und geistreichere Seiten als die der Autorin der Lélia{17}!?— Man erlaubt uns zwar die Krone der Unsterblichkeit anzustreben und man macht uns auch das Geschenk zu glauben, dass wir Bücher schreiben dürfen, aber letztendlich haben wir heute, als neue Lazarus-Gestalten{18}, nur diese Brosamen der Freiheit am Fuße des Tisches des Reichen aufgelesen, der das 19. Jahrhundert heißt.
 
 Ich könnte der Leserschaft hier nun sehr gut den Beweggrund offenbaren, der mich dazu zwang, Verse zu veröffentlichen, die vom düsteren Moment ihres Entstehens an dazu verdammt waren, dass die Person, die sie schrieb, sie aus freien Stücken verurteilte, denn sie schrieb diese Verse nur, um ihr tatsächliches oder eingebildetes Leid zu erleichtern, nicht aber zu dem Zweck, dass ein anderer seinen Blick auf sie fallen lässt als die Autorin allein.
 

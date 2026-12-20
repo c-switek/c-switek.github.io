@@ -55,11 +55,17 @@ const beschreibung =
         <dd>{d.sprache}</dd>
         <dt>Deutsche Übersetzung</dt>
         <dd>
-          {STATUS_TEXT[u.status]}
-          {u.eigene && !u.uebersetzer && <span> · eigene Übersetzung</span>}
-          {u.uebersetzer && <span> · {u.uebersetzer === 'Christian Switek' ? u.uebersetzer : `Übersetzung: ${u.uebersetzer}`}</span>}
+          {u.eigene && u.uebersetzer ? (
+            <span>{d.titel}{u.band ? ` · ${u.band}` : ''} · Deutsche Übersetzung von {u.uebersetzer}</span>
+          ) : (
+            <>
+              {STATUS_TEXT[u.status]}
+              {u.eigene && <span> · eigene Übersetzung</span>}
+              {u.uebersetzer && <span> · Übersetzung: {u.uebersetzer}</span>}
+            </>
+          )}
           {u.titel && <span> · Titel: <em>{u.titel}</em></span>}
-          {u.band && <span> · {u.band}</span>}
+          {u.band && !(u.eigene && u.uebersetzer) && <span> · {u.band}</span>}
           {u.verlag && <span> · {u.verlag}{u.jahr ? `, ${u.jahr}` : ''}</span>}
           {!u.verlag && u.jahr && <span> · {u.jahr}</span>}
           {u.isbn && <span> · ISBN {u.isbn}</span>}
