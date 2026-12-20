@@ -8,8 +8,8 @@ kurzbeschreibung: "Rosalías erster Roman."
 uebersetzung:
   status: "vorhanden"
   eigene: true
+  uebersetzer: "Christian Switek"
   band: "Werke II: Die Tochter des Meeres"
-  verlag: "tredition"
   # TODO: Erscheinungsjahr und ISBN der Übersetzung ergänzen (jahr: ..., isbn: "...")
 ---
 
@@ -23,33 +23,6 @@ uebersetzung:
 </figure>
 
 Die Handlung spielt an der Todesküste Galiciens, der Costa da Morte, und am sagenumwobenen Ort Finisterre, dem Ende der Welt. Rosalía behandelt hier Frauenschicksale in der patriarchalen Gesellschaft des 19. Jahrhunderts: Teresa nimmt das Findelkind Esperanza bei sich auf, ohne zu wissen, dass es sich bei ihrem Stiefkind um die uneheliche Tochter ihres Ehemannes, des Piraten Alberto Ansot, handelt. Als Alberto nach jahrelanger Abwesenheit an die galicische Küste zurückkehrt, ist er von Esperanza fasziniert, ohne zu bemerken, dass sie seine leibliche Tochter ist, die er nach ihrer Geburt dem sicheren Tod auf dem Meer ausgeliefert hatte. Als er seine Liebe zu Esperanza offenbart, kommt es zum Konflikt, der durch das Auftauchen von Candora, Esperanzas Mutter und ehemaliger Geliebter des Piraten, zur Katastrophe führt.
-
-## Inhaltsverzeichnis
-
-Widmung · Prolog
-
-1. Petri Heil!
-2. Teresa
-3. Emotionen
-4. Esperanza
-5. Vertrauen
-6. Das Ufer
-7. Der Sturm
-8. Alberto
-9. Qualen
-10. Kampf
-11. Wieder frei
-12. Lorenzo
-13. Die Flucht
-14. Das Begräbnis
-15. Die Wahnsinnige
-16. Überraschung
-17. Scheitern
-18. Krise
-19. Der Verstand
-20. Gerechtigkeit Gottes
-
-Schluss
 
 ## Zum Buchcover
 

@@ -201,21 +201,21 @@ Der Nachmittag war heiß und der Wind blies heftig aus Südwest{3}.
 
 Am Strand hörte man Rufen und Gejohle.
 
-—Vorwärts, vorwärts!, schrien die Seeleute heiser und zurrten hastig die dicken, vom Salzwasser durchtränkten Hanfseile um ihre sehnigen Arme.
+»Vorwärts, vorwärts!«, schrien die Seeleute heiser und zurrten hastig die dicken, vom Salzwasser durchtränkten Hanfseile um ihre sehnigen Arme.
 
-—Los! Nur Mut!, —wiederholten sie ein ums andere Mal, während sie übernatürliche Anstrengungen unternahmen, um das Netz, welches sich schon in Ufernähe befand, an den Strand zu hieven—. Es ist ein so schöner Nachmittag, wir haben einen vorzüglichen Fang gemacht und es wartet schon ein üppiges Abendessen auf uns, wenn uns Andrés doch nur etwas von dem Wein gibt, den er in seiner Bodega{4} lagert und der unseren Geist so beleben wird wie ein Sonnenstrahl diese verfluchten Wellen hier.
+»Los! Nur Mut!«, wiederholten sie ein ums andere Mal, während sie übernatürliche Anstrengungen unternahmen, um das Netz, welches sich schon in Ufernähe befand, an den Strand zu hieven. »Es ist ein so schöner Nachmittag, wir haben einen vorzüglichen Fang gemacht und es wartet schon ein üppiges Abendessen auf uns, wenn uns Andrés nur etwas von dem Wein gibt, den er in seiner Bodega{4} lagert und der die Gemüter so erheitert, wie ein Sonnenstrahl diese verfluchten Wellen erhellt.«
 
-—Ein herrlicher Wein!, —rief noch ein Fischer dazwischen—. Und wenn uns unser lieber Bruder mit seinem Wein beschenken und ein Festmahl bereiten will, dann schwöre ich euch allen hier und auch mir selbst, dass wir bis zum Umfallen trinken werden, ja selbst wenn es ein ganzer Azumbre{5} sein sollte.
+»Ein herrlicher Wein!«, rief einer. »Und wenn uns unser guter Kamerad damit beschenken und uns einen Festtag bereiten will, dann schwöre ich bei euch allen und auch bei mir selbst, dass wir trinken werden, und sei es einen ganzen Azumbre{5}.«
 
-—Wir sind fünfundzwanzig, —meinte ein zweiter Fahrensmann—. Andrés..., zähl mal zusammen... das ist doch eine glatte Rechnung, fünfundzwanzig Azumbres..., wir hingegen werden wohl mehr als das trinken...
+»Wir sind fünfundzwanzig«, fügte ein Zweiter hinzu. »Fünfundzwanzig, Andrés..., zähl mal zusammen... das ergibt eine glatte Rechnung, fünfundzwanzig Azumbres..., wir hingegen werden mitnehmen...«
 
 Und als der Seemann dies gerade gesagt hatte, machte Andrés eine argwöhnische Geste. Seine Kameraden antworteten seinem Missmut mit fröhlichem Gelächter.
 
-—Ruhe! —dröhnte dann die kräftige Stimme des Schiffers, die nun wie eine Viehglocke klang. Er besaß ein Organ, das das Lärmen der Meute bezwang, so als sei es die Stimme Jupiters{6}, von welcher der göttliche Dichter Homer{7} berichtet, dass sie sogar die Stürme besänftigte—. Andrés' errötete Stirn war blass und er presste jäh seine Lippen zusammen. Schaut nur, —zischelten sie— seht seine blutunterlaufenen Augen! Noch ein Wort und er wird von einem Schlaganfall dahingestreckt, da ihm diese dreisten Sprüche, welche sich gegen sein Hab und Gut richten, so sehr auf den Magen schlagen.
+»Ruhe!«, unterbrach spöttisch eine kräftige Stimme, die das Gejohle übertönte, wie die Stimme Jupiters{6}, von dem Homer{7}, der göttliche Dichter, sagt, dass er die Stürme besänftigte. »Andrés’ Stirn wechselt von Rot zu Blass, und seine Lippen pressen sich zusammen. Schaut..., schaut nur seine blutunterlaufenen Augen! Noch ein Wort, und ihr werdet ihn vom Schlag getroffen sehen, weil er an einer Unverdaulichkeit dreister Sprüche leidet, die sich gegen sein Hab und Gut verschworen haben.«
 
 Feixen und bedeutungsvolle Blicke begleiteten diese Worte, welche sie rasch miteinander wechselten.
 
-—Zur Hölle mit euch! —rief Andrés schließlich verärgert aus, da er wusste, wem dieses Getuschel galt—. Wenn ihr Durst habt, werde ich euch mit Vergnügen ins Meer treiben, um euch so betrunken zu machen wie es mir gefällt, aber niemals werdet ihr von meinem wohlgelagertem Wein kosten, es sei denn, dass er Gift geworden ist.
+»Feuer über meine Kameraden!«, rief Andrés verärgert aus, da er wusste, wem dieses Getuschel galt. »Wenn ihr Durst habt, werde ich euch mit Vergnügen ins Meer tauchen, um euch nach Herzenslust zu betrinken, aber niemals mit meinem wohlgelagerten Wein, es sei denn, er wäre zu Gift geworden.«
 
 Einige Männer hoben gleich die Fäuste, um ihm eine passende Antwort auf diese Drohung zu geben; aber die Fischer mussten diese doch sofort wieder herunternehmen, um die Seile wieder festzuhalten, die das Gewicht des Netzes und die Brandung ins Meer zurückzuziehen drohten.
 
@@ -247,7 +247,7 @@ Und so kam es ihnen vor, als ob zwei Lichtstrahlen, düster der eine, leuchtend 
 
 Seit ihrer frühen Kindheit unterhielt das arme Geschöpf jedem gegenüber, der mit ihr zu tun hatte, eine gewisse, schon an Strenge grenzende Zurückhaltung, welche manchmal sogar an Grausamkeit grenzte: dies war das traurige Ergebnis eines einsamen, umherirrenden Lebens, gleich den Winden dieser Gegend.
 
-Als Tochter eines Augenblicks der Verdammnis konnte ihre Mutter den Fehltritt der Liebe nicht einmal mit dem heiligen, womit sich eine unglückliche Mutter Respekt vor ihrem Unheil verschafft, das den züchtigsten und zugleich heuchlerischsten Blicken ausgesetzt war.
+Als Tochter eines Augenblicks der Verdammnis hatte ihre Mutter nicht einmal jene Liebe, die ihren Fehltritt hätte heiligen können, jene Liebe, mit der eine unglückliche Mutter ihrem Unglück vor allen Blicken, den sittsamsten wie den heuchlerischsten, Achtung verschafft.
 
 Zwar war sie eine Tochter der Liebe, doch kaum, dass ihre unschuldigen Wangen im Tageslicht erstrahlten, wurde sie in einem dieser gesegneten Häuser verwahrt, wo fremde Nächstenliebe den Kindern Leben geben kann, aber wo es sicherlich keine wirkliche Mutter geben wird. So kam es, dass die einzigen Zärtlichkeiten, welche das Dasein dieser Kreatur erfreuen sollten, die eines Gatten waren, der sie inmitten ihrer Engelsträume verließ, gerade als sie zu verstehen begann, dass das Leben mehr zu bieten hat als die Einsamkeit der Wälder und den Gesang der Vögel an einem Frühlingsmorgen.
 
@@ -255,7 +255,7 @@ Ihre Schönheit und sogar jene starke Zurückhaltung, durch die sie es meistens 
 
 Während die jungen und kräftigen Gebirgstöchter am Strand umherstreiften, erfüllten sehr bald schallendes Gelächter und fröhliche Stimmen die Stille des Ufers und kündeten den Bewohnern von ihrer wilden Schönheit.
 
-Die Seeleute, emsiger bei der Arbeit als noch zuvor, spotteten, sangen und lachten, fluchten erbarmungslos, aber sie achteten auch darauf, dass sie weniger keusche Ohren nicht mit ihren hinausgeschleuderten Flüchen und Verwünschungen beleidigten, wie es für gewöhnlich geschah, sofern so etwas in dieser Gegend überhaupt noch möglich sein sollte.
+Die Seeleute, emsiger bei der Arbeit als je zuvor, fluchten, sangen und lachten und verhöhnten einander erbarmungslos, ohne dass jedoch ihre drohenden Versprechen und ihre Flüche, die die weniger keuschen Ohren schockiert hätten, wenn es in dieser Gegend welche gegeben hätte, wie sonst auch über bloße Worte hinausgingen.
 
 Allmählich überzog sich der Himmel mit bleigrauen Wolken, und die Blitze, die sich in den Wellen spiegelten, welche dumpf zu rollen begannen, verliehen diesem weiten Ozean, der sich bis ins Unendliche zu erstrecken schien, ein verheerendes Aussehen.
 
@@ -267,13 +267,13 @@ Kniehoch wurden sie von den aufgebrachten, steigenden Wellen bedrängt und sobal
 
 Der Sturm klang wie eine Höllensymphonie aus dumpfem Getöse und schrillem Zischen, Verfluchungen und erregtem Stöhnen.
 
-Der sich verdunkelnde Himmel, die blanken Felsen, das siedende und bedrohliche Meer, all das erstrahlt in dem leuchtenden Funken und in den gleißenden Blitzen, die vor unseren Augen flimmern wie ein feuriger Blick, der ebenso schnell aufleuchtet wie er wieder vergeht und uns mit seinem unaufhörlichen Zucken immer wieder heftig blendet; all das bot ein Schauspiel aus Licht und Finsternis, so könnte man es nennen, so verwirrend und so prächtig, dass es schwer zu erklären war, ob es nun Schrecken oder Bewunderung verursachte.
+Der verdunkelte Himmel, die kahlen Felsen, das siedende und drohende Meer, vom grellen Aufzucken und gleißenden Schein des Blitzes erhellt, der vor unseren Augen erscheint und verschwindet wie ein feuriger Blick, der aufblitzt und sich rasch verbirgt und uns mit seiner unaufhörlichen Beweglichkeit mehr und mehr blendet – all dies bot einen Anblick aus Licht und Finsternis, aus Unordnung, wenn man so sagen darf, und aus Erhabenheit, bei dem sich schwer sagen ließ, ob er Schrecken oder Bewunderung hervorrief.
 
 Es gibt erhabene Naturschauspiele, die auf eine seltsame und unbeschreibliche Weise anrühren, ohne dass es uns möglich wäre, unsere eigenen Gefühle in diesen Augenblicken zu erkennen, da wir uns selbst entrückt sind.
 
-Ein Dichter oder ein Künstler, der sich plötzlich an diese wilden Gestade versetzt gefunden hätte, würde aus lauter Bewunderung verstummen, sollte er dieses großartige Chaos sehen oder das Seufzen der Natur hören, von dem wir nicht wissen, ob es ihn verwirrt, ob er betet oder weint und das ihn beherrschende Wesen anfleht; doch all diejenigen, welche sich dort befanden, die stummen Zeugen eines so ergreifenden Schauspiels, sie alle sahen nichts weiter als Blitz und Donner, welche ihnen Angst einjagten, und ein aufgewühltes Meer, welches das Netz zu zerreißen drohte, in dem die Fischer doch ihren ganzen Schatz bargen.
+Ein Dichter, ein Künstler, der sich plötzlich an diese wilden Gestade versetzt fände, würde vor Bewunderung verstummen beim Anblick einer so großartigen Unordnung und beim Hören jener klagenden Laute der Natur, von der wir nicht wissen, ob sie zürnt oder betet oder weint und das Wesen anfleht, das sie lenkt; und doch sahen alle, die dort waren, stumme Zeugen eines so ergreifenden Schauspiels, nichts als Donner und Blitze, die ihnen Angst einjagten, und ein zorniges Meer, das das Netz zu zerreißen drohte, in dem sie ihren ganzen Schatz hatten.
 
-Teresa war die einzige Person, welche mit ihrem alles ringsumher erleuchtenden Blick, der von einer seltsamen Mischung aus Neugier und Angst geprägt war, so als ob sie von einer Vorahnung beunruhigt würde, die strahlenden Blitze verfolgte, welche in ihrem aufflackernden Licht die Größe des Ozeans mit seinen tiefen Abgründen und seinem Zorn zeigten, der an dieses andere Wesen erinnert, das mächtiger ist als wir.
+Teresa war die Einzige, die mit einer seltsamen Mischung aus Furcht und Neugier gespannt mit ihrem Blick jenen strahlenden Lichtstößen folgte, die alles um sie her erhellten und die Größe des Ozeans mit seinen tiefen Abgründen zeigten, mit seinem Zorn, der an den eines anderen, mächtigeren Wesens als wir erinnert.
 
 Schließlich hörte man inmitten dieses Tumults einen Freudenschrei. Die Fischerinnen standen hastig auf und eilten zum Strand hinab, um den silberglänzenden Fang, welchen ihnen das Meer soeben überreicht hatte, in ihre Körbe zu füllen.
 
@@ -283,13 +283,13 @@ Das zweite Boot, welches den prallgefüllten Zipfel des Fischernetzes im Schlepp
 
 An Bord herrschte da noch eine ungewohnte Freude und Jubelstimmung und das, obwohl der Sturm noch immer das Ruder zu zerbersten und die Takelage zu zerreißen drohte.
 
-—He!, hörte man schon die Frauen vom Strand her rufen—. Was ist da los? Kommt endlich an Land! Jetzt ist wahrlich nicht die Zeit für Scherze und Gelächter, macht schnell, denn der Sturm wird immer heftiger und droht uns hier zu Grunde zu richten.
+»He!«, fragten da die am Strand. »Was gibt es Neues? Wahrlich, es ist nicht die Zeit für Scherze und Gelächter; macht schnell, denn der Sturm wird immer heftiger und droht uns zu überwältigen.«
 
-—Was wollt ihr denn? —schleuderten ihnen die Seemänner da noch vom Boot aus entgegen—, unser Fang ist heute wirklich außergewöhnlich..., vor allem, weil wir diesen kleinen Fisch hier gefangen haben, den ihr zum Fressen gern haben werdet..., seht her! Einer der kräftigsten Seemänner zeigte ein wenig verstohlen ein rosiges Etwas, das er in seinen großen schwieligen Händen hielt und das man aus der Ferne nicht recht erkennen konnte.
+»Was wollt ihr?«, erwiderten die im Boot. »Unser Fang war wunderbar..., vor allem haben wir diesen kleinen Fisch hier gefangen, den ihr roh verspeisen würdet..., seht nur...« Und einer der kräftigsten Seemänner zeigte ein rosiges Etwas, das er fast verborgen in seinen großen, schwieligen Händen hielt und das man von Land aus wegen der zu großen Entfernung nicht erkennen konnte.
 
-—Was zum Teufel zeigst du uns da!—, schrie eine der Frauen, die unruhig am Strand ausharrten. He! Du da in den schwarzen Hosen, schwärzer als eine verfluchte Nacht. Ist das etwa eine dieser unheimlichen Lilien, welche ihr da an der verwunschenen Klippe gepflückt habt?
+»Was zum Teufel zeigst du uns da!«, riefen die an Land. »He! Du da, mit den Hosen, so schwarz wie diese verfluchte Nacht, ist das etwa irgendeine Ungeheuerlilie, gepflückt am verwunschenen Felsen?«
 
-—Ja! —wiederholte einer der Fischer—, eine Lilie, schöner als all jene, welche jemals am Stab unseres Schutzpatrons, dem Heiligen Josef{10}, erblühten.
+»Ja«, wiederholten die Angesprochenen, »eine Lilie, schöner als jene, die am Stab unseres Schutzpatrons, des heiligen Josef{10}, erblühten.«
 
 Und mit diesen Worten verstummten sie plötzlich, kehrten rasch wieder zu ihrer mühsamen Arbeit zurück und weihten die wartenden Frauen nicht weiter in das ein, was sie zuvor zusammen mit ihren Kameraden erlebt hatten.
 
@@ -303,29 +303,29 @@ Als die Frauen den Seemann sahen, stürzten sie sich augenblicklich auf ihn. Sie
 
 Sanft und süß wie eine Melodie konnte man das kraftlose Jammern eines Neugeborenen und zugleich das Grollen des Donners hören, der in der Nähe widerhallte, und man konnte das gleißende Licht des Blitzes sehen, der zuvor das Unschuldsbild erleuchtet hatte, welches in den starken Armen Lorenzos ruhte.
 
-Was dann in den Seelen dieser einfachen Fischer und der Frauen vorging, von denen die meisten, ohne es zu wissen und ohne dass sie sich dessen bewusst werden konnten, bis zur Erhabenheit empfindsame Dichterinnen waren, ist unmöglich zu beschreiben, denn es gibt Dinge, die allein die Inspiration erschaffen, die man aber nicht entschlüsseln kann. So entstand in ihnen durch diese beiden Bilder, dem Bild der Ruhe und dem Bild des Sturms und der unendlichen Reinheit, die von einem Licht voller teuflischer Ausdünstungen angestrahlt wurde, ein gar sonderbares, ein ihre Herzen durchdringendes Gefühl.
+Was dann in den Seelen jener einfachen Fischer und jener Frauen vorging, von denen die meisten Dichterinnen sind, ohne es zu wissen, und bis zur Erhabenheit empfänglich, ohne es zu bemerken, das seltsame Gefühl, das ihre Herzen angesichts dieser beiden Bilder von Stille und Sturm erfüllte, von unendlicher Reinheit, erhellt von einem Licht voll verheerender Ausdünstungen, wäre unmöglich zu beschreiben; denn es gibt Dinge, die allein die Inspiration hervorbringen, aber nicht enträtseln kann.
 
-Stellt euch ein Geschöpf im Halbschlaf vor, das in den Armen dieses rauen, den Stürmen gegenüber unempfindlichen Seemannes liegt, der vom Lächeln eines unschuldigen Kindes tief bewegt wird, das ihn so anschaut als flehe es um Gnade. Stellt euch einen Engel vor, der mit seinem goldenen Haar, seinen rosigen Wangen, seinem Mündlein, so klein wie das Blatt der Knospen rosafarbener Margeriten vom Himmel herabsteigt, kurz und gut, wenn ihr euch ein namenloses Ding vorstellt, das aber eine Aura der Unschuld und Heiligkeit über euch ausgießt und euch dadurch zugleich berauscht und läutert, so werdet ihr euch nur eine annähernde Vorstellung von diesem Bild machen können, das doch würdig ist, durch Murillos{11} und Rembrandts{12} Hand auf Leinwand gebannt zu werden: und so gegensätzlich sind die Farbtöne, die man in diesem Bild verwenden müsste.
+Stellt euch ein Geschöpf im Halbschlaf vor, in den Armen jenes rauen Seemannes, der, unempfindlich gegen Stürme, vom Lächeln eines unschuldigen Kindes tief bewegt wird, das ihn ansieht, als flehe es um Mitleid; stellt euch einen vom Himmel herabgestiegenen Engel vor mit seinem goldenen Haar, seinen rosigen Wangen, seinem Mündchen, winzig wie das Blatt der Knospe rosafarbener Margeriten, ein namenloses Ding schließlich, das jedoch berauscht und zugleich läutert mit dem Schein von Unschuld und Heiligkeit, den es um sich verbreitet, und ihr werdet euch eine unvollständige Vorstellung von jenem Bild machen können, das würdig wäre, vom Pinsel Murillos{11} und Rembrandts{12} auf die Leinwand gebracht zu werden, so gegensätzlich sind die Farbtöne, die man darin verwenden müsste.
 
-—Woher zum Teufel habt ihr dieses Geschöpf? —fragten nun einige Frauen zugleich—. Hat es euch eine Meiga{13} in den Schoß gelegt? Oder habt ihr es schlafend auf dem Bootsdeck gefunden?
+»Woher in aller Welt habt ihr dieses Geschöpf?«, fragten einige zugleich. »Hat es eine Meiga{13} in euren Schoß gelegt, oder habt ihr es schlafend auf dem Deck des Bootes gefunden?«
 
-—Keineswegs, —antwortete Lorenzo, der durch die ganze Fragerei wieder zu seiner interessanten Stellung zurückfand—, hört zu und ihr werdet euch wundern. Wir umfuhren gerade die Spitze der Peña Negra{14}, dort wo es, wie ihr alle wisst, immer eine größere Menge Sardinen gibt, als wir glaubten, im Brausen des Windes das schwache, leise Weinen eines Kindes zu vernehmen, ohne dass wir ringsumher irgendetwas entdecken konnten, das uns hätte Gewissheit geben können, nicht einer Sinnestäuschung erlegen zu sein, nein, wir sahen nichts als die Wirklichkeit. Da unser Kahn jedoch nach Süden drehte und wir klar und deutlich die Ebene unter der schwarzen, traurigen und verlassenen Bergspitze wahrnehmen konnten, an deren Fuß die Wellen sprangen und wirbelten, hörten wir das Weinen näher kommen, und man konnte sodann bemerken, dass sich auf dem stark bemoosten Teil des Felsens irgendein perlweißes Ding bewegte, welches sich deutlich vom Dunkelgrün der umherliegenden Algen abhob. Nun schauten wir einander an und, vielleicht durch ein und denselben Gedanken getrieben, so begannen wir zugleich stillschweigend in Richtung des angezeigten Ortes zu rudern. Als wir ankamen, erschien vor unser aller Augen ein kleines, ins feuchte Moos gebettetes Mädchen, das schönste Kind, das ich je in meinem Leben gesehen habe; und wir bemerkten, dass das arme kleine Mädchen, trotz der unerträglich schwülen Luft, die sich allmählich an der Küste ausbreitete, vor Kälte zitterte. Ich nahm es dann in meine Arme und drückte es an meine Brust, um ihm die Wärme zu geben, welche ihm seine Mutter versagt hatte...
+»Nichts dergleichen«, antwortete Lorenzo, der durch diese eine Frage wieder zu seiner interessanten Stellung zurückfand, »hört zu, und ihr werdet staunen. Wir umfuhren gerade die Spitze der Peña Negra{14}, dort wo es, wie ihr alle wisst, immer eine größere Menge Sardinen gibt, als wir glaubten, im Brausen des Windes das schwache, leise Weinen eines Kindes zu vernehmen, ohne dass wir ringsumher irgendetwas entdecken konnten, das uns hätte Gewissheit geben können, nicht einer Sinnestäuschung erlegen zu sein, nein, wir sahen nichts als die Wirklichkeit. Da unser Kahn jedoch nach Süden drehte und wir klar und deutlich die Ebene unter der schwarzen, traurigen und verlassenen Bergspitze wahrnehmen konnten, an deren Fuß die Wellen sprangen und wirbelten, hörten wir das Weinen näher kommen, und man konnte sodann bemerken, dass sich auf dem stark bemoosten Teil des Felsens irgendein perlweißes Ding bewegte, welches sich deutlich vom Dunkelgrün der umherliegenden Algen abhob. Nun schauten wir einander an und, vielleicht durch ein und denselben Gedanken getrieben, so begannen wir zugleich stillschweigend in Richtung des angezeigten Ortes zu rudern. Als wir ankamen, erschien vor unser aller Augen ein kleines, ins feuchte Moos gebettetes Mädchen, das schönste Kind, das ich je in meinem Leben gesehen habe; und wir bemerkten, dass das arme kleine Mädchen, trotz der unerträglich schwülen Luft, die sich allmählich an der Küste ausbreitete, vor Kälte zitterte. Ich nahm es dann in meine Arme und drückte es an meine Brust, um ihm die Wärme zu geben, welche ihm seine Mutter versagt hatte...«
 
-—Seine Mutter!..., —brach es dort aus allen anwesenden Frauen zugleich wie aus einem Mund heraus—. Ist es möglich, dass dieses arme Geschöpf eine Mutter hat?
+»Seine Mutter!...«, riefen alle Anwesenden wie aus einem Mund. »Ist es möglich, dass dieses arme Geschöpf eine Mutter hat?«
 
-—Was denn? Denkt ihr vielleicht, dass es durch das Wirken und die Gnade{15} des schwarzen Felsens geboren wurde? —erwiderte der Seemann mit einem gewissen Anspruch auf Gelehrsamkeit.
+»Was denn? Denkt ihr etwa«, erwiderte der Seemann mit gewissen Ansprüchen auf Gelehrsamkeit, »es sei durch das Wirken und die Gnade{15} des schwarzen Felsens geboren worden?«
 
-—Wer weiß! Wer weiß! Das Mädchen ist zu schön, um von dieser Welt zu sein.
+»Wer weiß! Wer weiß! Es ist zu schön, um von dieser Welt zu sein.«
 
-—Ach was! —schob der arme Fischer mit einem unsagbar zufriedenen Lächeln ein—. Wie dumm ihr Frauen doch seid!... Ist nicht ein Heiliger so lebendig und so klug aus dem Bauch eines Wales herausgekommen{16}, als sei er dem Mutterleib entschlüpft? Also könnte dieses kleine Mädchen zum Beispiel auch aus einem Hai gekommen sein, und wenn ich Hai sage, dann kann es auch irgendetwas anderes gewesen sein, was wir hier nicht näher zu ergründen brauchen..., aber —fügte er hinzu und küsste das Kind mit liebevoller Zärtlichkeit, —dem Himmel sei Dank, von heute an hat es einen Vater...
+»Ach was!«, fügte der arme Fischer mit einem unsagbar zufriedenen Lächeln hinzu. »Wie töricht diese Frauen doch sind!... Ist nicht ein Heiliger so lebendig und so klug aus dem Bauch eines Wales herausgekommen{16}, als käme er aus dem seiner Mutter? Also könnte dieses Mädchen zum Beispiel auch aus einem Hai gekommen sein, und wer Hai sagt, kann auch irgendetwas anderes sagen, was hier nicht weiter zu ergründen ist..., aber«, fügte er hinzu und küsste das Kind mit liebevoller Zärtlichkeit, »dem Himmel sei Dank, von heute an hat es einen Vater...«
 
-—Nein, nein! —erhoben sich laut schreiend viele unzufriedene Stimmen, die den guten Lorenzo ganz aus der Fassung brachten. —Überleg einmal, —gingen sie ihn an, —du hast viele Söhne, so dass dieses Mädchen deiner Familie großen Schaden zufügen wird. Viele sind hier unter uns, die kein einziges Kind haben und wir Frauen können uns viel besser um das Mädchen kümmern als du, denn schließlich, so schön es auch sein mag, es wird Zähne bekommen und mit der Zeit wird es essen, genauso wie du und ich...
+»Nein, nein!«, riefen viele unzufriedene Stimmen, die den guten Lorenzo ganz verwirrten. »Bedenke«, sagten sie ihm, »du hast viele Kinder, und dieses Mädchen wird deiner Familie schaden. Hier sind genug von uns, die keines haben, und wir können uns besser um das Mädchen kümmern als du, denn schließlich, so schön es auch sein mag, wird es Zähne bekommen und mit der Zeit essen wie du und ich...«
 
-—Aber sie wird auch arbeiten, —rief der Seemann plötzlich aus, zufrieden eine Antwort gefunden zu haben, die er gerade denjenigen Männern geben konnte, welche nun Gründe vorbrachten, die ihn eines Besseren belehren sollten...
+»Aber sie wird auch arbeiten«, rief der Seemann aus, zufrieden, eine Antwort gefunden zu haben, die er diesen Männern geben konnte, die ihm Gründe vorbrachten, welche ihn nach und nach überzeugten...
 
-—Arbeiten!... —murrten die Übrigen—. Dieses Mädchen darf nicht arbeiten, es würde sterben. Denkst du, dass es genauso ist wie deine und meine Kinder?
+»Arbeiten!...«, murmelten die Übrigen. »Dieses Mädchen darf nicht arbeiten, es würde sterben; glaubst du, es sei wie deine Kinder und die meinen?«
 
-—Das denke ich tatsächlich...
+»Und ob ich das glaube...«
 
 Lorenzos unbedachte Worte trieben die unzufriedenen Stimmen bis zur Weißglut, so dass es dann zu einem wirklichen Donnerwetter kam.
 
@@ -339,9 +339,9 @@ Das Urteil fiel auf das Findelkind Teresa; und so sah man, wie diese Getriebene 
 
 Teresa war sowohl wegen ihrer Schönheit als auch wegen ihres guten Benehmens ein Mädchen, das allen sympathisch war, auch wenn sie sich ein wenig ungesellig zeigte und es ihr eher behagte, allein am Meeresufer umherzuziehen und ihre Schafe schon in der frischen Morgenstunde auf die Weide zu bringen, wenn die ersten Lichtstrahlen die Blumen aus ihren duftigen Träumen wecken.
 
-Lorenzo übergab ihr das Mädchen so gefühllos, wie er nur irgendwie gegenüber jemandem hätte sein können, und sagte zu ihr:
+Lorenzo übergab ihr das Mädchen mit weniger Rührung, als er es bei irgendeiner anderen getan hätte, und sagte zu ihr:
 
-—Hier bekommst du eine sehr wertvolle Perle. Ich überlasse sie dir unter der Bedingung, dass du ihr eine gute Mutter bist. Aber auch ich für meinen Teil will mich ihr Vater nennen, sodass du ihr meinen Namen lehrst, sobald sie deinen herausstammelt, damit sie mich auf diese Art und Weise kennenlernt und mich dann nicht weniger liebt als dich, verstehst du das?
+»Hier hast du eine sehr wertvolle Perle; ich überlasse sie dir unter der Bedingung, dass du ihr eine gute Mutter bist. Aber auch ich will mich ihr Vater nennen, und wenn sie anfängt, deinen Namen zu stammeln, lehre sie meinen, damit sie mich auf diese Weise kennt und mich kaum weniger liebt als dich – verstehst du das?«
 
 Und als er sich mit dem Hemdsärmel eine Träne abwischte, die still über seine gebräunte Wange rollte, kehrte er denen, die ihn ansahen, so den Rücken, als ob er ihnen gegenüber die unwürdige Schwäche eines alten Seebären verbergen wollte.
 
@@ -363,7 +363,7 @@ Vom Brausen des Sturmes ertränkt, bahnte sich dann ein leichtes Jammern den Weg
 
 Teresa musste mit ansehen, wie ihr Sohn gerade von diesem Wasserwirbel mitgerissen wurde, von dieser unerbittlichen Bestie Meer, die niemals zurückgibt, was sie einmal in ihrem Grund aus Sand begräbt.
 
-—Mein Sohn! Mein Sohn! —schluchzte sie wie wahnsinnig und sie wollte sich ins Meer stürzen, um ihr Kind zu retten. —Mein Sohn!..., mein armer unschuldiger Junge..., mein Herzenssohn!
+»Mein Sohn! Mein Sohn!«, stammelte sie wie von Sinnen und wollte sich ins Meer stürzen, um ihn zu retten. »Mein Sohn..., mein armer unschuldiger Junge..., mein Herzenssohn!«
 
 Und bewusstlos fiel sie in den Sand.
 
@@ -379,7 +379,7 @@ Donner und Blitz waren die Einzigen, welche sie auf dem dunklen und trostlosen S
 
 %%%
 
-[1] Rosalía de Castro entnimmt das Zitat der Erzählung *Los Tártaros de Silesia. Historia del año 1241* (Barcelona: Imprenta de A. Bergnes y Comp., 1833, S. 18). Es handelt sich um die spanische Übersetzung von Carl Franz van der Veldes Roman *Die Tartarenschlacht* (Dresden 1818/1819); der Übersetzer ist nicht genannt, und nach den Angaben von García Candeira (2024) lag der Übersetzung offenbar eine französische Fassung zugrunde. Im Roman charakterisiert der Wirt Jakob (spanisch: Jacobo) die Protagonistin, die Tartarenfürstin Adelma, mit den Worten „Era amable y graciosa como un ángel“.
+[1] Rosalía de Castro entnimmt das Zitat der Erzählung *Los Tártaros de Silesia. Historia del año 1241* (Barcelona: Imprenta de A. Bergnes y Comp., 1833, S. 18). Es handelt sich um die spanische Übersetzung von Carl Franz van der Veldes Roman *Die Tartarenschlacht* (Dresden 1818/1819); der Übersetzer ist nicht genannt, der Übersetzung lag wahrscheinlich eine französische Vorlage zugrunde. Im Roman charakterisiert der Wirt Jakob (spanisch: Jacobo) die Protagonistin, die Tartarenfürstin Adelma, mit den Worten „Era amable y graciosa como un ángel“.
 
 Den Stoff findet Van der Velde in einer alten schlesischen Volkssage vom Mord an einer Tartarenfürstin in Neumarkt, auf den eine Strafexpedition folgt, die als Mongoleneinfall in die Geschichte eingegangen ist. Eine bekannte literarische Gestaltung findet sich auch in *Des Knaben Wunderhorn* (Ballade „Die Tartarfürstin“). Van der Velde arbeitet den Kern der Sage um: Aus dem Mord wird ein Selbstmord, aus der muslimischen Sagengestalt die christliche „Heldin der Tartarenschlacht“, die aus Liebe zur deutschen Nation „entscheidend in den Gang der Weltgeschichte eingreift“ (Matthey 1928, S. 8).
 
@@ -387,7 +387,7 @@ Zur Handlung der spanischen Fassung: Prinzessin Adelma wird gezwungen, den bruta
 
 Marina Mayoral (1988, S. 86) versteht die vorangestellten Autorenzitate der Kapitel als Hommage an verehrte Schriftsteller und nicht als literarische Einflüsse. Eine genaue Untersuchung der Epigraphe im Kontext der Novelle lag lange nicht vor; erst García Candeira (2024) und Switek (2026) haben sie systematisch untersucht. Dass Rosalía de Castro, die auch Lyrikerin ist, ihre Prosa ohne Formwillen gestaltet haben soll, scheint wenig plausibel. Drei Hinweise auf eine bewusste Textkonzeption: Van der Velde eröffnet seine Erzählung ebenfalls mit einem Sturm („Un viento oeste agitaba las frondosas selvas de Silesia“, S. 5); beide Erzählungen enden mit dem Selbstmord der Protagonistin; und Rosalía wandelt das Motiv der unbekannten Herkunft ab (Adelma – Esperanza).
 
-Literatur: García Candeira, Margarita (2024), „Sobre los epígrafes de *La hija del mar* (1859). Cartografía intertextual, circulación literaria e ‚imagen de autora‘ de la joven Rosalía de Castro“, *Revista de Literatura* 86 (171), e07, DOI 10.3989/revliteratura.2024.01.007. – Matthey, Walther (1928), *Die historischen Erzählungen des Carl Franz van der Velde (1779–1824)*, Stuttgart: Kohlhammer. – Mayoral, Marina (1988), „*La hija del mar*: biografía, confesión lírica y folletín“, *Romanticismo* 3–4, Genova, S. 80–89. – Ribao Pereira, Montserrat (2012), „A biblioteca de Rosalía de Castro“, *Grial* 50, Nr. 194, S. 42–47. – Switek, Christian (2026), „As fontes dos epígrafes en *La hija del mar*“, *Follas Novas*.
+Literatur: García Candeira, Margarita (2024), „Sobre los epígrafes de *La hija del mar* (1859). Cartografía intertextual, circulación literaria e ‚imagen de autora‘ de la joven Rosalía de Castro“, *Revista de Literatura* 86 (171), e07, DOI 10.3989/revliteratura.2024.01.007. – Matthey, Walther (1928), *Die historischen Erzählungen des Carl Franz van der Velde (1779–1824)*, Stuttgart: Kohlhammer. – Mayoral, Marina (1988), „*La hija del mar*: biografía, confesión lírica y folletín“, *Romanticismo* 3–4, Genova, S. 80–89. – Ribao Pereira, Montserrat (2012), „A biblioteca de Rosalía de Castro“, *Grial* 50, Nr. 194, S. 42–47. – Switek, Christian (2026), „As fontes dos epígrafes en *La hija del mar*“, *Follas Novas* 10, hg. von der Fundación Rosalía de Castro, Santiago de Compostela.
 
 [2] Der zitierte Autor ist Carl (auch: Karl) Franz van der Velde (1779–1824); den Hinweis gibt bereits Mayoral (1988, S. 80 u. 87). Ihr zusätzlicher Verweis auf die spanische Übersetzung von *Der Flibustier* (*El pirata generoso*, Valencia 1833) führt jedoch nicht weiter, da das Zitat, wie oben ausgeführt, aus *Los Tártaros de Silesia* stammt. Die fehlerhafte Schreibung „Van der Welde“ geht vermutlich darauf zurück, dass Rosalía den Namen vom Einband dieser spanischen Ausgabe übernommen hat („POR VAN DER WELDE“); auf dem Titelblatt steht „C. F. VAN DER VELDE“.
 

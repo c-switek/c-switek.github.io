@@ -44,7 +44,7 @@ Porque todavía no les es permitido a las mujeres escribir lo que sienten y lo q
 
 Für Manuel Murguía.{2}
 
-Da du die Person bist, welche ich am meisten liebe, widme ich dir dieses Buch als eine liebevolle Erinnerung an unsere glücklichen Tage, die du, genauso wie ich, immer in Erinnerung behalten sollst. Nachdem mein Herz über das deinige geurteilt hat, glaube ich, dass es die schönste Opfergabe ist, welche dir deine Gattin überreichen kann.
+Da du die Person bist, welche ich am meisten liebe, widme ich dir dieses Buch als eine liebevolle Erinnerung an unsere glücklichen Tage, die du, genauso wie ich, immer in Erinnerung behalten sollst. Wenn ich dein Herz nach dem meinen beurteile, glaube ich, dass es die schönste Gabe ist, die deine Gattin dir darbieten kann.
 
 DIE AUTORIN.
 
@@ -56,7 +56,7 @@ Es wäre mir darüber hinaus auch möglich, noch berühmte Frauen hinzuzufügen,
 
 Ich will das nicht leugnen, denn vielleicht stimme ich ja als diejenige, welche das hier schreibt, mit dieser Meinung überein.
 
-Allerdings sind die Zeiten vorbei, als man noch ernsthaft darüber diskutierte, ob die Frau eine Seele habe oder nicht beziehungsweise, ob sie überhaupt denken könne. —Schrieb man vielleicht, verglichen mit Rousseaus{16} Werken, schönere und geistreichere Seiten als die der Autorin der Lélia{17}!?— Man erlaubt uns zwar die Krone der Unsterblichkeit anzustreben und man macht uns auch das Geschenk zu glauben, dass wir Bücher schreiben dürfen, aber letztendlich klauben wir heutzutage doch immer noch, wie ein neuer armer Lazarus{18}, nur die Brosamen der Freiheit am Fuße des Tisches des Reichen auf, den man das 19. Jahrhundert nennt.
+Allerdings sind die Zeiten vorbei, als man noch ernsthaft darüber diskutierte, ob die Frau eine Seele habe oder nicht beziehungsweise, ob sie überhaupt denken könne. —Schrieb man vielleicht, verglichen mit Rousseaus{16} Werken, schönere und geistreichere Seiten als die der Autorin der Lélia{17}!?— Man erlaubt uns zwar die Krone der Unsterblichkeit anzustreben und man macht uns auch das Geschenk zu glauben, dass wir Bücher schreiben dürfen, aber letztendlich haben wir heute, als neue Lazarusse{18}, nur diese Brosamen der Freiheit am Fuße des Tisches des Reichen aufgelesen, der das 19. Jahrhundert heißt.
 
 Ich könnte der Leserschaft hier nun sehr gut den Beweggrund offenbaren, der mich dazu zwang, Verse zu veröffentlichen, die vom düsteren Moment ihres Entstehens an dazu verdammt waren, dass die Person, die sie schrieb, sie aus freien Stücken verurteilte, denn sie schrieb diese Verse nur, um ihr tatsächliches oder eingebildetes Leid zu erleichtern, nicht aber zu dem Zweck, dass ein anderer seinen Blick auf sie fallen lässt als die Autorin allein.
 

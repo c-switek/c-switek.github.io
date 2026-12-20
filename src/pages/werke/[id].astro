@@ -18,9 +18,18 @@ const u = d.uebersetzung;
 const { Content } = await render(werk);
 
 const leseproben = (await getCollection('leseproben')).filter((l) => l.data.werk?.id === werk.id);
+const INHALT_VORSPANN: [string, string][] = [['vorwort', 'Vorwort'], ['einleitung', 'Einleitung'], ['bibliografie', 'Bibliografie']];
+const KAPITELTITEL = ['Petri Heil!', 'Teresa', 'Emotionen', 'Esperanza', 'Vertrauen', 'Das Ufer', 'Der Sturm', 'Alberto', 'Qualen', 'Kampf', 'Wieder frei', 'Lorenzo', 'Die Flucht', 'Das Begräbnis', 'Die Wahnsinnige', 'Überraschung', 'Scheitern', 'Krise', 'Der Verstand', 'Gerechtigkeit Gottes'];
+const ROEMISCH = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX'];
+const INHALT_KAPITEL: [string, string][] = [
+  ['widmung-und-prolog', 'Widmung und Prolog'],
+  ...KAPITELTITEL.map((t, i): [string, string] => [`kapitel-${String(i + 1).padStart(2, '0')}`, `Kapitel ${ROEMISCH[i]}. ${t}`]),
+  ['schluss', 'Schluss'],
+];
 const lesefassung = (await getCollection('lesefassung'))
   .filter((e) => e.id.startsWith(`${werk.id}/`))
   .sort((a, b) => a.data.reihenfolge - b.data.reihenfolge);
+const online = new Set(lesefassung.map((e) => e.id.split('/').pop() as string));
 
 const beschreibung =
   d.kurzbeschreibung ?? `${d.titel} (${d.originaltitel}, ${jahrText(d)}) von Rosalía de Castro.`;
@@ -47,8 +56,8 @@ const beschreibung =
         <dt>Deutsche Übersetzung</dt>
         <dd>
           {STATUS_TEXT[u.status]}
-          {u.eigene && <span> · eigene Übersetzung</span>}
-          {u.uebersetzer && <span> · Übersetzung: {u.uebersetzer}</span>}
+          {u.eigene && !u.uebersetzer && <span> · eigene Übersetzung</span>}
+          {u.uebersetzer && <span> · {u.uebersetzer === 'Christian Switek' ? u.uebersetzer : `Übersetzung: ${u.uebersetzer}`}</span>}
           {u.titel && <span> · Titel: <em>{u.titel}</em></span>}
           {u.band && <span> · {u.band}</span>}
           {u.verlag && <span> · {u.verlag}{u.jahr ? `, ${u.jahr}` : ''}</span>}
@@ -63,15 +72,19 @@ const beschreibung =
       </div>
 
       {
-        lesefassung.length > 0 && (
+        werk.id === '1859-die-tochter-des-meeres' && (
           <section id="lesefassung">
-            <h2>Zweisprachige Lesefassung</h2>
-            <p>Original und deutsche Übersetzung, Absatz für Absatz, mit Anmerkungen. Bereits online:</p>
-            <ul>
-              {lesefassung.map((e) => (
-                <li>
-                  <a href={`/werke/${e.id}/`}>{e.data.titel}</a>
-                </li>
+            <h2>Inhaltsverzeichnis der zweisprachigen Online-Ausgabe</h2>
+            <p>Original und deutsche Übersetzung, Absatz für Absatz, mit Anmerkungen. Verlinkt sind die Teile, die bereits online sind.</p>
+            <ul class="lesefassung-liste">
+              {INHALT_VORSPANN.map(([slug, titel]) => (
+                <li>{online.has(slug) ? <a href={`/werke/${werk.id}/${slug}/`}>{titel}</a> : titel}</li>
+              ))}
+            </ul>
+            <h3><em>La hija del mar</em> – <em>Die Tochter des Meeres</em></h3>
+            <ul class="lesefassung-liste">
+              {INHALT_KAPITEL.map(([slug, titel]) => (
+                <li>{online.has(slug) ? <a href={`/werke/${werk.id}/${slug}/`}>{titel}</a> : titel}</li>
               ))}
             </ul>
           </section>
