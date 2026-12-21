@@ -9,7 +9,7 @@ quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung
 ---
 Era amable y graciosa como un ángel...
 
-Van der Welde
+*Van der Welde*
 
 La tarde era calurosa y el viento soplaba con violencia hacia el sudoeste.
 
@@ -195,9 +195,9 @@ Los truenos y los relámpagos fueron los únicos que la acompañaron por la tris
 
 Sie war so milde und freundlich wie ein Engel...{1}
 
-Van der Welde{2}
+*Van der Welde*{2}
 
-Der Nachmittag war heiß und der Wind blies heftig aus Südwest{3}.
+Der Nachmittag war heiß und der Wind blies heftig aus Südwest.{3}
 
 Am Strand hörte man Rufen und Gejohle.
 
@@ -205,13 +205,13 @@ Am Strand hörte man Rufen und Gejohle.
 
 »Los! Nur Mut!«, wiederholten sie ein ums andere Mal, während sie übernatürliche Anstrengungen unternahmen, um das Netz, welches sich schon in Ufernähe befand, an den Strand zu hieven. »Es ist ein so schöner Nachmittag, wir haben einen vorzüglichen Fang gemacht und es wartet schon ein üppiges Abendessen auf uns, wenn uns Andrés nur etwas von dem Wein gibt, den er in seiner Bodega{4} lagert und der die Gemüter so erheitert, wie ein Sonnenstrahl diese verfluchten Wellen erhellt.«
 
-»Ein herrlicher Wein!«, rief einer. »Und wenn uns unser guter Kamerad damit beschenken und uns einen Festtag bereiten will, dann schwöre ich bei euch allen und auch bei mir selbst, dass wir trinken werden, und sei es einen ganzen Azumbre{5}.«
+»Ein herrlicher Wein!«, rief einer. »Und wenn uns unser guter Kamerad damit beschenken und uns einen Festtag bereiten will, dann schwöre ich bei euch allen und auch bei mir selbst, dass wir trinken werden, und sei es einen ganzen Azumbre.«{5}
 
 »Wir sind fünfundzwanzig«, fügte ein Zweiter hinzu. »Fünfundzwanzig, Andrés..., zähl mal zusammen... das ergibt eine glatte Rechnung, fünfundzwanzig Azumbres..., wir hingegen werden...«
 
 Und als der Seemann dies gerade gesagt hatte, machte Andrés eine argwöhnische Geste. Seine Kameraden antworteten seinem Missmut mit fröhlichem Gelächter.
 
-»Ruhe!«, unterbrach spöttisch eine kräftige Stimme, die das Gejohle übertönte, wie die Stimme Jupiters{6}, von dem Homer{7}, der göttliche Dichter, sagt, dass er die Stürme besänftigte. »Andrés’ Stirn wechselt von Rot zu Blass, und seine Lippen pressen sich zusammen. Schaut..., schaut nur seine blutunterlaufenen Augen! Noch ein Wort, und ihr werdet ihn vom Schlag getroffen sehen, weil er an einer Unverdaulichkeit dreister Sprüche leidet, die sich gegen sein Hab und Gut verschworen haben.«
+»Ruhe!«, unterbrach spöttisch eine kräftige Stimme, die das Gejohle übertönte, wie die Stimme Jupiters,{6} von dem Homer,{7} der göttliche Dichter, sagt, dass er die Stürme besänftigte. »Andrés’ Stirn wechselt von Rot zu Blass, und seine Lippen pressen sich zusammen. Schaut..., schaut nur seine blutunterlaufenen Augen! Noch ein Wort, und ihr werdet ihn vom Schlag getroffen sehen, weil er an einer Unverdaulichkeit dreister Sprüche leidet, die sich gegen sein Hab und Gut verschworen haben.«
 
 Feixen und bedeutungsvolle Blicke begleiteten diese Worte, welche sie rasch miteinander wechselten.
 
@@ -223,7 +223,7 @@ Sie sahen nun fast wie ein paar Wilde aus.
 
 So feuerten sie sich gegenseitig mit Flüchen und Verwünschungen an, schrien ihre Namen heraus, die dröhnend an der Felsküste widerhallten, während ihre krausen, verfilzten Haare und sonnengegerbten Gesichter vom Wind gegeißelt wurden.
 
-Dicht gedrängt standen sie zusammen. Körper an Körper bewegten sie sich rückwärts und stießen dabei die breiten Füße mit voller Wucht in den Sandstrand hinein. Jeder einzelne von ihnen sah aus wie ein neuer Herkules{8}, der bereit dazu war, mit den Naturgewalten zu kämpfen.
+Dicht gedrängt standen sie zusammen. Körper an Körper bewegten sie sich rückwärts und stießen dabei die breiten Füße mit voller Wucht in den Sandstrand hinein. Jeder einzelne von ihnen sah aus wie ein neuer Herkules,{8} der bereit dazu war, mit den Naturgewalten zu kämpfen.
 
 Das Meer begann dumpf zu brodeln, und als es sich aus seinem dunklen Bett erhob, zerstoben die Wellen an den Felsen. Die Gischt bespritzte die blauen Seemannshemden, unter denen sich ihre kräftig zuckenden Leiber abzeichneten, die dazu berufen waren, den unerbittlichen Jahreszeiten und den Unbilden der Witterung zu trotzen, welche in diesem trostlosen Winkel der Welt fast immer viel erbarmungsloser und grausamer sind als sonst irgendwo.
 
@@ -289,7 +289,7 @@ An Bord herrschte da noch eine ungewohnte Freude und Jubelstimmung und das, obwo
 
 »Was zum Teufel zeigst du uns da!«, riefen die an Land. »He! Du da, mit den Hosen, so schwarz wie diese verfluchte Nacht, ist das etwa irgendeine Ungeheuerlilie, gepflückt am verwunschenen Felsen?«
 
-»Ja«, wiederholten die Angesprochenen, »eine Lilie, schöner als jene, die am Stab unseres Schutzpatrons, des heiligen Josef{10}, erblühten.«
+»Ja«, wiederholten die Angesprochenen, »eine Lilie, schöner als jene, die am Stab unseres Schutzpatrons, des heiligen Josef,{10} erblühten.«
 
 Und mit diesen Worten verstummten sie plötzlich, kehrten rasch wieder zu ihrer mühsamen Arbeit zurück und weihten die wartenden Frauen nicht weiter in das ein, was sie zuvor zusammen mit ihren Kameraden erlebt hatten.
 
@@ -309,7 +309,7 @@ Stellt euch ein Geschöpf im Halbschlaf vor, in den Armen jenes rauen Seemannes,
 
 »Woher in aller Welt habt ihr dieses Geschöpf?«, fragten einige zugleich. »Hat es eine Meiga{13} in euren Schoß gelegt, oder habt ihr es schlafend auf dem Deck des Bootes gefunden?«
 
-»Nichts dergleichen«, antwortete Lorenzo, der durch diese eine Frage wieder zu seiner interessanten Stellung zurückfand, »hört zu, und ihr werdet staunen. Wir umfuhren gerade die Spitze der Peña Negra{14}, dort wo es, wie ihr alle wisst, immer eine größere Menge Sardinen gibt, als wir glaubten, im Brausen des Windes das schwache, leise Weinen eines Kindes zu vernehmen, ohne dass wir ringsumher irgendetwas entdecken konnten, das uns hätte Gewissheit geben können, nicht einer Sinnestäuschung erlegen zu sein, nein, wir sahen nichts als die Wirklichkeit. Da unser Kahn jedoch nach Süden drehte und wir klar und deutlich die Ebene unter der schwarzen, traurigen und verlassenen Bergspitze wahrnehmen konnten, an deren Fuß die Wellen sprangen und wirbelten, hörten wir das Weinen näher kommen, und man konnte sodann bemerken, dass sich auf dem stark bemoosten Teil des Felsens irgendein perlweißes Ding bewegte, welches sich deutlich vom Dunkelgrün der umherliegenden Algen abhob. Nun schauten wir einander an und, vielleicht durch ein und denselben Gedanken getrieben, so begannen wir zugleich stillschweigend in Richtung des angezeigten Ortes zu rudern. Als wir ankamen, erschien vor unser aller Augen ein kleines, ins feuchte Moos gebettetes Mädchen, das schönste Kind, das ich je in meinem Leben gesehen habe; und wir bemerkten, dass das arme kleine Mädchen, trotz der unerträglich schwülen Luft, die sich allmählich an der Küste ausbreitete, vor Kälte zitterte. Ich nahm es dann in meine Arme und drückte es an meine Brust, um ihm die Wärme zu geben, welche ihm seine Mutter versagt hatte...«
+»Nichts dergleichen«, antwortete Lorenzo, der durch diese eine Frage wieder zu seiner interessanten Stellung zurückfand, »hört zu, und ihr werdet staunen. Wir umfuhren gerade die Spitze der Peña Negra,{14} dort wo es, wie ihr alle wisst, immer eine größere Menge Sardinen gibt, als wir glaubten, im Brausen des Windes das schwache, leise Weinen eines Kindes zu vernehmen, ohne dass wir ringsumher irgendetwas entdecken konnten, das uns hätte Gewissheit geben können, nicht einer Sinnestäuschung erlegen zu sein, nein, wir sahen nichts als die Wirklichkeit. Da unser Kahn jedoch nach Süden drehte und wir klar und deutlich die Ebene unter der schwarzen, traurigen und verlassenen Bergspitze wahrnehmen konnten, an deren Fuß die Wellen sprangen und wirbelten, hörten wir das Weinen näher kommen, und man konnte sodann bemerken, dass sich auf dem stark bemoosten Teil des Felsens irgendein perlweißes Ding bewegte, welches sich deutlich vom Dunkelgrün der umherliegenden Algen abhob. Nun schauten wir einander an und, vielleicht durch ein und denselben Gedanken getrieben, so begannen wir zugleich stillschweigend in Richtung des angezeigten Ortes zu rudern. Als wir ankamen, erschien vor unser aller Augen ein kleines, ins feuchte Moos gebettetes Mädchen, das schönste Kind, das ich je in meinem Leben gesehen habe; und wir bemerkten, dass das arme kleine Mädchen, trotz der unerträglich schwülen Luft, die sich allmählich an der Küste ausbreitete, vor Kälte zitterte. Ich nahm es dann in meine Arme und drückte es an meine Brust, um ihm die Wärme zu geben, welche ihm seine Mutter versagt hatte...«
 
 »Seine Mutter!...«, riefen alle Anwesenden wie aus einem Mund. »Ist es möglich, dass dieses arme Geschöpf eine Mutter hat?«
 
@@ -317,7 +317,7 @@ Stellt euch ein Geschöpf im Halbschlaf vor, in den Armen jenes rauen Seemannes,
 
 »Wer weiß! Wer weiß! Es ist zu schön, um von dieser Welt zu sein.«
 
-»Ach was!«, fügte der arme Fischer mit einem unsagbar zufriedenen Lächeln hinzu. »Wie töricht diese Frauen doch sind!... Ist nicht ein Heiliger so lebendig und so klug aus dem Bauch eines Wales herausgekommen{16}, als käme er aus dem seiner Mutter? Also könnte dieses Mädchen zum Beispiel auch aus einem Hai gekommen sein, und wer Hai sagt, kann auch irgendetwas anderes sagen, was hier nicht weiter zu ergründen ist..., aber«, fügte er hinzu und küsste das Kind mit liebevoller Zärtlichkeit, »dem Himmel sei Dank, von heute an hat es einen Vater...«
+»Ach was!«, fügte der arme Fischer mit einem unsagbar zufriedenen Lächeln hinzu. »Wie töricht diese Frauen doch sind!... Ist nicht ein Heiliger so lebendig und so klug aus dem Bauch eines Wales herausgekommen,{16} als käme er aus dem seiner Mutter? Also könnte dieses Mädchen zum Beispiel auch aus einem Hai gekommen sein, und wer Hai sagt, kann auch irgendetwas anderes sagen, was hier nicht weiter zu ergründen ist..., aber«, fügte er hinzu und küsste das Kind mit liebevoller Zärtlichkeit, »dem Himmel sei Dank, von heute an hat es einen Vater...«
 
 »Nein, nein!«, riefen viele unzufriedene Stimmen, die den guten Lorenzo ganz verwirrten. »Bedenke«, sagten sie ihm, »du hast viele Kinder, und dieses Mädchen wird deiner Familie schaden. Hier sind genug von uns, die keines haben, und wir können uns besser um das Mädchen kümmern als du, denn schließlich, so schön es auch sein mag, wird es Zähne bekommen und mit der Zeit essen wie du und ich...«
 
@@ -378,7 +378,6 @@ Diejenigen, welche sie fortgehen sahen, spürten Teresas leidgeplagtes Herz.
 Donner und Blitz waren die Einzigen, welche sie auf dem dunklen und trostlosen Scheideweg begleiteten, der zu ihrer ärmlichen Herberge führte.
 
 %%%
-
 [1] Rosalía de Castro entnimmt das Zitat der Erzählung *Los Tártaros de Silesia. Historia del año 1241* (Barcelona: Imprenta de A. Bergnes y Comp., 1833, S. 18). Es handelt sich um die spanische Übersetzung von Carl Franz van der Veldes Roman *Die Tartarenschlacht* (Dresden 1818/1819); der Übersetzer ist nicht genannt, der Übersetzung lag wahrscheinlich eine französische Vorlage zugrunde. Im Roman charakterisiert der Wirt Jakob (spanisch: Jacobo) die Protagonistin, die Tartarenfürstin Adelma, mit den Worten „Era amable y graciosa como un ángel“.
 
 Den Stoff findet Van der Velde in einer alten schlesischen Volkssage vom Mord an einer Tartarenfürstin in Neumarkt, auf den eine Strafexpedition folgt, die als Mongoleneinfall in die Geschichte eingegangen ist. Eine bekannte literarische Gestaltung findet sich auch in *Des Knaben Wunderhorn* (Ballade „Die Tartarfürstin“). Van der Velde arbeitet den Kern der Sage um: Aus dem Mord wird ein Selbstmord, aus der muslimischen Sagengestalt die christliche „Heldin der Tartarenschlacht“, die aus Liebe zur deutschen Nation „entscheidend in den Gang der Weltgeschichte eingreift“ (Matthey 1928, S. 8).

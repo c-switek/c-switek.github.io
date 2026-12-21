@@ -46,6 +46,7 @@ const teile = (eintrag.body ?? '').split(/^[ \t]*%%%[ \t]*$/m);
       original={(teile[0] ?? '').trim()}
       uebersetzung={(teile[1] ?? '').trim()}
       anmerkungen={(teile[2] ?? '').trim()}
+      anmerkungenEs={(teile[3] ?? '').trim()}
       vorspann={d.vorspann}
       originalSprache={d.originalSprache}
       uebersetzer={d.uebersetzer}

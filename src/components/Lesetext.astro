@@ -10,12 +10,13 @@ interface Props {
   original: string;
   uebersetzung: string;
   anmerkungen?: string;
+  anmerkungenEs?: string;
   vorspann?: string;
   originalSprache?: 'gl' | 'es';
   uebersetzer?: string;
   quelle?: string;
 }
-const { original, uebersetzung, anmerkungen = '', vorspann = '', originalSprache = 'es', uebersetzer, quelle } = Astro.props;
+const { original, uebersetzung, anmerkungen = '', anmerkungenEs = '', vorspann = '', originalSprache = 'es', uebersetzer, quelle } = Astro.props;
 const SPRACHNAMEN = { gl: 'Galicisch', es: 'Spanisch' } as const;
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -24,10 +25,12 @@ const verweise = (s: string) =>
   s.replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a href="$2">$1</a>');
 const marken = (s: string) =>
   s.replace(/\{(\d+)\}/g, '<sup class="fn"><a id="ref-$1" href="#anm-$1" aria-label="Anmerkung $1">$1</a></sup>');
-const zeilenHtml = (block: string[], mitMarken: boolean) => {
+const markenEs = (s: string) =>
+  s.replace(/\{(\d+)\}/g, '<sup class="fn"><a id="ref-es-$1" href="#nota-es-$1" aria-label="Nota $1">$1</a></sup>');
+const zeilenHtml = (block: string[], deutsch: boolean) => {
   const t = block.map((z) => {
-    const e = esc(z.trim());
-    return mitMarken ? marken(e) : e;
+    const e = kursiv(esc(z.trim()));
+    return deutsch ? marken(e) : markenEs(e);
   });
   return t.join('<br>');
 };
@@ -44,14 +47,19 @@ const anzahl = Math.max(links.length, rechts.length);
 const paare = Array.from({ length: anzahl }, (_, i) => ({ o: links[i] ?? [], u: rechts[i] ?? [] }));
 
 // Anmerkungen einlesen
-const noten: { nr: number; absaetze: string[] }[] = [];
-for (const block of anmerkungen.trim().split(/\r?\n\s*\r?\n/)) {
-  const b = block.trim();
-  if (!b) continue;
-  const m = b.match(/^\[(\d+)\]\s*([\s\S]*)$/);
-  if (m) noten.push({ nr: Number(m[1]), absaetze: [m[2].replace(/\s*\r?\n\s*/g, ' ')] });
-  else if (noten.length) noten[noten.length - 1].absaetze.push(b.replace(/\s*\r?\n\s*/g, ' '));
-}
+const notenLesen = (text: string) => {
+  const liste: { nr: number; absaetze: string[] }[] = [];
+  for (const block of text.trim().split(/\r?\n\s*\r?\n/)) {
+    const b = block.trim();
+    if (!b) continue;
+    const m = b.match(/^\[(\d+)\]\s*([\s\S]*)$/);
+    if (m) liste.push({ nr: Number(m[1]), absaetze: [m[2].replace(/\s*\r?\n\s*/g, ' ')] });
+    else if (liste.length) liste[liste.length - 1].absaetze.push(b.replace(/\s*\r?\n\s*/g, ' '));
+  }
+  return liste;
+};
+const noten = notenLesen(anmerkungen);
+const notenEs = notenLesen(anmerkungenEs);
 const notenHtml = (s: string) => verweise(kursiv(esc(s)));
 const vorspannZeilen = vorspann.split(/\r?\n/).filter((z) => z.trim() !== '');
 ---
@@ -90,7 +98,49 @@ const vorspannZeilen = vorspann.split(/\r?\n/).filter((z) => z.trim() !== '');
   </figure>
 
   {
-    noten.length > 0 && (
+    notenEs.length > 0 && (
+      <section class="anmerkungen anm-zweispaltig" aria-labelledby="anmerkungen-titel">
+        <h2 id="anmerkungen-titel">Notas · Anmerkungen</h2>
+        {noten.map((n) => {
+          const es = notenEs.find((x) => x.nr === n.nr);
+          return (
+            <div class="anm-paar">
+              <div class="anm-zelle" id={`nota-es-${n.nr}`} lang="es">
+                {(es?.absaetze ?? []).map((a, i) => (
+                  <p>
+                    {i === 0 && <span class="anm-nr">{n.nr}</span>}
+                    <Fragment set:html={notenHtml(a)} />
+                    {i === (es?.absaetze.length ?? 1) - 1 && (
+                      <>
+                        {' '}
+                        <a class="zurueck" href={`#ref-es-${n.nr}`} aria-label={`Volver al texto ${n.nr}`}>↩</a>
+                      </>
+                    )}
+                  </p>
+                ))}
+              </div>
+              <div class="anm-zelle" id={`anm-${n.nr}`} lang="de">
+                {n.absaetze.map((a, i) => (
+                  <p>
+                    {i === 0 && <span class="anm-nr">{n.nr}</span>}
+                    <Fragment set:html={notenHtml(a)} />
+                    {i === n.absaetze.length - 1 && (
+                      <>
+                        {' '}
+                        <a class="zurueck" href={`#ref-${n.nr}`} aria-label={`Zurück zur Textstelle ${n.nr}`}>↩</a>
+                      </>
+                    )}
+                  </p>
+                ))}
+              </div>
+            </div>
+          );
+        })}
+      </section>
+    )
+  }
+  {
+    notenEs.length === 0 && noten.length > 0 && (
       <section class="anmerkungen" aria-labelledby="anmerkungen-titel">
         <h2 id="anmerkungen-titel">Anmerkungen</h2>
         <ol class="fussnoten">
@@ -111,11 +161,34 @@ const vorspannZeilen = vorspann.split(/\r?\n/).filter((z) => z.trim() !== '');
           ))}
         </ol>
       </section>
-    )
-  }
-</div>
+    )</div>
 
 <style is:global>
+  .lesetext .anm-zweispaltig {
+    max-width: none;
+  }
+  .lesetext .anm-paar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 3rem;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--linie);
+  }
+  .lesetext .anm-zelle p {
+    margin: 0 0 0.5rem;
+  }
+  .lesetext .anm-nr {
+    font-size: 0.75em;
+    vertical-align: super;
+    margin-right: 0.3em;
+    color: var(--blau);
+  }
+  @media (max-width: 44rem) {
+    .lesetext .anm-paar {
+      grid-template-columns: 1fr;
+      row-gap: 0.5rem;
+    }
+  }
   .inhalt .lesetext {
     max-width: none;
   }
