@@ -10,17 +10,17 @@ quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung
 ¿Quién de tus gracias no se enamora?
 Hija del aire, ¿quién no te adora?
 
-*Zorrilla*
+*Zorrilla*{1}
 
-Esa niña ligera y airosa, que alegra las áridas riberas que os he descrito como un rayo de sol ardiente el desnudo y aterido cuerpo del mendigo, ésa es Esperanza, la hija del mar, la que arrojada sobre una pelada roca, no sabemos si es aborto de las blancas espumas que sin cesar arrojan allí las olas, o un ángel caído que vaga tristemente por el lugar de su destierro.
+Esa niña ligera y airosa, que alegra las áridas riberas que os he descrito como un rayo de sol ardiente el desnudo y aterido cuerpo del mendigo, ésa es Esperanza{2}, la hija del mar, la que arrojada sobre una pelada roca, no sabemos si es aborto de las blancas espumas{3} que sin cesar arrojan allí las olas, o un ángel caído que vaga tristemente por el lugar de su destierro.
 
 Ella creció esbelta como la palma y hermosa como una ilusión que acierta apenas a forjar el pensamiento; creció al abrigo de aquella otra huérfana llamada Teresa, cuya existencia solitaria era respetada en toda la comarca.
 
 La vida de aquellas mujeres, las dos buenas, las dos jóvenes y hermosas, había llegado a ser para todos un objeto de veneración casi, que nadie osaba profanar, y su cabaña tan solitaria y tan pobre no fue jamás perturbada por ninguna mirada indiscreta. Tal vez, porque esos lugares en donde mora la virtud inocente encierran en sí mismos un poder misterioso e invencible que rechaza la calumnia y la curiosidad del vulgo.
 
-La una, casi niña todavía, y con esa belleza pura que algunas imaginaciones privilegiadas han soñado en los serafines —ángeles que se acercan más al trono del que todo lo es, solía inspirar esa simpatía, dulce e insinuante a la vez, que deja en pos de sí un rastro luminoso que no es jamás oscurecido por las sombras.
+La una, casi niña todavía, y con esa belleza pura que algunas imaginaciones privilegiadas han soñado en los serafines{4} —ángeles que se acercan más al trono del que todo lo es, solía inspirar esa simpatía, dulce e insinuante a la vez, que deja en pos de sí un rastro luminoso que no es jamás oscurecido por las sombras.
 
-Ni Rafael, ni el beato Angélico, esos dos grandes artistas que tan bien han sabido trasladar al lienzo sus celestiales visiones, delinearon jamás facciones más puras, ni contornos más perfectos. Esa muestra inimitable de los artistas, la naturaleza, había sobrepujado esta vez a todas las inspiraciones, a todos los sueños imaginables.
+Ni Rafael{5}, ni el beato Angélico{6}, esos dos grandes artistas que tan bien han sabido trasladar al lienzo sus celestiales visiones, delinearon jamás facciones más puras, ni contornos más perfectos. Esa muestra inimitable de los artistas, la naturaleza, había sobrepujado esta vez a todas las inspiraciones, a todos los sueños imaginables.
 
 La cabellera, que por una rareza extraña jamás crecía hasta más allá de sus hombros, flotaba suelta y en rizados bucles alrededor de su cuello de una blancura alabastrina.
 
@@ -38,7 +38,7 @@ Cuando se la veía pasar y desaparecer en un instante, con los rizos suaves de s
 
 Por eso Fausto, su compañero de infancia, el marinerillo de rostro moreno y cabellos de ébano, la sigue a todas partes como sigue la sombra al cuerpo, como sigue a la aurora la alba estrella de la mañana.
 
-Ella es el espejo en donde se reflejan las ilusiones de su primer cariño; ese risueño sol de primavera que presta vida a las flores inocentes, y él respira con loca avidez el aroma que despide aquella sencilla clavellina de tallo ligero, en cuyos pétalos perfumados encuentra las primeras dulzuras de un amor casto y lleno de sonrisas.
+Ella es el espejo en donde se reflejan las ilusiones de su primer cariño; ese risueño sol de primavera que presta vida a las flores inocentes, y él respira con loca avidez el aroma que despide aquella sencilla clavellina{7} de tallo ligero, en cuyos pétalos perfumados encuentra las primeras dulzuras de un amor casto y lleno de sonrisas.
 
 Ella es para su alma lo que ese lago tranquilo y purísimo de los cuentos mágicos, terso cristal del que no se exhalan ponzoñosos vapores y en cuyas arenas plateadas no pueden arrastrarse los asquerosos insectos que mezclan su saliva amarillenta a la transparente linfa de las aguas. La dulzura que experimenta su alma cuando está a su lado es la de aquellos que, ignorando el mal, gozan tranquilamente las dulzuras que le prodiga el ángel cariñoso que vela por los días de su existencia.
 
@@ -48,7 +48,7 @@ Solía algunas veces abandonar su lecho antes que la aurora iluminase con sus ti
 
 Pero lo que buscaba su corazón en aquella correría incierta y vaga, lo que le arrastraba hacia la vivienda de aquella pobre niña, que había sido lo más querido de los días de su infancia y que hoy era la hermana que no abandona nunca a su hermano, lo que le trastornaba haciéndole sufrir y derramar lágrimas, ni lo sabía, ni lo comprendía, pero se dejaba arrastrar por aquel instinto que le transportaba a regiones desconocidas, que ya eran luz, ya tinieblas, desconcierto rápido e instantáneo, que no le dejaba pensar, ni preguntarse a sí mismo qué era lo que pasaba en su corazón cuando tan inquieto, tan turbio y tan lleno de locas sensaciones se sentía.
 
-Fausto se hallaba en ese instante tormentoso que experimenta el niño cuando quiere ser hombre.
+Fausto se hallaba en ese instante tormentoso{8} que experimenta el niño cuando quiere ser hombre.
 
 Los pensamientos agitados se agolpaban en su mente débil, y las imágenes brillantes pasaban y volvían a pasar ante su vista conturbada; él creaba y sentía, los fantasmas tomaban a veces en su espíritu una forma real, pero aquella forma era incierta, trémula, semejaban un hermoso poema escrito en un momento de delirio.
 
@@ -74,7 +74,7 @@ Entonces, con el corazón palpitante y lleno de una curiosidad que jamás había
 
 Pero como si fuese de repente, se presentó ante sus ojos una visión que sin tener nada de horrible le sobrecogió mucho más que todas cuantas había forjado su enferma imaginación; sin embargo de que no era otra cosa que un hombre esbelto y de estatura más que regular, cuyo exterior le hacía aparecer como extranjero, al menos para Fausto, que jamás le había visto.
 
-Vestía con cierta elegancia desdeñosa un largo gabán de abrigo, un pantalón oscuro y unos botines de paño que casi cubrían sus pies, demasiado pequeños si se atendía a su estatura. Su rostro apenas dejaban verlo el ala de su sombrero y el ancho tapabocas que arrollaba al redor de su cuello; sin embargo, el curioso podía ver todavía unos ojos azules hermosísimos, y una nariz afilada y perfecta.
+Vestía con cierta elegancia desdeñosa un largo gabán{9} de abrigo, un pantalón oscuro y unos botines de paño que casi cubrían sus pies, demasiado pequeños si se atendía a su estatura. Su rostro apenas dejaban verlo el ala de su sombrero y el ancho tapabocas que arrollaba al redor de su cuello; sin embargo, el curioso podía ver todavía unos ojos azules hermosísimos, y una nariz afilada y perfecta.
 
 —¡Vaya una extraña curiosidad! —exclamó dirigiéndose a Fausto, que le miraba con esa rara mezcla de cólera y de miedo que experimentan algunos en presencia de aquéllos cuya superioridad física les amenaza con su tranquilidad.
 
@@ -86,7 +86,7 @@ Sintió entonces aquel niño que la sangre se agolpaba a sus mejillas, porque se
 
 —¿Y a usted qué le importa?
 
-Una carcajada sardónica y fría contestó a estas palabras del pobre inocente que, sobrecogido por el sonido casi metálico de aquella risa diabólica, echó a correr instintivamente alejándose de aquel ser que le causaba espanto.
+Una carcajada sardónica{10} y fría contestó a estas palabras del pobre inocente que, sobrecogido por el sonido casi metálico de aquella risa diabólica, echó a correr instintivamente alejándose de aquel ser que le causaba espanto.
 
 Eacute;ste le vio alejarse con una calma indiferente, y siguió paseándose silenciosamente a lo largo de la ribera.
 
@@ -195,3 +195,24 @@ Dieser sah ihn mit gleichgültiger Ruhe davonlaufen und ging schweigend weiter a
 [9] Ein Überrock (sp.: *gabán*), ein langer, mantelartiger Wintermantel.
 
 [10] Boshaft, hämisch und fratzenhaft verzerrt.
+
+%%%
+[1] José Zorrilla y Moral (1817–1893), escritor español, conocido hoy sobre todo como dramaturgo por su adaptación del tema de don Juan (*Don Juan Tenorio*, 1844). Su *Don Juan* es la obra teatral más representada en España en el siglo XIX y recoge el estado de ánimo de la época. No se ha podido determinar la fuente de la cita. Sin embargo, Pedro Calderón de la Barca publicó hacia 1650 un drama en dos partes titulado La hija del aire, en el que convierte en protagonista a Semíramis, la reina o heroína del antiguo Oriente conocida por los historiadores griegos de la Antigüedad. En relación con los personajes femeninos de Rosalía de Castro, Teresa y Esperanza, resulta oportuna una referencia a la obra de Calderón: la bellísima Semíramis, cuyo nombre significaría «hija del aire», es en Calderón la hija, engendrada mediante una violación, de una diosa y un mortal, y no logra elaborar psicológicamente la injusticia que se le infligió. Para la traumatizada Semíramis, la violencia se convierte en un principio de acción para afrontar la vida. La bella, deseada y tiránica Semíramis llega a ser reina, pero acaba muriendo atravesada por flechas en la batalla contra sus enemigos, que ya no soportan sus humillaciones. Goethe publicó su ensayo «Calderon's Tochter der Luft» en 1821, en el cuaderno 3 del tomo III de Über Kunst und Alterthum (pp. 129–134). Admira el arte dramático de Calderón, aunque lo considera muy católico, pero aconseja también cautela en la recepción o la representación de obras teatrales españolas. La cita procede del poema de Zorrilla *La guirnalda. Serenata oriental*, un homenaje a la bailarina Marie Guy-Stéphan (*Obras de D. José Zorrilla*, París: Baudry 1847–1852, t. 3, p. 11); la fuente fue determinada por Ribao Pereira (2012, p. 43). García Candeira (2024) no menciona la cita, y en Switek (2016) seguía sin esclarecerse.
+
+[2] Esperanza significa en alemán Hoffnung. En la mitología griega, Zeus envía a los hombres, como castigo, a Pandora, el ser femenino creado por Hefesto. Ella lleva a los hombres una caja de la que se liberan los males del mundo. El último don que se encuentra en la caja es la esperanza, que finalmente también es liberada de la caja.
+
+[3] Afrodita, la diosa del amor de la mitología griega, es llamada también en la Antigüedad «la nacida de la espuma».
+
+[4] Seraphim designa la forma plural hebrea de Seraph. En el Antiguo Testamento (Libro de Isaías 6, 1–7) se describe a un Seraphim como un ángel de seis alas.
+
+[5] Rafael, también Rafael de Urbino, Raffaello Santi, Raffaello Sanzio o Raphael (1483–1520), fue un pintor y arquitecto italiano del Alto Renacimiento.
+
+[6] Fra Angelico, o Fra Giovanni da Fiesole (nacido como Guido di Pietro entre 1386 y 1400, fallecido en Roma en 1455), fue un pintor del primer Renacimiento italiano.
+
+[7] La Bartnelke (en español: clavelina del poeta, en alemán aprox.: Dichternelke, del latín dianthus barbatus) es una planta herbácea de la familia Caryophyllaceae que se encuentra en el sur de Europa y en partes de Asia. Se trata de una planta herbácea bienal o vivaz, es decir, perenne (derivado del latín perennis, perenne, en alemán: dauernd, beständig), que alcanza una altura de 30 a 75 cm. Forma en cada tallo un denso racimo en forma de ramillete con unas 30 flores, cada una de las cuales mide de 2 a 3 cm de diámetro y presenta un borde rizado y dentado. La forma silvestre tiene flores blancas; en las variedades cultivadas aparecen también el rosa, el rojo, el violeta y el púrpura, que pueden mezclarse entre sí. La Dianthus barbatus fue descrita por primera vez por Carl von Linné en el primer tomo de su Species Plantarum (1753, p. 409). Allí todavía no figura el área de distribución.
+
+[8] Cf.: Herder, Johann Gottfried: *Ideen zur Philosophie der Geschichte der Menschheit*. 2 tomos, tomo 1, Berlín y Weimar 1965, pp. 140–147.: «IV. El hombre está organizado para impulsos más sutiles y, por tanto, para la libertad. Se repite unos a otros que el hombre carece de instinto y que este ser sin instinto constituye el carácter de su género; tiene todos los instintos que posee cualquier animal terrestre a su alrededor, solo que los tiene todos, según su organización, atemperados en una relación más sutil. (p. 140) […] Del mismo modo, también la libertad ha dado nobles frutos en la forma humana y se ha mostrado digna de gloria tanto en lo que desdeñó como en lo que emprendió. Que los hombres renunciaran al impulso inestable de los instintos ciegos y anudaran voluntariamente el vínculo del matrimonio, de una amistad sociable, de apoyo y de fidelidad hasta la vida y la muerte; que renunciaran a su propia voluntad y quisieran dejar que las leyes dominaran sobre ellos, estableciendo así el intento siempre imperfecto de un gobierno de hombres sobre hombres y protegiéndolo con su propia sangre y vida; que hombres nobles se entregaran por su patria y no solo en un momento tempestuoso tuvieran su vida por nada, sino que —lo que es mucho más noble— tuvieran también por nada, sin desfallecer, todo el esfuerzo de su vida a lo largo de largas noches y días, de años y de edades de la vida, para procurar bienestar y sosiego a una multitud ciega e ingrata, al menos en su opinión; que, por último, sabios llenos de Dios asumieran de buen grado, por noble sed de verdad, libertad y felicidad de nuestro género, el oprobio y la persecución, la pobreza y la necesidad, y se mantuvieran firmes en el pensamiento de haber procurado o promovido a sus hermanos el bien más noble de que eran capaces: si todo esto no son grandes virtudes humanas y los más poderosos esfuerzos de la autodeterminación que yace en nosotros, no conozco otras. Es cierto que siempre fueron pocos los que en esto se adelantaron a la gran masa y le impusieron saludablemente, como médicos, lo que ella misma aún no sabía elegir; pero precisamente esos pocos fueron la flor del género humano, hijos de los dioses, inmortales y libres sobre la tierra. Sus nombres individuales valen por millones. (pp. 146–147).
+
+[9] Un Überrock (en español: *gabán*), un abrigo de invierno largo, a modo de manto.
+
+[10] Malvado, sarcástico y con el rostro desfigurado en una mueca grotesca.

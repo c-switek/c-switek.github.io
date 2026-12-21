@@ -7,9 +7,9 @@ originalSprache: "es"
 uebersetzer: "© Christian Switek"
 quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung und Anmerkungen: © Christian Switek, überarbeitet 2026"
 ---
-Magdalena, eres buena como Dios, y yo no me quisiera separar de ti.
+Magdalena, eres buena como Dios, y yo no me quisiera separar de ti{1}.
 
-*[George Sand]*
+*[George Sand]*{2}
 
 La pesca del atún había sido excelente.
 
@@ -25,7 +25,7 @@ Ellos se revolcaban en la arena pugnando por acercarse al mar, su elemento y su 
 
 Las olas pasaban casi rozando su cuerpo, y volvían a retirarse hacia su centro sin prestarles a su paso la vida que le pedían con su mirada apagada y turbia. La mar se adelantaba rugiendo, pasaba y retrocedía sin hacer más que borrar en la arena los rastros de sangre con que la manchaban sus hijos.
 
-—¡Apartémonos de aquí, Fausto! —dijo una voz dulce que salía del grupo de espectadores interesados en contemplar la lenta y trabajosa agonía de los monstruos—. No puedo ver sin estremecerme —añadió— las heridas de esos animales que, al fin y al cabo, deben padecer de un modo horrible.
+—¡Apartémonos de aquí, Fausto{3}! —dijo una voz dulce que salía del grupo de espectadores interesados en contemplar la lenta y trabajosa agonía de los monstruos—. No puedo ver sin estremecerme —añadió— las heridas de esos animales que, al fin y al cabo, deben padecer de un modo horrible.
 
 —Espera un momento y todo habrá concluido —respondió otra voz que, aunque dulce, tenía algo de varonil—; esos pescados son muy feos y no deben, por lo mismo, sufrir tanto como los demás.
 
@@ -195,3 +195,10 @@ Die ersten Regungen der Jugend zogen still über Faustos Herz hinweg.
 [2] George Sand ist das Pseudonym der französischen Schriftstellerin und Intellektuellen Amandine Aurore Lucile Dupin, spätere Baronin Dudevant. Sie wird am 1. Juli 1804 in Paris geboren und stirbt am 8. Juni 1876 in Nohant (Frankreich). Sie war eine der wichtigsten Feministinnen des neunzehnten Jahrhunderts.
 
 [3] Die Namensgebung kann ein weiterer Hinweis auf Rosalía de Castros Goethe-Rezeption sein. Goethe veröffentlichte den ersten und zweiten Teil seines Faust-Dramas zwischen 1808 und 1833 (posthum).
+
+%%%
+[1] La cita procede de la novela *Teverino* (1845) de George Sand; la fuente fue identificada por García Candeira (2024, pp. 3–5) y Ribao Pereira (2012, p. 46). Rosalía cita de una traducción española (1846/47); el texto coincide casi por completo con ella (una de las traducciones tiene «yo quisiera no separarme de ti»). En el texto español de la primera edición, Rosalía no menciona el nombre de la autora; aquí figura entre corchetes.
+
+[2] George Sand es el seudónimo de la escritora e intelectual francesa Amandine Aurore Lucile Dupin, posteriormente baronesa Dudevant. Nació el 1 de julio de 1804 en París y murió el 8 de junio de 1876 en Nohant (Francia). Fue una de las feministas más importantes del siglo XIX.
+
+[3] El nombre puede ser un indicio más de la recepción de Goethe por parte de Rosalía de Castro. Goethe publicó la primera y la segunda parte de su drama *Fausto* entre 1808 y 1833 (esta última póstuma).

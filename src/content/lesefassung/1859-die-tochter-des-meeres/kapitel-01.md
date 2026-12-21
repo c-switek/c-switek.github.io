@@ -7,25 +7,25 @@ originalSprache: "es"
 uebersetzer: "© Christian Switek"
 quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung und Anmerkungen: © Christian Switek, überarbeitet 2026"
 ---
-Era amable y graciosa como un ángel...
+Era amable y graciosa como un ángel{1}...
 
-*Van der Welde*
+*Van der Welde*{2}
 
-La tarde era calurosa y el viento soplaba con violencia hacia el sudoeste.
+La tarde era calurosa y el viento soplaba con violencia hacia el sudoeste{3}.
 
 En la playa se oían voces y algazara.
 
 —¡Fuerza!, ¡fuerza!, gritaban enronquecidos los marineros en tanto envolvían apresuradamente en sus nervudos brazos las gruesas cuerdas de cáñamo empapadas de agua salada.
 
-—¡Ea!, ¡valor!, —repetían haciendo inauditos esfuerzos por atraer la red ya próxima a la orilla—. La tarde es buena, la pesca parece abundante y una buena cena nos espera; con tal que Andrés nos dé de aquel vino que tiene en su bodega y que alegra las cabezas como un rayo de sol alegra estas olas de maldición.
+—¡Ea!, ¡valor!, —repetían haciendo inauditos esfuerzos por atraer la red ya próxima a la orilla—. La tarde es buena, la pesca parece abundante y una buena cena nos espera; con tal que Andrés nos dé de aquel vino que tiene en su bodega{4} y que alegra las cabezas como un rayo de sol alegra estas olas de maldición.
 
-—¡Soberbio vino!, —gritó uno—. Y si nuestro buen compañero quiere regalarnos con él y darnos un día de fiesta, juro por todos vosotros y por mí también que beberemos aunque sea una azumbre.
+—¡Soberbio vino!, —gritó uno—. Y si nuestro buen compañero quiere regalarnos con él y darnos un día de fiesta, juro por todos vosotros y por mí también que beberemos aunque sea una azumbre{5}.
 
 —Somos veinte y cinco —añadió un segundo—. Somos veinte y cinco, Andrés..., suma... y es cuenta redonda, veinte y cinco azumbres..., nosotros en cambio llevaremos...
 
 Y al decir esto hizo una seña maliciosa, a la que sus compañeros contestaron con una alegre carcajada.
 
-—¡Silencio!, —interrumpió en tono de zumba una voz robusta que dominó la algazara, como la voz de Júpiter de quien dice Homero, el poeta divino, que serenaba las tempestades—; la frente de Andrés se torna de roja en pálida y sus labios se comprimen. ¡Mirad..., mirad sus ojos inyectados de sangre! Una palabra más y le veréis atacado de apoplejía por una indigestión de dichos atrevidos que conspiran contra su hacienda.
+—¡Silencio!, —interrumpió en tono de zumba una voz robusta que dominó la algazara, como la voz de Júpiter{6} de quien dice Homero{7}, el poeta divino, que serenaba las tempestades—; la frente de Andrés se torna de roja en pálida y sus labios se comprimen. ¡Mirad..., mirad sus ojos inyectados de sangre! Una palabra más y le veréis atacado de apoplejía por una indigestión de dichos atrevidos que conspiran contra su hacienda.
 
 Y esas palabras eran acompañadas de risas y de miradas significativas que se cruzaban de una y otra parte con suma rapidez.
 
@@ -37,7 +37,7 @@ Presentaron entonces un aspecto casi salvaje.
 
 Ellos se animaban unos a otros con imprecaciones y juramentos, con apodos y con aullidos que retumbaban entre las peñas, en tanto sus atezados rostros eran azotados por el viento, así como sus crespos y enmarañados cabellos.
 
-Los unos en pos de los otros, el cuerpo inclinado hacia atrás y los anchos pies hincados fuertemente en la arena de la playa, parecían nuevos Hércules dispuestos a combatir con los elementos.
+Los unos en pos de los otros, el cuerpo inclinado hacia atrás y los anchos pies hincados fuertemente en la arena de la playa, parecían nuevos Hércules{8} dispuestos a combatir con los elementos.
 
 La mar se agitaba sordamente resolviéndose en su profundo lecho, las olas empezaban a estrellarse contra las rocas y salpicaban las camisetas azules de los marineros, a través de las cuales se descubrían aquellas pronunciadas y nerviosas musculaturas capaces de resistir la intemperie y crudeza de las estaciones, que en aquel desolado rincón del mundo, más que en parte alguna, suelen ser crueles y rigurosas.
 
@@ -93,7 +93,7 @@ Por fin un grito de alegría se escuchó en medio de aquel tumulto y las pescado
 
 Los esfuerzos de los marineros habían conseguido vencer a la tormenta.
 
-La lancha que traía el cabo de la red acababa de doblar el peñón inmenso, parecido a un castillo feudal con sus almenas y sus torres, llamado el Peñón de la Cruz, presentándose triunfante a la vista de los que se hallaban en tierra.
+La lancha que traía el cabo de la red acababa de doblar el peñón inmenso, parecido a un castillo feudal con sus almenas y sus torres, llamado el Peñón de la Cruz{9}, presentándose triunfante a la vista de los que se hallaban en tierra.
 
 Reinaba a bordo una algazara y alegría no acostumbrada y mucho más cuando la tormenta amenazaba todavía destrozar sus jarcias y sus remos.
 
@@ -103,7 +103,7 @@ Reinaba a bordo una algazara y alegría no acostumbrada y mucho más cuando la t
 
 —¡Qué diablos enseñas tú! —gritaron los de tierra—. ¡Eh! Tú, el de los pantalones tan negros como esta noche de maldición, ¿es alguna azucena monstruo cogida en la peña encantada?
 
-Sí —repitieron los interpelados—, una azucena más hermosa que las que florecieron en la vara de nuestro patrono san José.
+Sí —repitieron los interpelados—, una azucena más hermosa que las que florecieron en la vara de nuestro patrono san José{10}.
 
 Y volviendo al silencio y a la faena interrumpida dejaron a los de tierra tan ignorantes acerca de lo que pasaba entre sus compañeros como al principio.
 
@@ -119,19 +119,19 @@ El quejido de una criatura recién nacida, lánguido, dulce y suave como una mel
 
 Lo que pasó entonces en el alma de aquellos sencillos pescadores y en la de aquellas mujeres, poetas las más sin que lo conozcan e impresionables hasta la sublimidad sin que puedan percibirse de ello, la extraña sensación que experimentaron sus corazones ante aquellas dos imágenes de calma y tempestad, de pureza infinita iluminada por una luz llena de miasmas devastadoras, sería imposible describirlo, porque hay cosas que sólo la inspiración puede crearlas, pero no descifrarlas.
 
-Imaginaos una criatura medio dormida en los brazos de aquel rudo marinero que, insensible a las tempestades, se conmueve profundamente con la sonrisa de un inocente que le mira como pidiéndole compasión; imaginaos un ángel bajado del cielo con sus cabellos dorados, sus mejillas rosadas, su boquita diminuta como la hoja del capullo de las rosas margaritas, una cosa sin nombre, en fin, pero que embriaga a la par que purifica con la aureola de inocencia y santidad que vierte en torno suyo, y os podréis formar una idea incompleta de aquel cuadro digno de trasladarse al lienzo por el pincel de Murillo y Rembrandt, tan opuestas son las tintas que deberían emplearse en él.
+Imaginaos una criatura medio dormida en los brazos de aquel rudo marinero que, insensible a las tempestades, se conmueve profundamente con la sonrisa de un inocente que le mira como pidiéndole compasión; imaginaos un ángel bajado del cielo con sus cabellos dorados, sus mejillas rosadas, su boquita diminuta como la hoja del capullo de las rosas margaritas, una cosa sin nombre, en fin, pero que embriaga a la par que purifica con la aureola de inocencia y santidad que vierte en torno suyo, y os podréis formar una idea incompleta de aquel cuadro digno de trasladarse al lienzo por el pincel de Murillo{11} y Rembrandt{12}, tan opuestas son las tintas que deberían emplearse en él.
 
-—¿De dónde diablos traéis esa criatura? —preguntaron algunos a un mismo tiempo—. ¿La ha dejado alguna meiga en vuestro regazo, o la hallásteis dormida sobre la cubierta de la lancha?
+—¿De dónde diablos traéis esa criatura? —preguntaron algunos a un mismo tiempo—. ¿La ha dejado alguna meiga{13} en vuestro regazo, o la hallásteis dormida sobre la cubierta de la lancha?
 
-—Nada de eso —respondió Lorenzo, vuelto por esa sola pregunta a su posición interesante—, escuchad y os admiraréis. Doblábamos el pico de la Peña Negra en donde, como sabéis todos, hay siempre más abundancia de sardina, cuando nos pareció percibir, entre el rumor del viento, el débil y apagado llanto de un niño sin que por eso descubriésemos en torno nuestro objeto alguno que nos hiciese creer que no era ilusión de nuestros sentidos, sino realidad; mas, no bien nuestra lancha dobló hacia el Sur, dejándonos percibir perfectamente el plano que rodea aquel negro, triste y solitario picacho, a cuyos pies se arremolinan y saltan las olas, cuando el llanto se dejó sentir más cercano, pudiendo notarse entonces que hacia la parte más musgosa de la peña se movía una cosa blanca como las perlas, y que contrastaba notablemente con el verde oscuro de las algas esparcidas en torno suyo. Entonces nos miramos unos a otros y, quizá impulsados por un mismo pensamiento, nos pusimos a bogar en silencio y hacia el sitio indicado. Llegamos, y a nuestra vista se apareció una niña, recostada sobre el musgo húmedo, la más hermosa que he visto en mi vida, y que tiritaba de frío, la pobrecilla, a pesar del calor sofocante que se iba extendiendo por la costa. La cogí entonces para acercarla a mi pecho y darle el calor que su madre le había negado...
+—Nada de eso —respondió Lorenzo, vuelto por esa sola pregunta a su posición interesante—, escuchad y os admiraréis. Doblábamos el pico de la Peña Negra{14} en donde, como sabéis todos, hay siempre más abundancia de sardina, cuando nos pareció percibir, entre el rumor del viento, el débil y apagado llanto de un niño sin que por eso descubriésemos en torno nuestro objeto alguno que nos hiciese creer que no era ilusión de nuestros sentidos, sino realidad; mas, no bien nuestra lancha dobló hacia el Sur, dejándonos percibir perfectamente el plano que rodea aquel negro, triste y solitario picacho, a cuyos pies se arremolinan y saltan las olas, cuando el llanto se dejó sentir más cercano, pudiendo notarse entonces que hacia la parte más musgosa de la peña se movía una cosa blanca como las perlas, y que contrastaba notablemente con el verde oscuro de las algas esparcidas en torno suyo. Entonces nos miramos unos a otros y, quizá impulsados por un mismo pensamiento, nos pusimos a bogar en silencio y hacia el sitio indicado. Llegamos, y a nuestra vista se apareció una niña, recostada sobre el musgo húmedo, la más hermosa que he visto en mi vida, y que tiritaba de frío, la pobrecilla, a pesar del calor sofocante que se iba extendiendo por la costa. La cogí entonces para acercarla a mi pecho y darle el calor que su madre le había negado...
 
 —¡Su madre!..., prorrumpieron todas las que allí había. ¿Es posible que esa pobre criatura tenga madre?
 
-—Pues qué, ¿pensáis acaso —repuso el marinero con ciertas pretensiones de sabiduría— que ha nacido por obra y gracia de la roca negra?
+—Pues qué, ¿pensáis acaso —repuso el marinero con ciertas pretensiones de sabiduría— que ha nacido por obra y gracia{15} de la roca negra?
 
 —¡Quién sabe! ¡Quién sabe! Es demasiado hermosa para ser de este mundo.
 
-—¡Bah! ¡Bah! —añadió el pobre pescador con una sonrisa de un contento inefable—. ¡Qué tontas son estas mujeres!... ¿No ha salido un santo del vientre de una ballena tan vivo y tan listo como si saliera del de su madre? Pues esta niña pudo salir también del de un tiburón, por ejemplo, y quien dice tiburón dice otra cosa cualquiera que no es del caso averiguar..., pero —añadió besándola con cariñosa dulzura—, gracias a Dios, tendrá desde hoy un padre...
+—¡Bah! ¡Bah! —añadió el pobre pescador con una sonrisa de un contento inefable—. ¡Qué tontas son estas mujeres!... ¿No ha salido un santo del vientre de una ballena{16} tan vivo y tan listo como si saliera del de su madre? Pues esta niña pudo salir también del de un tiburón, por ejemplo, y quien dice tiburón dice otra cosa cualquiera que no es del caso averiguar..., pero —añadió besándola con cariñosa dulzura—, gracias a Dios, tendrá desde hoy un padre...
 
 —¡No, no! —gritaron muchas voces descontentas que aturdieron al buen Lorenzo—. Reflexiona, le dijeron, que tienes muchos hijos y que esa niña causará un perjuicio a tu familia. Aquí estamos bastantes que no tenemos ninguno, y podemos mejor que tú encargarnos de ella, porque al fin, por hermosa que sea, tendrá dientes y comerá andando el tiempo como tú y como yo...
 
@@ -145,9 +145,9 @@ Las voces de los descontentos sofocaron las palabras de Lorenzo, y entonces pas�
 
 Todos querían para sí aquella hermosa criatura, todos querían ser padres de aquel niño, de aquel hijo del acaso.
 
-Lorenzo, sobre todo, quería alcanzar con gritos y, lo que era mejor todavía, con tinos puños capaces de convencer a un bretón, como diría Dumas, lo que ni sus razones ni la buena voluntad de sus compañeros querían darle.
+Lorenzo, sobre todo, quería alcanzar con gritos y, lo que era mejor todavía, con tinos puños capaces de convencer a un bretón{17}, como diría Dumas, lo que ni sus razones ni la buena voluntad de sus compañeros querían darle.
 
-Por fin se decidieron a aceptar el fallo de la suerte.
+Por fin se decidieron a aceptar el fallo de la suerte{18}.
 
 Decidióse ésta por Teresa la expósita, y así se vio a la vagamunda tomar bajo su amparo a la pobre desheredada como ella.
 
@@ -181,7 +181,7 @@ Era Teresa que acababa de ver a su hijo arrastrado por aquel torbellino de agua,
 
 Y cayó sin sentido sobre la arena.
 
-Cuando despertó de su desmayo, pareció reflexionar algunos instantes: un raudal de lágrimas inundó su semblante; calmóse algún tanto su pesadumbre, más que nada por el mismo exceso de dolor que la abrumaba, y apareció así, a los ojos de los que la rodeaban, resignada y serena.
+Cuando despertó de su desmayo, pareció reflexionar algunos instantes: un raudal de lágrimas inundó su semblante; calmóse algún tanto su pesadumbre, más que nada por el mismo exceso de dolor{19} que la abrumaba, y apareció así, a los ojos de los que la rodeaban, resignada y serena.
 
 Preguntó por su hija adoptiva que le presentaron hermosa como una flor bañada de sol y de rocío.
 
@@ -425,3 +425,52 @@ Van der Velde (1779–1824) war ein sehr erfolgreicher Unterhaltungsschriftstell
 [18] Das Zufallsurteil als Mittel der Konfliktlösung hat eine lange Tradition, vgl. z.B.: Andreas Dietrich Jacobi: *Dissertatio Juridica De iudice fortunae* (Juristische Dissertation über das Zufallsurteil). Halle/Saale, Zeitler 1702. Aktueller: Wilfried Krüger: Grundlagen, Probleme und Instrumente der Konflikthandhabung in der Unternehmung. Dunker & Humblot, Berlin 1972, S. 98–99.
 
 [19] Vgl. J. W. v. Goethe: *Die natürliche Tochter*, 3. Akt, 1. Auftritt, zit. nach: Goethes Werke. Hamburger Ausgabe in 14 Bänden. Band 5, Hamburg 1948 ff., S. 249–252.
+
+%%%
+[1] Rosalía de Castro toma la cita del relato *Los Tártaros de Silesia. Historia del año 1241* (Barcelona: Imprenta de A. Bergnes y Comp., 1833, p. 18). Se trata de la traducción española de la novela *Die Tartarenschlacht* (Dresde 1818/1819) de Carl Franz van der Velde; el traductor no se menciona y la traducción se basó probablemente en un original francés. En la novela, el posadero Jacobo (alemán: Jakob) caracteriza a la protagonista, la princesa tártara Adelma, con las palabras «Era amable y graciosa como un ángel».
+
+Van der Velde toma el argumento de una antigua leyenda popular silesiana sobre el asesinato de una princesa tártara en Neumarkt, al que sigue una expedición punitiva que ha pasado a la historia como invasión mongola. Una conocida versión literaria se encuentra también en *Des Knaben Wunderhorn* (balada «Die Tartarfürstin»). Van der Velde reelabora el núcleo de la leyenda: el asesinato se convierte en suicidio y la figura legendaria musulmana en la cristiana «heroína de la batalla de los tártaros», que por amor a la nación alemana «interviene de forma decisiva en el curso de la historia universal» (Matthey 1928, p. 8).
+
+Sobre el argumento de la versión española: la princesa Adelma es obligada a casarse con el brutal Batu Kan y huye a la ciudad silesiana de Neumarkt. Se convierte al cristianismo, adopta el nombre de Dorotea y se casa con el caballero Hans von Rothkirch, a quien oculta su origen. El criado Kruko, que conoce su secreto, la traiciona ante Batu Kan, que ahora invade Silesia, porque ella rechaza sus insinuaciones. Adelma sigue a su esposo a la batalla de Liegnitz disfrazada de hombre, mata al traidor y salva a su marido herido. Cuando, a pesar de todo, los cristianos son derrotados, se apuñala ante los ojos del príncipe mongol para inducirlo a retirarse. Su marido se hace monje y muere en el convento de pena.
+
+Marina Mayoral (1988, p. 86) entiende las citas de autores que encabezan los capítulos como un homenaje a escritores admirados y no como influencias literarias. Durante mucho tiempo no existió un estudio detallado de los epígrafes en el contexto de la novela; sólo García Candeira (2024) y Switek (2025) los han examinado sistemáticamente. Que Rosalía de Castro, que es también poeta, haya configurado su prosa sin voluntad de forma resulta poco plausible. Tres indicios apuntan a una concepción textual deliberada: Van der Velde abre igualmente su relato con una tempestad («Un viento oeste agitaba las frondosas selvas de Silesia», p. 5); ambos relatos terminan con el suicidio de la protagonista; y Rosalía modifica el motivo del origen desconocido (Adelma – Esperanza).
+
+Bibliografía: García Candeira, Margarita (2024), «Sobre los epígrafes de *La hija del mar* (1859). Cartografía intertextual, circulación literaria e ‹imagen de autora› de la joven Rosalía de Castro», *Revista de Literatura* 86 (171), e07, DOI 10.3989/revliteratura.2024.01.007. – Matthey, Walther (1928), *Die historischen Erzählungen des Carl Franz van der Velde (1779–1824)*, Stuttgart: Kohlhammer. – Mayoral, Marina (1988), «*La hija del mar*: biografía, confesión lírica y folletín», *Romanticismo* 3–4, Genova, pp. 80–89. – Ribao Pereira, Montserrat (2012), «A biblioteca de Rosalía de Castro», *Grial* 50, n.º 194, pp. 42–47. – Switek, Christian (2025), «As fontes dos epígrafes en *La hija del mar*», pp. 106–146. *Follas Novas* 10, ed. por la Fundación Rosalía de Castro, Santiago de Compostela.
+
+[2] El autor citado es Carl (también: Karl) Franz van der Velde (1779–1824); la indicación ya la da Mayoral (1988, pp. 80 y 87). Sin embargo, su referencia adicional a la traducción española de *Der Flibustier* (*El pirata generoso*, Valencia 1833) no lleva a ninguna parte, pues la cita, como se ha expuesto más arriba, procede de *Los Tártaros de Silesia*. La grafía errónea «Van der Welde» se debe probablemente a que Rosalía tomó el nombre de la cubierta de esta edición española («POR VAN DER WELDE»); en la portada figura «C. F. VAN DER VELDE».
+
+Van der Velde (1779–1824) fue un escritor de entretenimiento del Romanticismo de gran éxito. Su debut, *Die Tartarenschlacht*, apareció en 1818 en la *Dresdener Abendzeitung* y en 1819 como libro (*Schriften* 3); otros relatos conocidos son *Der Flibustier*, *Arwed Gyllenstierna* y *Die Eroberung von Mexico*. Murió en abril de 1824 a consecuencia de un ictus.
+
+[3] En la *Costa da Morte* (al.: Todesküste) el viento del suroeste se considera especialmente peligroso, pues empuja hacia el norte, mar adentro, a los barcos que intentan atracar.
+
+[4] La bodega: en español, bodega de vino (en alemán: *Weinkeller*).
+
+[5] La azumbre es una medida castellana antigua de capacidad para líquidos, usada para el vino y el aguardiente, equivalente aproximadamente a dos litros.
+
+[6] Júpiter es el dios principal del panteón romano. Zeus es su equivalente en la mitología griega.
+
+[7] No se puede probar históricamente que Homero (en griego, Homeros), el poeta ciego griego, haya existido realmente. Se supone que su actividad tuvo lugar en la segunda mitad del siglo VIII a. C. Se le considera el primer autor conocido por su nombre de la literatura griega antigua y el autor de las dos epopeyas europeas más antiguas, la *Ilíada* y la *Odisea*. Sin embargo, estudios lingüísticos e históricos hacen suponer que las obras atribuidas a Homero surgieron en la costa occidental de Asia Menor, poblada por griegos, y que la materia de ambas epopeyas procede de una forma transmitida oralmente.
+
+[8] En la mitología griega antigua, Heracles o Hércules es un semidiós, hijo de Zeus y Alcmena. Hércules es famoso por su valor y su fuerza. Como expiación hubo de realizar los llamados «doce trabajos de Heracles». El décimo de los doce trabajos consistió en robar el extraordinariamente hermoso rebaño de vacas rojas del gigante Gerión (también Geryones o Geryoneus, en griego antiguo Γηρυών Gêruôn o Γηρυόνης Gêruônês). En el combate con Heracles, el gigante fue alcanzado por una flecha envenenada. Según la leyenda, Heracles habría enterrado la cabeza de Gerión en La Coruña (en gallego: A Coruña), exactamente en el lugar donde se alza hoy la Torre de Hércules. Tras su muerte, el semidiós recibe honores divinos y es acogido en el Olimpo. La Coruña se encuentra al nordeste de la Costa da Morte.
+
+[9] La roca tiene forma de cruz.
+
+[10] En la tradición bíblica se trata aquí del esposo legal de la Virgen María, el carpintero José de Nazaret, representado en el arte cristiano con el Niño Jesús, la azucena, el bastón de peregrino y las herramientas de los carpinteros. José, descendiente de la estirpe de David, constata tras el desposorio con María el embarazo de su futura esposa sin haber consumado el matrimonio con ella. Por eso quiere abandonarla en secreto por su supuesta infidelidad, pero un sueño le informa del milagro de la concepción inmaculada y permanece a su lado. Tras el nacimiento en Belén, José da al niño el nombre de Jesús. Más tarde se establece con su familia en Nazaret. La alusión implícita al motivo de la infidelidad a través de la figura de san José de Nazaret es una hábil anticipación de la futura trama de la novela.
+
+[11] Bartolomé Esteban Murillo (1618–1682) es un pintor barroco español. Desarrolla su pintura naturalista tardía hacia un lenguaje formal propio del Barroco pleno, en el que en parte anticipa ya elementos del Rococó.
+
+[12] Rembrandt Harmenszoon van Rijn (1606–1669) es considerado uno de los artistas neerlandeses más importantes del Barroco, que se distinguió especialmente en los ámbitos del grabado y la pintura. En muchos de sus cuadros emplea magistralmente la técnica del *claroscuro* (fuertes contrastes de luz y sombra).
+
+[13] En las creencias populares gallegas, la bruja (por lo general malvada) se representa como *meiga*.
+
+[14] Al.: «Schwarzer Felsen». En el original no está en cursiva.
+
+[15] Aquí llama la atención, en el original español, la proximidad con la formulación de la versión española del Credo: *por obra y gracia del Espíritu Santo* – concebido por el Espíritu Santo; otra hábil anticipación de un problema fundamental de la trama posterior.
+
+[16] Alusión a la historia veterotestamentaria de Jonás, narrada en el Libro de los Doce Profetas. En el segundo capítulo del libro de Jonás se cuenta cómo Jonás es tragado por un gran pez, en cuyo vientre reza y que tres días y tres noches después lo expulsa de nuevo a tierra.
+
+[17] En los textos del escritor francés Alexandre Dumas (1802–1870), los bretones, habitantes de la Bretaña, situada en el noroeste de Francia, se presentan comúnmente como testarudos.
+
+[18] El fallo de la suerte como medio de resolución de conflictos tiene una larga tradición, cf. p. ej.: Andreas Dietrich Jacobi: *Dissertatio Juridica De iudice fortunae* (Disertación jurídica sobre el fallo de la suerte). Halle/Saale, Zeitler 1702. Más reciente: Wilfried Krüger: Grundlagen, Probleme und Instrumente der Konflikthandhabung in der Unternehmung. Dunker & Humblot, Berlin 1972, pp. 98–99.
+
+[19] Cf. J. W. v. Goethe: *Die natürliche Tochter*, acto 3, escena 1, cit. según: Goethes Werke. Hamburger Ausgabe in 14 Bänden. Band 5, Hamburg 1948 ff., pp. 249–252.

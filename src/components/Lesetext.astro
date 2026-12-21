@@ -110,7 +110,7 @@ const vorspannZeilen = vorspann.split(/\r?\n/).filter((z) => z.trim() !== '');
                   <p>
                     {i === 0 && <span class="anm-nr">{n.nr}</span>}
                     <Fragment set:html={notenHtml(a)} />
-                    {i === (es?.absaetze.length ?? 1) - 1 && (
+                    {i === (es?.absaetze.length ?? 1) - 1 && original.includes(`{${n.nr}}`) && (
                       <>
                         {' '}
                         <a class="zurueck" href={`#ref-es-${n.nr}`} aria-label={`Volver al texto ${n.nr}`}>↩</a>
