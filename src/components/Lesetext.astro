@@ -12,11 +12,12 @@ interface Props {
   anmerkungen?: string;
   anmerkungenEs?: string;
   vorspann?: string;
+  vorspannEs?: string;
   originalSprache?: 'gl' | 'es';
   uebersetzer?: string;
   quelle?: string;
 }
-const { original, uebersetzung, anmerkungen = '', anmerkungenEs = '', vorspann = '', originalSprache = 'es', uebersetzer, quelle } = Astro.props;
+const { original, uebersetzung, anmerkungen = '', anmerkungenEs = '', vorspann = '', vorspannEs = '', originalSprache = 'es', uebersetzer, quelle } = Astro.props;
 const SPRACHNAMEN = { gl: 'Galicisch', es: 'Spanisch' } as const;
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -61,7 +62,8 @@ const notenLesen = (text: string) => {
 const noten = notenLesen(anmerkungen);
 const notenEs = notenLesen(anmerkungenEs);
 const notenHtml = (s: string) => verweise(kursiv(esc(s)));
-const vorspannZeilen = vorspann.split(/\r?\n/).filter((z) => z.trim() !== '');
+const vorspannZeilen = vorspannEs ? [] : vorspann.split(/\r?\n/).filter((z) => z.trim() !== '');
+const vorspannZweisprachig = vorspannEs.trim() !== '' && vorspann.trim() !== '';
 ---
 
 <div class="lesetext">
@@ -75,6 +77,18 @@ const vorspannZeilen = vorspann.split(/\r?\n/).filter((z) => z.trim() !== '');
       <span>{SPRACHNAMEN[originalSprache]} (Original)</span>
       <span class="uebers">Deutsch</span>
     </div>
+    {
+      vorspannZweisprachig && (
+        <div class="synopse-zeile vorspann-zeile">
+          <div class="zelle" lang={originalSprache}>
+            <p class="vorspann" set:html={vorspannEs.split(/\r?\n/).filter((z) => z.trim() !== '').map((z) => markenEs(esc(z))).join('<br>')} />
+          </div>
+          <div class="zelle uebers" lang="de">
+            <p class="vorspann" set:html={vorspann.split(/\r?\n/).filter((z) => z.trim() !== '').map((z) => marken(esc(z))).join('<br>')} />
+          </div>
+        </div>
+      )
+    }
     {
       paare.map((paar) => (
         <div class="synopse-zeile">
@@ -110,7 +124,7 @@ const vorspannZeilen = vorspann.split(/\r?\n/).filter((z) => z.trim() !== '');
                   <p>
                     {i === 0 && <span class="anm-nr">{n.nr}</span>}
                     <Fragment set:html={notenHtml(a)} />
-                    {i === (es?.absaetze.length ?? 1) - 1 && original.includes(`{${n.nr}}`) && (
+                    {i === (es?.absaetze.length ?? 1) - 1 && (original + vorspannEs).includes(`{${n.nr}}`) && (
                       <>
                         {' '}
                         <a class="zurueck" href={`#ref-es-${n.nr}`} aria-label={`Volver al texto ${n.nr}`}>↩</a>

@@ -80,6 +80,7 @@ const lesefassung = defineCollection({
     originalSprache: z.enum(['gl', 'es']).default('es'),
     uebersetzer: z.string().optional(),
     quelle: z.string().optional(), // Textgrundlage des Originals
+    vorspannEs: z.string().optional(),
     vorspann: z.string().optional(), // Zeilen über dem Text, z. B. Titelblatt; Fußnotenmarken als {1}
   }),
 });

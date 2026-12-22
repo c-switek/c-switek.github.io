@@ -4,6 +4,7 @@ titelOriginal: "A Manuel Murguía · Prólogo"
 kurztitel: "Widmung, Prolog"
 reihenfolge: 1
 originalSprache: "es"
+vorspannEs: "LA HIJA DEL MAR · Novela · Por Rosalía Castro{1} · Vigo 1859"
 vorspann: "DIE TOCHTER DES MEERES · Novelle · Von Rosalía Castro{1} · Vigo 1859"
 uebersetzer: "© Christian Switek"
 quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung und Anmerkungen: © Christian Switek, überarbeitet 2026"
@@ -113,7 +114,7 @@ Denn es ist uns Frauen bis heute immer noch nicht erlaubt das zu schreiben, was 
 %%%
 [1] Así se nombra la autora Rosalía de Castro en su primera publicación en prosa.
 
-[2] Manuel Martínez Murguía (1833–1923) es el esposo de Rosalía de Castro. Él mismo es considerado el patriarca de Galicia, pues a lo largo de su vida se comprometió con la renovación de una política cultural gallega y con la autonomía de Galicia. Es el fundador de la Real Academia Gallega (al.: Königlich Galicische Akademie), equivalente de la Real Academia Española (al.: Königlich Spanische Akademie). Es un defensor vehemente de la idea del celtismo (al. aprox.: Keltenkult). En su actividad político-estatal tuvo poco éxito. Sus primeras producciones literarias son novelas cortas, novelas y relatos (p. ej. *Desde el cielo*, al.: Vom Himmel herab, 1854). Sus recuerdos del llamado renacimiento literario del gallego (al.: Rexurdimento) los recoge en su ensayo *Los precursores* (al.: Die Vorreiter, 1886). Con su *Historia de Galicia* en cinco volúmenes (Geschichte Galiciens, 1865–1907) y su libro *Galicia* (al.: Galicien, 1888) se convierte en el cronista de la nación gallega. La importante función que desempeña Manuel Murguía en las publicaciones literarias de su esposa Rosalía de Castro se subraya una y otra vez en la bibliografía crítica.
+[2] Manuel Martínez Murguía (1833–1923) es el esposo de Rosalía de Castro. Él mismo es considerado el patriarca de Galicia, pues a lo largo de su vida se comprometió con la renovación de una política cultural gallega y con la autonomía de Galicia. Es el fundador de la Real Academia Gallega, equivalente de la Real Academia Española. Es un defensor vehemente de la idea del celtismo. En su actividad político-estatal tuvo poco éxito. Sus primeras producciones literarias son novelas cortas, novelas y relatos (p. ej. *Desde el cielo*, 1854). Sus recuerdos del llamado renacimiento literario del gallego los recoge en su ensayo *Los precursores*. Con su *Historia de Galicia* en cinco volúmenes (1865–1907) y su libro *Galicia* se convierte en el cronista de la nación gallega. La importante función que desempeña Manuel Murguía en las publicaciones literarias de su esposa Rosalía de Castro se subraya una y otra vez en la bibliografía crítica.
 
 [3] Nicolas Malebranche (1638–1715) es un teólogo y filósofo francés de orientación cartesiana.
 

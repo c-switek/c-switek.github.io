@@ -414,7 +414,7 @@ Van der Velde (1779–1824) war ein sehr erfolgreicher Unterhaltungsschriftstell
 
 [13] Im galicischen Volksglauben wird die (meist böse) Hexe als *meiga* gezeichnet.
 
-[14] Dt.: „Schwarzer Felsen“. Im Original nicht kursiv gesetzt.
+[14] Einen Berggipfel oder ein Kap namens Peña Negra konnte ich an der Costa da Morte beziehungsweise in der Gegend um Muxía nicht ermitteln. Der nächste nachweisbare Gipfel mit dem Namen Peña Negra befindet sich in der Provinz A Coruña, südöstlich von Santiago de Compostela, nahe den Gemeinden Boqueixón und Touro. Die Koordinaten lauten 42,78548° N, 8,39353° W.
 
 [15] Hier fällt im spanischen Original die Nähe zur Wortwahl der spanischen Version des Glaubensbekenntnisses auf: *por obra y gracia del Espíritu Santo* - empfangen durch den Heiligen Geist; eine weitere geschickte Vorausdeutung auf ein Grundproblem der späteren Handlung.
 
@@ -427,7 +427,7 @@ Van der Velde (1779–1824) war ein sehr erfolgreicher Unterhaltungsschriftstell
 [19] Vgl. J. W. v. Goethe: *Die natürliche Tochter*, 3. Akt, 1. Auftritt, zit. nach: Goethes Werke. Hamburger Ausgabe in 14 Bänden. Band 5, Hamburg 1948 ff., S. 249–252.
 
 %%%
-[1] Rosalía de Castro toma la cita del relato *Los Tártaros de Silesia. Historia del año 1241* (Barcelona: Imprenta de A. Bergnes y Comp., 1833, p. 18). Se trata de la traducción española de la novela *Die Tartarenschlacht* (Dresde 1818/1819) de Carl Franz van der Velde; el traductor no se menciona y la traducción se basó probablemente en un original francés. En la novela, el posadero Jacobo (alemán: Jakob) caracteriza a la protagonista, la princesa tártara Adelma, con las palabras «Era amable y graciosa como un ángel».
+[1] Rosalía de Castro toma la cita del relato *Los Tártaros de Silesia. Historia del año 1241* (Barcelona: Imprenta de A. Bergnes y Comp., 1833, p. 18). Se trata de la traducción española de la novela *Die Tartarenschlacht* (Dresde 1818/1819) de Carl Franz van der Velde; el traductor no se menciona y la traducción se basó probablemente en un original francés. En la novela, el posadero Jacobo caracteriza a la protagonista, la princesa tártara Adelma, con las palabras «Era amable y graciosa como un ángel».
 
 Van der Velde toma el argumento de una antigua leyenda popular silesiana sobre el asesinato de una princesa tártara en Neumarkt, al que sigue una expedición punitiva que ha pasado a la historia como invasión mongola. Una conocida versión literaria se encuentra también en *Des Knaben Wunderhorn* (balada «Die Tartarfürstin»). Van der Velde reelabora el núcleo de la leyenda: el asesinato se convierte en suicidio y la figura legendaria musulmana en la cristiana «heroína de la batalla de los tártaros», que por amor a la nación alemana «interviene de forma decisiva en el curso de la historia universal» (Matthey 1928, p. 8).
 
@@ -441,9 +441,9 @@ Bibliografía: García Candeira, Margarita (2024), «Sobre los epígrafes de *La
 
 Van der Velde (1779–1824) fue un escritor de entretenimiento del Romanticismo de gran éxito. Su debut, *Die Tartarenschlacht*, apareció en 1818 en la *Dresdener Abendzeitung* y en 1819 como libro (*Schriften* 3); otros relatos conocidos son *Der Flibustier*, *Arwed Gyllenstierna* y *Die Eroberung von Mexico*. Murió en abril de 1824 a consecuencia de un ictus.
 
-[3] En la *Costa da Morte* (al.: Todesküste) el viento del suroeste se considera especialmente peligroso, pues empuja hacia el norte, mar adentro, a los barcos que intentan atracar.
+[3] En la *Costa da Morte* (en español: Costa de la Muerte) el viento del suroeste se considera especialmente peligroso, pues empuja hacia el norte, mar adentro, a los barcos que intentan atracar.
 
-[4] La bodega: en español, bodega de vino (en alemán: *Weinkeller*).
+[4] La bodega: en español, bodega de vino.
 
 [5] La azumbre es una medida castellana antigua de capacidad para líquidos, usada para el vino y el aguardiente, equivalente aproximadamente a dos litros.
 
@@ -463,7 +463,7 @@ Van der Velde (1779–1824) fue un escritor de entretenimiento del Romanticismo 
 
 [13] En las creencias populares gallegas, la bruja (por lo general malvada) se representa como *meiga*.
 
-[14] Al.: «Schwarzer Felsen». En el original no está en cursiva.
+[14] No he podido determinar ni una cima montañosa ni un cabo llamado Peña Negra en la Costa da Morte ni en la zona de Muxía. El pico más próximo con el nombre Peña Negra se encuentra en la provincia de La Coruña, al sureste de Santiago de Compostela, cerca de los municipios de Boqueixón y Touro. Las coordenadas son 42,78548° N, 8,39353° O.
 
 [15] Aquí llama la atención, en el original español, la proximidad con la formulación de la versión española del Credo: *por obra y gracia del Espíritu Santo* – concebido por el Espíritu Santo; otra hábil anticipación de un problema fundamental de la trama posterior.
 
