@@ -105,7 +105,7 @@ Magdalena, du bist so gut wie Gott, und ich will mich nicht von dir trennen.{1}
 
 Der Thunfischfang war ausgezeichnet gewesen.
 
-Einige dieser unförmigen, auf den Sand geworfenen Tiere, deren Körper mit Wunden übersät waren, aus denen das Blut in Strömen quoll, stießen wilde, abgehackte Schnauber aus, mit denen sie das Ende ihres Todeskampfes ankündigten.
+Einige dieser unförmigen, auf den Sand geworfenen Tiere, deren Körper mit Wunden übersät waren, aus denen das Blut in Strömen quoll, stießen wilde, abgehackte Schnaufer aus, mit denen sie das Ende ihres Todeskampfes ankündigten.
 
 Eine Menge Neugieriger, von jener Sorte, die es niemals leid wird, dieselben Szenen immer wieder vor ihren Augen zu sehen, drängte sich gierig um sie, ohne dass sich auf ihren Gesichtern das geringste Anzeichen von Abscheu gezeigt hätte.
 
