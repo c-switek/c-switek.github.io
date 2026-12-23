@@ -41,7 +41,7 @@ Aquel paisaje, uno de los más desolados y tristes que pueden hallarse en Galici
 
 El mar se divisa desde allí más irritado y soberbio, las olas se estrellan bramadoras contra las rompientes y los bajíos, formando torrentes de espuma que saltan a una altura inmensa, cayendo después como una lluvia de perlas.
 
-Cuando los vientos se cruzan, entonces las olas chocan con violencia las unas con las otras, y se arremolinan y crecen de un modo prodigioso formando vistosos campanarios de un verde claro, que vienen a deshacerse sobre la arena como torres que se derrumban.
+Cuando los vientos se cruzan, entonces las olas chocan con violencia las unas con las otras, y se arremolinan y crecen de un modo prodigioso formando vistosos campanarios{10} de un verde claro, que vienen a deshacerse sobre la arena como torres que se derrumban.
 
 Otras veces hierve y se agita en un punto solo, semejando un abismo profundo, o un sumidero, que amenaza absorber todo el agua que encierran los mares del universo.
 
@@ -63,13 +63,13 @@ El día de que hablamos era un sábado y, como hemos dicho, estaba claro y seren
 
 Teresa había ido a visitar la santa piedra, como allí la llaman, que se balancea pausadamente produciendo en su acompasado movimiento un ruido sordo y metálico que se escucha a larga distancia.
 
-Reinaba en torno el más profundo silencio dejando percibir más claramente aquel ruido extraño, y Teresa, de pie, encima de aquella piedra misteriosa{10} y flotando las puntas del blanco pañuelo que sujetaba sus cabellos agitados por el viento, la cabeza vuelta hacia el mar y los brazos tendidos con abandono, parecía una sublime creación evocada de entre aquellas espumas, blanca como ellas y bella como un imposible.
+Reinaba en torno el más profundo silencio dejando percibir más claramente aquel ruido extraño, y Teresa, de pie, encima de aquella piedra misteriosa{11} y flotando las puntas del blanco pañuelo que sujetaba sus cabellos agitados por el viento, la cabeza vuelta hacia el mar y los brazos tendidos con abandono, parecía una sublime creación evocada de entre aquellas espumas, blanca como ellas y bella como un imposible.
 
 La peña se balanceó largo tiempo, hasta que cesando poco a poco quedó enteramente inmóvil.
 
 Teresa quedó inmóvil también, y su vista, fija tenazmente en el horizonte, parecía empeñada en descubrir un punto blanco que se distinguía apenas entre la niebla que empezaba a extenderse hacia aquella parte.
 
-Más tarde se percibió débilmente un buque que parecía navegar con rumbo hacia Camariñas{11}.
+Más tarde se percibió débilmente un buque que parecía navegar con rumbo hacia Camariñas{12}.
 
 Teresa permaneció largo tiempo en un estado casi angustioso con la penetrante mirada fija en el buque que cortaba las ondas con suma rapidez, hasta que la niebla, ocultándolo enteramente, no presentó a sus ojos más que un horizonte solitario y triste.
 
@@ -111,7 +111,7 @@ Diese Landschaft, eine der traurigsten und trostlosesten, die man in Galicien un
 
 Von dort aus sieht man das Meer noch zorniger und stolzer: Die Wellen zerschellen brüllend an den Klippen und Untiefen und bilden Gischtströme, die in ungeheure Höhe springen und dann wie ein Perlenregen herabfallen.
 
-Wenn sich die Winde kreuzen, prallen die Wellen mit Gewalt gegeneinander, wirbeln auf und wachsen auf wundersame Weise zu prächtigen, hellgrünen Glockentürmen empor, die auf dem Sand wie einstürzende Türme zerfallen.
+Wenn sich die Winde kreuzen, prallen die Wellen mit Gewalt gegeneinander, wirbeln auf und wachsen auf wundersame Weise zu prächtigen, hellgrünen Glockentürmen{10} empor, die auf dem Sand wie einstürzende Türme zerfallen.
 
 Dann gibt es Tage, an denen kocht und brodelt es an einem einzigen Punkt, gleich einem Sog in tiefem Abgrund oder einem Strudel, der das ganze Wasser aufzusaugen droht, das die Meere des Universums in sich bergen.
 
@@ -133,13 +133,13 @@ Der Tag, von dem wir nun sprechen wollen, war ein Samstag und, wie wir gesagt ha
 
 Teresa war zu dem dort am felsigen Ufer liegenden, sogenannten heiligen Stein gegangen, der, während er sich bedächtig in rhythmischer Bewegung hin und her wiegt, ein dumpfes, metallisches Geräusch erzeugt, das man weithin hören kann.
 
-Ringsum herrschte tiefste Stille, die das seltsame Geräusch noch deutlicher vernehmen ließ, und Teresa, die oben auf jenem geheimnisvollen Stein{10} stand, die Zipfel des weißen Tuches flatternd, das ihr vom Wind bewegtes Haar zusammenhielt, den Kopf zum Meer gewandt und die Arme hingebungsvoll ausgestreckt, schien eine erhabene, aus dem Schaum heraufbeschworene Schöpfung, weiß wie dieser und schön wie ein Ding der Unmöglichkeit.
+Ringsum herrschte tiefste Stille, die das seltsame Geräusch noch deutlicher vernehmen ließ, und Teresa, die oben auf jenem geheimnisvollen Stein{11} stand, die Zipfel des weißen Tuches flatternd, das ihr vom Wind bewegtes Haar zusammenhielt, den Kopf zum Meer gewandt und die Arme hingebungsvoll ausgestreckt, schien eine erhabene, aus dem Schaum heraufbeschworene Schöpfung, weiß wie dieser und schön wie ein Ding der Unmöglichkeit.
 
 Der Fels schaukelte lange Zeit, bis er allmählich zur Ruhe kam und völlig unbeweglich dalag.
 
 Auch Teresa blieb regungslos, und ihr Blick, beharrlich auf den Horizont gerichtet, schien entschlossen, einen weißen Punkt zu entdecken, den man im Nebel, der sich dort auszubreiten begann, kaum erkennen konnte.
 
-Bald konnte man in der Ferne ganz schwach ein Schiff erkennen, das offenbar Kurs in Richtung Camariñas{11} hielt.
+Bald konnte man in der Ferne ganz schwach ein Schiff erkennen, das offenbar Kurs in Richtung Camariñas{12} hielt.
 
 Teresa verharrte lange in einem fast beängstigenden Zustand, den durchdringenden Blick auf das Schiff gerichtet, das die Wellen mit größter Schnelligkeit durchschnitt, bis der Nebel es völlig verbarg und sich ihren Augen nur noch ein einsamer und trauriger Horizont bot.
 
@@ -164,9 +164,13 @@ Dann ging Teresa zu ihrer Hütte, aber ihre Augen waren von Tränen benetzt, und
 
 [9] Byron veröffentlichte das dramatische Gedicht *Manfred* im Jahre 1817. Einer der Handlungsorte ist das Alpengebirge. Vgl. Kapitel VI. Das Ufer und die dortige Anmerkung zum Zitat aus *Manfred*.
 
-[10] Gemeint ist hier sicherlich die pedra de abalar (s. o.). Die im Folgenden beschriebenen Geschehnisse lassen sich leicht auf den volkstümlichen Glauben bzw. einen monolithischen Ritus beziehen.
+[10] Anmerkung der Autorin in der Erstausgabe: „Man nennt in jener Gegend so die Wellen, die sich bei Stürmen aus dem Schoß des Meeres erheben, eine Art Wasserhosen (sp.: *mangas de agua*), denen der Volksmund wegen ihrer Form diesen Namen gab.“
 
-[11] Camariñas ist ein Ort in der Provinz A Coruña in der Autonomen Gemeinschaft Galicien im Nordwesten Spaniens. Er gehört zum Kreis Terra de Soneira. Camariñas ist ein wichtiges Fischerei-Zentrum und besonders durch die ausschließlich von Frauen angefertigten Klöppelspitzenarbeiten (gal.: palilleiras) bekannt.
+An der Costa da Morte sind die von Rosalía de Castro beschriebenen *campanarios* („Glockentürme“, hier Wellen-Kirchtürme) ein reales und gefürchtetes Naturphänomen. Wenn Atlantikstürme und lokale Küstenwinde aufeinandertreffen, schießen die Wellen an den Felsen und Untiefen extrem steil nach oben, sodass sie für die einheimischen Fischer tatsächlich wie hochaufragende Kirchtürme oder Wasserhosen aussehen. Rosalía de Castro verwendet die bekannte *manga de agua* (Wasserhose) als Vergleich, um die *campanarios* zu erklären. Sie beschreibt damit einen Effekt, der bei einer Kreuzsee (*mar cruzado*) entsteht: Wenn Winde aus verschiedenen Richtungen aufeinandertreffen, prallen zwei Wellensysteme frontal oder schräg zusammen. An den Schnittpunkten türmt sich das Wasser zu steilen, spitz zulaufenden Wellenbergen auf, die optisch an Kirchtürme oder an eine Wasserhose erinnern, bevor sie wieder in sich zusammenfallen.
+
+[11] Gemeint ist hier sicherlich die pedra de abalar (s. o.). Die im Folgenden beschriebenen Geschehnisse lassen sich leicht auf den volkstümlichen Glauben bzw. einen monolithischen Ritus beziehen.
+
+[12] Camariñas ist ein Ort in der Provinz A Coruña in der Autonomen Gemeinschaft Galicien im Nordwesten Spaniens. Er gehört zum Kreis Terra de Soneira. Camariñas ist ein wichtiges Fischerei-Zentrum und besonders durch die ausschließlich von Frauen angefertigten Klöppelspitzenarbeiten (gal.: palilleiras) bekannt.
 
 %%%
 [1] C. Ruiz Silva ha observado acertadamente, en su artículo sobre *La hija del mar* publicado en 1986, que Rosalía de Castro tomó la cita de Ossian del *Werther* de Goethe. De las numerosas traducciones francesas del *Werther* publicadas en el siglo XIX, Rosalía cita aquí la de Louis Enault (1824–1900), que incluye una extensa introducción: *Werther* / par Goethe; trad. nouv. et notice biographique et littéraire de Louis Enault. L. Hachette, París 1855. La cita se encuentra allí en la p. 167. En la última parte de la novela, *Werther* lee a su adorada Charlotte las traducciones que él mismo hizo del místico poeta celta. La escena se recoge en la carta del «20 de diciembre» del segundo libro. En el original de Goethe, el pasaje dice así: «Da trat Minona hervor in ihrer Schönheit, mit niedergeschlagenem Blick und tränenvollem Auge, schwer floß ihr Haar im unsteten Winde, der von dem Hügel herstieß.» A modo de comparación, la traducción de Friedrich Leopold zu Stolberg-Stolberg: Die Gedichte des Ossian, dem Sohne Fingals. Hamburgo 1806. Vol. 1, p. 273: «In ihrer Schöne kam / Minona hervor / Mit gesenktem Blick / Und die Trän' im Auge! / Ihr wallte leise wehend das Haar / In seltenem Hauche des Hügels; [...]». La segunda cita de Ossian, que antecede al capítulo XIII. La fuga y que procede igualmente de la escena de la lectura, proviene probablemente de alguna de las muchas otras traducciones al español de la época (véase: Mercedes Martín Cinto: «Recepción de ‘*Werther*’ en España», en: Juan Jesús Zaro (ed.): Traductores y Traducciones de Literatura y Ensayo (1835–1919). Editorial Comares. Granada 2007. pp. 73–93; lista de las traducciones del *Werther*: pp. 86–87), pero no de la traducción del *Werther* considerada «clásica», la de José Mor de Fuentes de 1835. Mor de Fuentes traduce allí el pasaje de la siguiente manera: «Enmudece un tanto, ó viento; / Un tanto, raudal, te aquieta: Dejad que mi voz resuene / Por esa anchurosa vega, / Y mi estraviado [sic] del alma/ Oirla [sic] al momento pueda. / Salgar, yo soy quien te llama; Ahí están árbol y peña./ Aquí estoy, Salgar, mi dueño, / ¿Porqué tarda tu presencia?» (p. 219). Rosalía de Castro antepone al capítulo XIV. El entierro las dos frases finales de la novela *Werther*, que toma a su vez de la traducción francesa. La cita se encuentra allí en la p. 167 (cf. también García Candeira 2024, pp. 11–12; Ribao Pereira 2012, p. 44). Así pues, Rosalía no la toma directamente del Ossian de Macpherson, sino de segunda mano, a través del *Werther* de Goethe.
@@ -187,6 +191,10 @@ Dann ging Teresa zu ihrer Hütte, aber ihre Augen waren von Tränen benetzt, und
 
 [9] Byron publicó el poema dramático *Manfred* en 1817. Uno de los escenarios de la acción es la cordillera alpina. Cf. el capítulo VI. La orilla y la nota correspondiente a la cita de *Manfred*.
 
-[10] Se refiere aquí sin duda a la pedra de abalar (véase arriba). Los acontecimientos que se describen a continuación pueden relacionarse fácilmente con la creencia popular o con un rito monolítico.
+[10] Nota de la autora en la primera edición: «Llaman asi, en aquellos sitios, á las olas que, cuando hay tormentas, se levantan del seno del mar, especie de mangas de agua a las que por su forma les dió el vulgo aquel nombre.»
 
-[11] Camariñas es una localidad de la provincia de A Coruña, en la Comunidad Autónoma de Galicia, en el noroeste de España. Pertenece a la comarca de Terra de Soneira. Camariñas es un importante centro pesquero y es conocida sobre todo por los encajes de bolillos (en gallego: palilleiras), elaborados exclusivamente por mujeres.
+En la Costa da Morte, los *campanarios* descritos por Rosalía de Castro son un fenómeno natural real y temido. Cuando los temporales del Atlántico y los vientos costeros locales se encuentran, las olas se alzan con extrema verticalidad contra las rocas y los bajíos, de modo que a los pescadores de la zona les parecen, en efecto, altos campanarios o mangas de agua. Rosalía de Castro emplea la conocida *manga de agua* como comparación para explicar los *campanarios*. Describe así un efecto que se produce en el mar cruzado: cuando vientos de direcciones distintas se encuentran, dos sistemas de oleaje chocan de frente o en diagonal. En los puntos de intersección el agua se eleva en crestas empinadas y puntiagudas que recuerdan visualmente a campanarios o a una manga de agua, antes de volver a derrumbarse sobre sí mismas.
+
+[11] Se refiere aquí sin duda a la pedra de abalar (véase arriba). Los acontecimientos que se describen a continuación pueden relacionarse fácilmente con la creencia popular o con un rito monolítico.
+
+[12] Camariñas es una localidad de la provincia de A Coruña, en la Comunidad Autónoma de Galicia, en el noroeste de España. Pertenece a la comarca de Terra de Soneira. Camariñas es un importante centro pesquero y es conocida sobre todo por los encajes de bolillos (en gallego: palilleiras), elaborados exclusivamente por mujeres.
