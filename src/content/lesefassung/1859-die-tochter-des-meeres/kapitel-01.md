@@ -145,7 +145,7 @@ Las voces de los descontentos sofocaron las palabras de Lorenzo, y entonces pas�
 
 Todos querían para sí aquella hermosa criatura, todos querían ser padres de aquel niño, de aquel hijo del acaso.
 
-Lorenzo, sobre todo, quería alcanzar con gritos y, lo que era mejor todavía, con tinos puños capaces de convencer a un bretón{17}, como diría Dumas, lo que ni sus razones ni la buena voluntad de sus compañeros querían darle.
+Lorenzo, sobre todo, quería alcanzar con gritos y, lo que era mejor todavía, con unos puños capaces de convencer a un bretón{17}, como diría Dumas, lo que ni sus razones ni la buena voluntad de sus compañeros querían darle.
 
 Por fin se decidieron a aceptar el fallo de la suerte{18}.
 
@@ -331,7 +331,7 @@ Die Stimmen der Unzufriedenen erstickten Lorenzos Worte, und es brach ein wahrer
 
 Alle wollten sie dieses schöne Geschöpf für sich haben. Sie alle wollten dem Mädchen Eltern sein, jenem Kind des Zufalls.
 
-Lorenzo wollte sich vor allem mit Geschrei durchsetzen und, was noch besser war, mit treffsicheren Fäusten, die, wie Dumas sagen würde, imstande waren, einen Bretonen{17} zu überzeugen, ihm das zu gewähren, was weder seine Gründe noch der gute Wille seiner Kameraden ihm hatten zugestehen wollen.
+Lorenzo wollte sich vor allem mit Geschrei durchsetzen und, was noch besser war, mit Fäusten, die, wie Dumas sagen würde, imstande waren, einen Bretonen{17} zu überzeugen, ihm das zu gewähren, was weder seine Gründe noch der gute Wille seiner Kameraden ihm hatten zugestehen wollen.
 
 Schließlich entschieden sie sich dazu, ein Zufallsurteil{18} anzunehmen.
 
@@ -390,7 +390,7 @@ Literatur: García Candeira, Margarita (2024), „Sobre los epígrafes de *La hi
 
 [2] Der zitierte Autor ist Carl (auch: Karl) Franz van der Velde (1779–1824); den Hinweis gibt bereits Mayoral (1988, S. 80 u. 87). Ihr zusätzlicher Verweis auf die spanische Übersetzung von *Der Flibustier* (*El pirata generoso*, Valencia 1833) führt jedoch nicht weiter, da das Zitat, wie oben ausgeführt, aus *Los Tártaros de Silesia* stammt. Die fehlerhafte Schreibung „Van der Welde“ geht vermutlich darauf zurück, dass Rosalía den Namen vom Einband dieser spanischen Ausgabe übernommen hat („POR VAN DER WELDE“); auf dem Titelblatt steht „C. F. VAN DER VELDE“.
 
-Van der Velde (1779–1824) war ein sehr erfolgreicher Unterhaltungsschriftsteller der Romantik. Sein Debüt *Die Tartarenschlacht* erschien 1818 in der *Dresdener Abendzeitung*, 1819 als Buch (*Schriften* 3); weitere bekannte Erzählungen sind *Der Flibustier*, *Arwed Gyllenstierna* und *Die Eroberung von Mexico*. Er starb im April 1824 an den Folgen eines Schlaganfalls.
+Van der Velde (1779–1824) war ein sehr erfolgreicher Unterhaltungsschriftsteller der Romantik. Sein Debüt *Die Tartarenschlacht* erschien 1818 in der *Dresdener Abendzeitung*, 1819 als Buch (*Schriften* 3); weitere bekannte Erzählungen sind *Der Flibustier*, *Arwed Gyllenstierna* und *Die Eroberung von Mexico*. Er starb am 6. April 1824 an den Folgen eines Schlaganfalls.
 
 [3] Der Südwestwind gilt an der *Costa da Morte* (dt.: Todesküste) als besonders gefährlich, da er landende Schiffe in Richtung Norden auf das offene Meer hinaustreibt.
 
@@ -439,7 +439,7 @@ Bibliografía: García Candeira, Margarita (2024), «Sobre los epígrafes de *La
 
 [2] El autor citado es Carl (también: Karl) Franz van der Velde (1779–1824); la indicación ya la da Mayoral (1988, pp. 80 y 87). Sin embargo, su referencia adicional a la traducción española de *Der Flibustier* (*El pirata generoso*, Valencia 1833) no lleva a ninguna parte, pues la cita, como se ha expuesto más arriba, procede de *Los Tártaros de Silesia*. La grafía errónea «Van der Welde» se debe probablemente a que Rosalía tomó el nombre de la cubierta de esta edición española («POR VAN DER WELDE»); en la portada figura «C. F. VAN DER VELDE».
 
-Van der Velde (1779–1824) fue un escritor de entretenimiento del Romanticismo de gran éxito. Su debut, *Die Tartarenschlacht*, apareció en 1818 en la *Dresdener Abendzeitung* y en 1819 como libro (*Schriften* 3); otros relatos conocidos son *Der Flibustier*, *Arwed Gyllenstierna* y *Die Eroberung von Mexico*. Murió en abril de 1824 a consecuencia de un ictus.
+Van der Velde (1779–1824) fue un escritor de entretenimiento del Romanticismo de gran éxito. Su debut, *Die Tartarenschlacht*, apareció en 1818 en la *Dresdener Abendzeitung* y en 1819 como libro (*Schriften* 3); otros relatos conocidos son *Der Flibustier*, *Arwed Gyllenstierna* y *Die Eroberung von Mexico*. Murió el 6 de abril de 1824 a consecuencia de un ictus.
 
 [3] En la *Costa da Morte* (en español: Costa de la Muerte) el viento del suroeste se considera especialmente peligroso, pues empuja hacia el norte, mar adentro, a los barcos que intentan atracar.
 
