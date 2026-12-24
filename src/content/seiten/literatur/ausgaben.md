@@ -14,7 +14,7 @@ Verzeichnis der Erstdrucke und frühen Veröffentlichungen Rosalía de Castros, 
 
 ## 1858
 
-- CASTRO, Rosalía de (1858): „Liedere“, erschienen in: *El Álbum del Miño*, Vigo. Die Vorlage hat diesen Druck nicht eingesehen; die Angabe ist unvollständig. \[LP 109\]
+- CASTRO, Rosalía de (1858): „Lieders“, erschienen in: *El Álbum del Miño*, Vigo. Die Vorlage hat diesen Druck nicht eingesehen; die Angabe ist unvollständig. \[LP 109\]
 
 ## 1859
 
