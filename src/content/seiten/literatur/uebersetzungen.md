@@ -19,15 +19,6 @@ Chronologische Übersicht der bisher nachgewiesenen deutschsprachigen Übersetzu
 
   Nach ihrer Beteiligung an der Restaurierung von Rosalía de Castros Wohnhaus in Padrón übernahm Villanueva 1971 dessen Betreuung als Kustodin. Bis zu ihrem Tod im Jahr 1998 lebte und arbeitete sie dort, empfing Besucher mit Gedichtrezitationen und Gesang und galt als herausragende Kennerin von Rosalías Werk.
 
-- CASTRO, Rosalía de (1998): "Campanas de Bastábales". Zweisprachige Ausgabe, übersetzt von Elisabeth Schaible, in: *Pensamientos varios*. A Coruña: Hércules Edicións.
-- CASTRO, Rosalía de (1998): "Unha vez tiven un cravo". Zweisprachige Ausgabe, übersetzt von Elisabeth Schaible, in: *Pensamientos varios.* A Coruña: Hércules Edicións.
-- CASTRO, Rosalía de (1998): "Adiós ríos, adiós fontes". Zweisprachige Ausgabe, übersetzt von Elisabeth Schaible, in: *Pensamientos* *varios*. A Coruña: Hércules Edicións.
-- CASTRO, Rosalía de (1998): "Cando pensó que te fuches". Zweisprachige Ausgabe, übersetzt von Elisabeth Schaible, in: *Pensamientos* *varios*. A Coruña: Hércules Edicións.
-- CASTRO, Rosalía de (1998): "Diredes destes versos i é verdade que prácidamente brilan". Zweisprachige Ausgabe, übersetzt von Elisabeth Schaible, in: Pensamientos varios. A Coruña: Hércules Edicións.
-- CASTRO, Rosalía de (1998): "Ando buscando males e frescura". Zweisprachige Ausgabe, übersetzt von Elisabeth Schaible, in: Pensamientos varios. A Coruña: Hércules Edicións.
-- CASTRO, Rosalía de (1998): "Padrón, Padrón". Zweisprachige Ausgabe, übersetzt von Elisabeth Schaible, in: Pensamientos varios. A Coruña: Hércules Edicións.
-- CASTRO, Rosalía de (1998): "Silencio". Zweisprachige Ausgabe, übersetzt von Elisabeth Schaible, in: Pensamientos varios. A Coruña: Hércules Edicións.
-- CASTRO, Rosalía de (1998): "Corre serenas ondas cristaínas". Zweisprachige Ausgabe, übersetzt von Elisabeth Schaible, in: Pensamientos varios. A Coruña: Hércules Edicións.
 - CASTRO, Rosalía de (1998): "Selbstjustiz" ("A xustiza pola man") aus Follas Novas, übersetzt von Nuno Oliveira, in: Galicien Magazin, 5. Trier.
 - CASTRO, Rosalía de (1998): "Schwarzer Schatten" ("Negra sombra") aus Follas Novas, übersetzt von Nuno Oliveira, in: Galicien Magazin, 6.
 - CASTRO, Rosalía de (2007): "Schwarzer Schatten" ("Negra sombra") aus Follas Novas, übersetzt von Nuno Oliveira (identisch mit dem Abdruck in Galicien Magazin, 6), in 20 Gedichte aus Galicien. Xunta de Galicia. ... Zusammenstellung: Marga Romero, Dieter Kremer und Marga \[Hrsg.\]. A Coruña: Espiral Maior.
@@ -35,5 +26,3 @@ Chronologische Übersicht der bisher nachgewiesenen deutschsprachigen Übersetzu
 - CASTRO, Rosalía de (2016): *WERKE II Die Tochter des Meeres. Novelle.* Übersetzung, Vorwort, Einleitung und Anmerkungen von Christian Switek. \[tredition\], \[Hamburg\], [ISBN 978-3-7323-4981-4](https://de.wikipedia.org/wiki/Special:BookSources/9783732349814).
 - CASTRO, Rosalía de (2023): *WERKE III Flavio. Roman.* Übersetzung, Vorwort, Einleitung, Anmerkungen und Kommentar von Christian Switek. \[tredition\], \[Hamburg\], [ISBN 978-3-384-09151-2](https://de.wikipedia.org/wiki/Special:BookSources/9783384091512).
 - CASTRO, Rosalía de (2023): *WERKE IV Gedichte (1863/1872). Galicische Lieder.* Übersetzung, Vorwort, Einleitung und Anmerkungen von Christian Switek. \[tredition\], \[Hamburg\], [ISBN 978-3-384-07070-8](https://de.wikipedia.org/wiki/Special:BookSources/9783384070708).
-
-¹ Die Übersetzungen von Lenard und Schaible habe ich noch nicht gesehen, sondern dem Katalog literarischer Werke in Galicischer Sprache (2003) entnommen (CATÁLOGO DE OBRAS LITERARIAS EN LINGUA GALEGA TRADUCIDAS A OUTROS IDIOMAS. UNHA PRIMEIRA ACHEGA, [http://www.culturagalega.org/especiais/aviles/catalogo\_traducidas.pdf](http://www.culturagalega.org/especiais/aviles/catalogo_traducidas.pdf))
