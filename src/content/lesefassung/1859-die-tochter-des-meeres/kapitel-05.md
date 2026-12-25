@@ -9,7 +9,7 @@ quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung
 ---
 —¡Se me marchan, y yo me quedo{1}!
 
-*Soulié*{2}
+*Soulié*{2}.
 
 Teresa se había levantado al amanecer y vistiéndose apresuradamente parecía haber puesto el mayor cuidado en no interrumpir el dulcísimo sueño en que reposaba su hija adoptiva, cuyo rostro angelical presentaba en aquellos instantes esa quietud y belleza inefables que caracterizan a los seres que se aduermen todavía en el seno de la inocencia.
 
@@ -83,7 +83,7 @@ Y saliendo de la cabaña se dirigieron hacia la playa.
 
 »Sie gehen mir fort, und ich bleibe!«{1}
 
-*Soulié*{2}
+*Soulié.*{2}
 
 Teresa war mit dem Morgengrauen aufgestanden und obwohl sie sich hastig angezogen hatte, schien sie größte Sorgfalt darauf zu legen, nicht die süßen Träume zu stören, in denen sich ihre Adoptivtochter wog, deren engelhaftes Gesicht zu dieser Stunde eine unsagbare Schönheit und Stille besaß, welche allein den Wesen eigen ist, die noch im Schoß der Unschuld ruhen.
 

@@ -10,7 +10,7 @@ quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung
 ¿Quién de tus gracias no se enamora?
 Hija del aire, ¿quién no te adora?
 
-*Zorrilla*{1}
+*Zorrilla*{1}.
 
 Esa niña ligera y airosa, que alegra las áridas riberas que os he descrito como un rayo de sol ardiente el desnudo y aterido cuerpo del mendigo, ésa es Esperanza{2}, la hija del mar, la que arrojada sobre una pelada roca, no sabemos si es aborto de las blancas espumas{3} que sin cesar arrojan allí las olas, o un ángel caído que vaga tristemente por el lugar de su destierro.
 
@@ -95,7 +95,7 @@ Eacute;ste le vio alejarse con una calma indiferente, y siguió paseándose sile
 Wer verliebt sich nicht in deine Anmut?
 Tochter der Luft, wer verehrt dich nicht?
 
-*Zorrilla*{1}
+*Zorrilla.*{1}
 
 Dieses leichte, anmutige Mädchen, das die kargen Ufer, die ich euch beschrieben habe, erfreut wie ein glühender Sonnenstrahl den nackten, erstarrten Leib des Bettlers, das ist Esperanza,{2} die Tochter des Meeres, die auf einen kahlen Felsen geworfen wurde, und wir wissen nicht, ob sie eine Ausgeburt des weißen Schaums ist,{3} den die Wellen dort unablässig auswerfen, oder ein gefallener Engel, der traurig am Ort seiner Verbannung umherirrt.
 

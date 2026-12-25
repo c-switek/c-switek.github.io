@@ -9,7 +9,7 @@ quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung
 ---
 ¿Quién me podrá estorbar que yo la siga{1}?
 
-*B. Saint-Pierre*{2}
+*B. Saint-Pierre*{2}.
 
 Pocos días habían transcurrido desde el acontecimiento de que acabamos de hablar cuando una nublosa y fría tarde, cual acostumbran a serlo en aquellos sitios, penetraba Alberto en un pequeño y elegante gabinete situado en la parte baja del suntuoso edificio.
 
@@ -29,7 +29,7 @@ El balcón estaba abierto, la niebla fría y húmeda entraba como helada y parda
 
 —La atmósfera está cargada, la noche se acerca y es necesario disipar, antes que ésta llegue, los malos vapores que han inundado estas habitaciones para que al cerrarse las puertas y las ventanas, no se queden como enfermos espíritus envenenando el sueño de los que viven en esta casa —calló un momento y añadió después apartándose de la ventana, volviéndose hacia Teresa con aire de afectada galantería—. Veamos —exclamó—, ¿cuál te parece mejor, que yo con mis propias manos te arroje de este balcón, o que mis criados se molesten en hacerte salir por la puerta principal?
 
-Teresa palideció de ira al escuchar tan insolentes palabras y su primer impulso fue, sin duda alguna, arrojarse a aquel hombre impío y ahogarle entre sus manos pequeñas, pero vigorosas; mas un instante de reflexión bastó a hacerla ver cuán inútil sería su lucha, cuán en balde gastaría sus fuerzas; cómo ella, débil mujer, sería aplastada bajos los pies del coloso que se llama hombre; y por eso, comprimiendo sus primeros impulsos, respondió con la mayor sangre fría:
+Teresa palideció de ira al escuchar tan insolentes palabras y su primer impulso fue, sin duda alguna, arrojarse a aquel hombre impío y ahogarle entre sus manos pequeñas, pero vigorosas; mas un instante de reflexión bastó a hacerla ver cuán inútil sería su lucha, cuán en balde gastaría sus fuerzas; cómo ella, débil mujer, sería aplastada bajo los pies del coloso que se llama hombre; y por eso, comprimiendo sus primeros impulsos, respondió con la mayor sangre fría:
 
 —En el caso de que yo juzgase conveniente salir, creería más aceptables los golpes de tus criados..., su contacto, me honraría más que el de tus manos; sin embargo, no creo todavía necesario el que yo opte por ninguno de esos dos extremos, o mejor dicho de esos dos ofrecimientos tan dignos de ti.
 
@@ -43,7 +43,7 @@ Cuando volvió a entrar, le acompañaba un criado que traía un pequeño envolto
 
 Teresa quedó suspensa por algunos momentos, pero, al fin, levantándose resueltamente del asiento cogió la ropa que le presentaban diciendo al propio tiempo:
 
-Mucho me alegro que me devuelva usted lo que un día me ha arrebatado juntamente con mi tranquilidad. Abandono de muy buena gana, y no por obedecerle, este terciopelo cambiándolo gustosa por mi antiguo traje de pescadora. Usted no era digno de verle y tocarle a todas horas pues que sólo se ha humedecido con el agua del mar y con el sudor de mi trabajo, y éste que voy a dejarle como un despojo, usted lo sabe mejor que yo, es fruto del robo y tal vez está manchado en sangre inocente.
+—Mucho me alegro que me devuelva usted lo que un día me ha arrebatado juntamente con mi tranquilidad. Abandono de muy buena gana, y no por obedecerle, este terciopelo cambiándolo gustosa por mi antiguo traje de pescadora. Usted no era digno de verle y tocarle a todas horas pues que sólo se ha humedecido con el agua del mar y con el sudor de mi trabajo, y éste que voy a dejarle como un despojo, usted lo sabe mejor que yo, es fruto del robo y tal vez está manchado en sangre inocente.
 
 —¡Silencio! —gritó Alberto trémulo de ira—. ¡Sella tus labios o no sales viva de aquí!...
 
@@ -61,7 +61,7 @@ En aquel momento Teresa salió de su alcoba vestida con su antiguo traje de pesc
 
 —Aquí me tienes otra vez, la misma de otros días —exclamó dirigiéndose a Alberto con altivo ademán—. Soy Teresa la expósita, Teresa la pescadora, que desceñida de la ropa de infamia que le has cubierto no quiere sufrir no ya los golpes de tus criados, ni aun la más pequeña insolencia tuya... Silencio por un instante —dijo a Alberto que iba a interrumpirle—. ¡Silencio! —añadió con un acento que indicaba una fuerza de voluntad indomable, pues el soberbio espíritu de aquella mujer se revelaba ahora en toda la nobleza y con todo el orgullo de sus instintos—. Esta casa es tanto tuya como mía —prosiguió con altanería—, yo soy tu esposa legítima y cuanto posees me pertenece como a ti; pero yo me avergüenzo de ello y me desdeñaría de ir ante ninguna persona a reclamar unos derechos que no quisiera tener sobre ti. Los crímenes de tu vida pesarían demasiado sobre mi conciencia y sólo el amor que te profesaba sería capaz de retenerme a tu lado..., pero mi corazón está ya marchito y no cabe en él el pasado amor... Yo me alejo de tu casa para siempre por mi propia voluntad..., tu mano no tocará uno solo de mis cabellos. Y diciendo esto se acercó al balcón que se alzaba a poco trecho del suelo.
 
-Alberto permanecía a su pesar subyugado por el acento e imponente aspecto de aquella mujer que tan humilde había visto a sus plantas y que ahora la veía alzarse en todo él, lleno de un orgullo que nadie era capaz de domar.
+Alberto permanecía a su pesar subyugado por el acento e imponente aspecto de aquella mujer que tan humilde había visto a sus plantas y que ahora la veía alzarse en todo él lleno de un orgullo que nadie era capaz de domar.
 
 Ella le acosaba, le irritaba con sus palabras, con su ademán, con su terrible mirada, sin tener en cuenta que Alberto podía lanzarse sobre ella, ahogarla entre sus poderosos brazos y apagar de este modo aquella voz vibrante que le lastimaba. Muchas veces el débil cuenta con sus flacas fuerzas para vencer al fuerte.
 
@@ -89,7 +89,7 @@ Alberto cerró la puerta y se acercó a Esperanza: sólo Dios podía saber con c
 
 Wer könnte mich daran hindern, ihr zu folgen?{1}
 
-*B. Saint-Pierre*{2}
+*B. Saint-Pierre.*{2}
 
 Es waren nur wenige Tage seit dem Ereignis vergangen, von dem wir soeben gesprochen haben, als Alberto an einem nebligen, kalten Nachmittag, wie sie in jenen Gegenden üblich sind, in ein kleines, elegantes Kabinett im Erdgeschoss des prunkvollen Gebäudes trat.
 
@@ -141,7 +141,7 @@ In diesem Augenblick trat Teresa in ihrem alten Fischerinnenkleid aus dem Alkove
 
 »Hier hast du mich wieder, dieselbe wie in früheren Tagen«, rief sie und wandte sich mit stolzer Gebärde an Alberto. »Ich bin Teresa, das Findelkind, Teresa, die Fischerin, die, nachdem sie das Gewand der Schande abgelegt hat, mit dem du sie bedeckt hast, weder die Schläge deiner Diener erdulden will noch auch nur die geringste Unverschämtheit von dir... Schweig einen Augenblick«, sagte sie zu Alberto, der sie unterbrechen wollte. »Schweig!«, fügte sie in einem Ton hinzu, der eine unbezwingbare Willenskraft verriet, denn der stolze Geist dieser Frau offenbarte sich nun in seinem ganzen Adel und mit dem ganzen Stolz ihrer Instinkte. »Dieses Haus gehört ebenso dir wie mir«, fuhr sie hochmütig fort, »ich bin deine rechtmäßige Gattin, und alles, was du besitzt, gehört mir wie dir. Aber ich schäme mich dessen, und ich würde es verschmähen, vor irgendjemanden zu treten, um Rechte einzufordern, die ich über dich nicht haben möchte. Die Verbrechen deines Lebens würden zu schwer auf meinem Gewissen lasten, und nur die Liebe, die ich dir entgegenbrachte, wäre fähig, mich an deiner Seite zu halten..., doch mein Herz ist schon verwelkt, und die vergangene Liebe hat darin keinen Platz mehr... Ich verlasse dein Haus für immer aus eigenem Willen..., deine Hand wird kein einziges meiner Haare berühren.« Und nach diesen Worten trat sie an den Balkon, der sich nur wenig über dem Boden erhob.
 
-Alberto stand gegen seinen Willen im Bann des Tons und der gebieterischen Haltung dieser Frau, die er so demütig zu seinen Füßen gesehen hatte und die er nun in ihrer ganzen Gestalt aufragen sah, erfüllt von einem Stolz, den niemand zu bändigen vermochte.
+Alberto blieb wider Willen im Bann der Stimme und der imposanten Erscheinung jener Frau, die er einst so demütig zu seinen Füßen gesehen hatte und die er nun in der ganzen Größe eines Stolzes aufstehen sah, den niemand zu zähmen vermochte.
 
 Sie bedrängte ihn, sie reizte ihn mit ihren Worten, mit ihrer Gebärde, mit ihrem schrecklichen Blick, ohne zu bedenken, dass Alberto sich auf sie stürzen, sie in seinen kräftigen Armen erwürgen und so jene vibrierende Stimme zum Schweigen bringen könnte, die ihn kränkte. Oft rechnet der Schwache mit seinen geringen Kräften, um den Starken zu besiegen.
 

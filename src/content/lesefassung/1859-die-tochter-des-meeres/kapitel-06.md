@@ -13,7 +13,7 @@ que comienzas a despuntar, y vosotras, montañas,
 Ojo brillante del universo abierto sobre todos y para todos,
 fuente de delicias, tú no iluminas mi corazón{1}.
 
-*Lord Byron*{2}
+*Lord Byron*{2}.
 
 El sol blanqueaba ya las rojizas montañas sobre las cuales se asienta el faro de Finisterre, que parecía sobre aquellos picos desnudos y calcinados el nido del águila que desafía las tempestades y burla la sagacidad y vigilancia del hombre que no puede alcanzarla.
 
@@ -92,7 +92,7 @@ warum seid ihr so schön? Ich kann euch nicht lieben.
 Strahlendes Auge des Weltalls, über alle und für alle geöffnet,
 Quell der Freuden, du erhellst mein Herz nicht.{1}
 
-*Lord Byron*{2}
+*Lord Byron.*{2}
 
 Die Sonne tauchte die rötlichen Berge, auf denen der Leuchtturm von Finisterre steht, schon in kalkiges Weiß. Auf den nackten, ausgebrannten Gipfeln glich der Leuchtturm dem Nest des Adlers, der den Stürmen trotzt und den Scharfsinn und die Wachsamkeit des Menschen verspottet, der ihn nicht erreichen kann.
 

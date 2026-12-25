@@ -9,7 +9,7 @@ quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung
 ---
 Magdalena, eres buena como Dios, y yo no me quisiera separar de ti{1}.
 
-*[George Sand]*{2}
+*[George Sand]*{2}.
 
 La pesca del atún había sido excelente.
 
@@ -101,7 +101,7 @@ Las primeras emociones de la adolescencia pasaban calladamente sobre el corazón
 
 Magdalena, du bist so gut wie Gott, und ich will mich nicht von dir trennen.{1}
 
-*George Sand*{2}
+*George Sand.*{2}
 
 Der Thunfischfang war ausgezeichnet gewesen.
 

@@ -13,7 +13,7 @@ al monte o al collado
 do mana el agua pura,
 entremos más adentro en la espesura{1}.
 
-*S. Juan de la Cruz*{2}
+*S. Juan de la Cruz*{2}.
 
 Esperanza, en tanto, se había alejado de su madre hasta una distancia inmensa, y, sola en un aislado paraje y rodeado de grandes peñascos, jugaba alegre y risueña con las olas que bañaban sus desnudos pies.
 
@@ -91,7 +91,7 @@ Esperanza, en tanto, miraba con la más curiosa extrañeza acercarse el vapor qu
 
 —Vaya una gracia —replicó la atrevida—, ¿quieres que tenga miedo ahora, después que he subido sola, hasta lo más alto, más de cien veces? Ven y verás que fácil es subir... si tú no puedes, yo te ayudo y todo está concluido.
 
-Diciendo esto llegaron por fin al sitio donde se asienta el Peñón de la Cruz, gigantesco y sombrío como un castillo de la edad media que flanqueasen cien aguas verdosas{8} que brillaban ahora argentadas a los primeros rayos de un sol tibio que parecía traer prendidas en las orlas de su manto alguna de aquellas sombras que acababa de ahuyentar con su fulgor brillante.
+Diciendo esto llegaron por fin al sitio donde se asienta el Peñón de la Cruz, gigantesco y sombrío como un castillo de la edad media que flanqueasen cien agudas torrecillas góticas{8} que brillaban ahora argentadas a los primeros rayos de un sol tibio que parecía traer prendidas en las orlas de su manto alguna de aquellas sombras que acababa de ahuyentar con su fulgor brillante.
 
 Aquel peñón negro y desnudo se levanta hasta las nubes, ostentando en su cima una cruz de piedra cubierta con la amarillenta corteza que el tiempo presta a las rudas masas de granito. Dibújase en el horizonte como un gigante esqueleto de brazos descarnados que espera en vano retener en ellos el viento y la lluvia que le azotan, burlándose de su soledad.
 
@@ -237,7 +237,7 @@ auf den Berg oder den Hügel,
 wo das klare Wasser entspringt;
 lass uns tiefer in das Dickicht eindringen.{1}
 
-*San Juan de la Cruz*{2}
+*San Juan de la Cruz.*{2}
 
 Esperanza hatte sich unterdessen unendlich weit von ihrer Mutter entfernt und gelangte allein an einen völlig abgelegenen Ort, der von riesigen Felsbrocken umgeben war. Dort spielte sie fröhlich und vergnügt mit den Wellen, die ihre nackten Füße benetzten.
 
@@ -315,7 +315,7 @@ Esperanza sah unterdessen mit größter neugieriger Verwunderung zu, wie sich de
 
 »Das ist ja eine schöne Sache«, erwiderte die Kühne, »soll ich jetzt etwa Angst haben, nachdem ich schon mehr als hundertmal allein bis ganz nach oben gestiegen bin? Komm, und du wirst sehen, wie leicht es ist hinaufzukommen... Wenn du es nicht kannst, helfe ich dir, und die Sache ist erledigt.«
 
-Mit diesen Worten gelangten sie schließlich an die Stelle, an der der Peñón de la Cruz steht, riesenhaft und düster wie eine mittelalterliche Burg, die von aberhundert spitzen gotischen Türmchen{8} flankiert sein mochte, welche sich im grünlichen Wasser spiegelten. Dieses glänzte jetzt silbern in den ersten Strahlen einer lauen Sonne, die an den Säumen ihres Mantels einige jener Schatten mit sich zu tragen schien, die sie eben erst mit ihrem hellen Glanz verscheucht hatte.
+Mit diesen Worten gelangten sie schließlich an die Stelle, an der der Peñón de la Cruz steht, riesenhaft und düster wie eine mittelalterliche Burg, die von hundert spitzen gotischen Türmchen{8} flankiert sein mochte, welche nun silbern in den ersten Strahlen einer lauen Sonne glänzten, die an den Säumen ihres Mantels einige jener Schatten mit sich zu tragen schien, die sie eben erst mit ihrem hellen Glanz verscheucht hatte.
 
 Dieser schwarze, nackte Felsen erhebt sich bis zu den Wolken, und auf seiner Spitze prangt ein Steinkreuz, das von der gelblichen Kruste bedeckt ist, die die Zeit den rauen Granitmassen verleiht. Der Fels zeichnet sich am Horizont ab wie das Skelett eines Riesen mit fleischlosen Armen, der vergebens darauf hofft, den Wind und den Regen festhalten zu können, die ihn geißeln und über seine Einsamkeit spotten.
 
@@ -357,7 +357,7 @@ Was sollen wir noch sagen?
 
 Als Fausto zu sprechen aufhörte, nachdem er Esperanza gesagt hatte, dass er gern viele Schiffe besäße, um sie mit sich zu nehmen, blieb sie verwirrt und nachdenklich. Sie sah ihren Gefährten an und errötete fast, nachdem sie seine Gedanken verstanden hatte.
 
-Der Dampfer war unterdessen nahe daran, ihren Blicken zu entschwinden, der Himmel war schon von Wolken bedeckt, und das Meer begann sich zu kräuseln und weiße Schaumflocken zu bilden, die man dort im Dialekt des Landes *obelliñas blancas* (›weiße Schäfchen‹) nennt.
+Der Dampfer war unterdessen nahe daran, ihren Blicken zu entschwinden, der Himmel war schon von Wolken bedeckt, und das Meer begann sich zu kräuseln und weiße Schaumflocken zu bilden, die man dort im Dialekt des Landes *weiße Schäfchen* nennt.
 
 In der Tat gleicht das Meer bei solchen Gelegenheiten einem unermesslichen, beweglichen Feld, auf dem die weißen Schafe weiden, von denen jener Name spricht, obwohl man es ebenso gut mit einem zerklüfteten, abschüssigen Gelände vergleichen könnte, das in seiner ganzen Ausdehnung mit blassen, halb entblätterten Rosen bedeckt ist, die der Wind hierhin und dorthin trägt, ein Spielball seiner Launen.
 
@@ -469,7 +469,7 @@ Sie gingen vereint!... In jenen Herzen hatte sich schon ein unauflösliches, ewi
 
 [7] Siehe Anmerkung 9 zu Kapitel I.
 
-[8] Die sich im Wasser spiegelnden „spitzen gotischen Türmchen“ finden sich nur in der Edition princeps von 1859. Spätere Ausgaben unterdrücken dieses Bild. Die Ruine einer gotischen Burg, die sich an einem Meeresufer oder an einem See befindet, gehört zum charakteristischen Inventar der romantischen Ikonografie in Literatur und Landschaftsmalerei (vgl. z. B. Caspar David Friedrich, Walter Scott u. a.).
+[8] Die „spitzen gotischen Türmchen“ finden sich nur in der Edition princeps von 1859. Spätere Ausgaben unterdrücken dieses Bild. Die Ruine einer gotischen Burg, die sich an einem Meeresufer oder an einem See befindet, gehört zum charakteristischen Inventar der romantischen Ikonografie in Literatur und Landschaftsmalerei (vgl. z. B. Caspar David Friedrich, Walter Scott u. a.).
 
 [9] Das Lanzettfenster besitzt den für die Gotik typischen Spitzbogen.
 
@@ -496,7 +496,7 @@ Sie gingen vereint!... In jenen Herzen hatte sich schon ein unauflösliches, ewi
 
 [7] Véase la nota 9 del capítulo I.
 
-[8] Las «agudas torrecillas góticas» que se reflejan en el agua solo aparecen en la *editio princeps* de 1859. Las ediciones posteriores suprimen esta imagen. La ruina de un castillo gótico situado a orillas del mar o de un lago forma parte del repertorio característico de la iconografía romántica en la literatura y en la pintura de paisaje (cf., por ejemplo, Caspar David Friedrich, Walter Scott, entre otros).
+[8] Las «agudas torrecillas góticas» solo aparecen en la *editio princeps* de 1859. Las ediciones posteriores suprimen esta imagen. La ruina de un castillo gótico situado a orillas del mar o de un lago forma parte del repertorio característico de la iconografía romántica en la literatura y en la pintura de paisaje (cf., por ejemplo, Caspar David Friedrich, Walter Scott, entre otros).
 
 [9] La ventana lanceolada presenta el arco apuntado típico del gótico.
 

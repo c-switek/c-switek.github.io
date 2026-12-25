@@ -9,7 +9,7 @@ quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung
 ---
 Comme les flots capricieux de l'Océan, les sentiments humains ont leur flux et leur reflux, qui voudrait se fier à une âme qui troublent toujours d'orageuses passions{1}?
 
-*Lord Byron*{2}
+*Lord Byron*{2}.
 
 A pesar de que se dice vulgarmente que el tiempo corre lento para los desgraciados, pasaba sin embargo veloz para aquellas dos víctimas, y la desesperación aumentaba más en su alma en medio del silencio que las rodeaba.
 
@@ -19,7 +19,7 @@ Primero había usado él, para con Esperanza, los medios de seducción más dulc
 
 Pero Teresa, aguijoneada por la ira y los celos, velaba día y noche a su hija con una tenacidad y una resolución inmutables, retardando de este modo la más horrible profanación de la inocencia. Esta vigilancia le costaba, sin embargo, tantos tormentos que la infeliz contaba de antemano con sucumbir a ellos.
 
-Despótico señor, sultán engreído, a quien ni el temor de las leyes ni el de Dios contenía, su marido no podía perdonarla jamás se rebelase tan clara y directamente contra su voluntad, y por eso la pobre Teresa, la esposa desdichada, esperaba el momento de presenciar algún terrible acto de violencia o ser arrojada ignominiosamente de aquella casa, como si fuera una cosa importuna.
+Despótico señor, sultán engreído, a quien ni el temor de las leyes ni el de Dios contenía, su marido no podía perdonarla jamás se revelase{3} tan clara y directamente contra su voluntad, y por eso la pobre Teresa, la esposa desdichada, esperaba el momento de presenciar algún terrible acto de violencia o ser arrojada ignominiosamente de aquella casa, como si fuera una cosa importuna.
 
 La hora de media noche había sonado ya y los tres se hallaban reunidos en un elegante gabinete iluminado por la luz opaca de una lámpara de mármol negro que pendía del techo; parecían querer alejar de sí el sueño concedido en tales horas a los mortales. Tal vez se acercaba el momento, tantas veces temido, pues en los semblantes se notaba cierto recelo misterioso que consonaba con la tristeza y el silencio que les rodeaba.
 
@@ -37,7 +37,7 @@ A su lado estaba Teresa, con la mirada sombría, fruncidas las cejas y recogida 
 
 Vestida de negro, con las manos cruzadas sobre las rodillas y enteramente inmóvil, parecía rodeada de cierto prestigio mágico y solemne que no sabemos si atraía o rechazaba.
 
-Era Luzbel{3} transformado en una mujer hermosa pero circundada siempre por ese reflejo sombrío que jamás abandona el ángel que, después de haber sido el preferido del Eterno, vióse despeñado del cielo y azotado con la flamígera espada que Dios puso en las manos de Miguel{4} para escarmiento de la soberbia.
+Era Luzbel{4} transformado en una mujer hermosa pero circundada siempre por ese reflejo sombrío que jamás abandona el ángel que, después de haber sido el preferido del Eterno, vióse despeñado del cielo y azotado con la flamígera espada que Dios puso en las manos de Miguel{5} para escarmiento de la soberbia.
 
 El espíritu indomable de aquella mujer poeta como ninguna y llena de aspiraciones hacia esa felicidad suprema de amor eterno, de ese amor que en el alma de algunos seres sólo concluye en el sepulcro, ese espíritu que había luchado siempre con el vacío y que al hallar lo que ella creía el complemento de toda la felicidad que podía caberle en la tierra, sólo había encontrado la hiel más amarga y dolores sin término, ese espíritu, repetimos, tan ardiente y tan contrariado desde la cuna en todas sus aspiraciones se rebelaba ya con toda la fuerza de que era capaz contra su opresor más inicuo, luchando tras de haber implorado en balde, y devolvía en esta lucha, en cuanto la era posible, toda la hiel que rebosaba en su corazón despedazado por la ira y los celos.
 
@@ -71,7 +71,7 @@ Pero Alberto, sin hacer caso de aquella palabra de reconvención que le dirigía
 
 Y empujando una butaca hasta colocarle frente a las dos mujeres, tomó asiento en ella y añadió con la mayor calma:
 
-—¡Pues yo pienso que hoy nos hemos de reconciliar! —Y cogiendo una mano de Esperanza parecía querer hacer paces con aquella pobre paloma que osaba desafiar al gavilán{5}.
+—¡Pues yo pienso que hoy nos hemos de reconciliar! —Y cogiendo una mano de Esperanza parecía querer hacer paces con aquella pobre paloma que osaba desafiar al gavilán{6}.
 
 Teresa, siempre inmóvil, parecía indiferente a cuanto pasaba en torno suyo, pero el reflejo calenturiento de sus miradas y el leve rosado que coloreaba su frente ancha y tersa indicaban bastante la terrible lucha a que estaba entregado su corazón en aquellos momentos.
 
@@ -79,7 +79,7 @@ A pesar de esto, su rostro estaba impasible, no se vio en él ni un solo gesto d
 
 Pero Esperanza miró a su madre, comprendió su martirio, las lágrimas llenaron sus ojos e intentó, aunque en vano, retirar su mano de entre las de Alberto.
 
-¡Oh, no! —exclamó éste—, eso no, niña; mis fuerzas son superiores a tu voluntad; ven a mi lado, quiero que estés aquí —y le señalaba un asiento vacío al lado de su butaca.
+—¡Oh, no! —exclamó éste—, eso no, niña; mis fuerzas son superiores a tu voluntad; ven a mi lado, quiero que estés aquí —y le señalaba un asiento vacío al lado de su butaca.
 
 —¡Nunca, nunca! —gritó Esperanza, replegándose sobre el lecho que cedía blandamente a la ligera presión de su cuerpo—. ¡Oh, madre mía! —añadió bañada en lágrimas—, dile tú cuánto padezco a su lado, pídele que me deje..., ya ves que a su lado no puedo ser feliz...
 
@@ -151,7 +151,7 @@ La elegante casa de campo se había convertido en cárcel sombría, tal vez en e
 
 Comme les flots capricieux de l'Océan, les sentiments humains ont leur flux et leur reflux, qui voudrait se fier à une âme qui troublent toujours d'orageuses passions?{1}
 
-*Lord Byron*{2}
+*Lord Byron.*{2}
 
 Obwohl man gemeinhin sagt, dass die Zeit für die Unglücklichen langsam vergeht, verging sie doch für diese beiden Opfer wie im Flug, und die Verzweiflung wuchs in ihrer Seele inmitten der sie umgebenden Stille noch mehr.
 
@@ -161,7 +161,7 @@ Zunächst hatte er bei Esperanza die süßesten und liebevollsten Mittel der Ver
 
 Aber Teresa, von Zorn und Eifersucht angestachelt, wachte Tag und Nacht mit unerschütterlicher Hartnäckigkeit und Entschlossenheit über ihre Tochter und hielt auf diese Weise die schrecklichste Schändung der Unschuld auf. Diese Wachsamkeit kostete sie jedoch so viele Qualen, dass die Unglückliche von vornherein damit rechnete, ihnen zu erliegen.
 
-Ihr Gatte, ein despotischer Herr und eingebildeter Sultan, den weder die Furcht vor den Gesetzen noch die Furcht vor Gott zügelte, konnte ihr niemals verzeihen, dass sie sich so offen und unmittelbar seinem Willen widersetzte, und so wartete die arme Teresa, die unglückliche Gattin, nur darauf, entweder Zeugin eines schrecklichen Gewaltakts zu werden oder aber schmählich aus diesem Haus geworfen zu werden, als wäre sie ein lästiges Ding.
+Ihr Gatte, ein despotischer Herr und eingebildeter Sultan, den weder die Furcht vor den Gesetzen noch die Furcht vor Gott zügelte, konnte ihr niemals verzeihen, dass sie sich so offen und unmittelbar seinem Willen widersetzte,{3} und so wartete die arme Teresa, die unglückliche Gattin, nur darauf, entweder Zeugin eines schrecklichen Gewaltakts zu werden oder aber schmählich aus diesem Haus geworfen zu werden, als wäre sie ein lästiges Ding.
 
 Die Mitternachtsstunde hatte bereits geschlagen, und die drei fanden sich in einem eleganten Kabinett zusammen, das vom matten Licht einer von der Decke hängenden Lampe aus schwarzem Marmor erhellt wurde. Sie schienen den Schlaf von sich fernhalten zu wollen, der den Sterblichen zu solcher Stunde gewährt ist. Vielleicht nahte der so oft gefürchtete Augenblick, denn in den Gesichtern bemerkte man einen gewissen geheimnisvollen Argwohn, der zur Traurigkeit und Stille ringsum passte.
 
@@ -179,7 +179,7 @@ An ihrer Seite war Teresa, mit düsterem Blick, zusammengezogenen Brauen und ihr
 
 Ganz in Schwarz gekleidet, die Hände über den Knien gefaltet und völlig regungslos, schien sie von einem gewissen magischen und feierlichen Zauber umgeben, von dem wir nicht wissen, ob er anzog oder abstieß.
 
-Sie war Luzbel,{3} in eine schöne Frau verwandelt, doch stets umgeben von jenem düsteren Widerschein, der den Engel niemals verlässt, der sich, nachdem er der Liebling des Ewigen gewesen war, vom Himmel hinabgestürzt und mit dem Flammenschwert gegeißelt sah, das Gott dem Michael{4} in die Hände gab, zur Züchtigung des Hochmuts.
+Sie war Luzbel,{4} in eine schöne Frau verwandelt, doch stets umgeben von jenem düsteren Widerschein, der den Engel niemals verlässt, der sich, nachdem er der Liebling des Ewigen gewesen war, vom Himmel hinabgestürzt und mit dem Flammenschwert gegeißelt sah, das Gott dem Michael{5} in die Hände gab, zur Züchtigung des Hochmuts.
 
 Der unbezähmbare Geist dieser Frau, einer Dichterin wie keine andere und voller Sehnsucht nach jenem höchsten Glück ewiger Liebe, jener Liebe, die in der Seele mancher Wesen erst im Grab endet, dieser Geist, der stets mit der Leere gekämpft hatte und der, als er fand, was er für die Vollendung alles Glücks hielt, das ihm auf Erden zuteilwerden konnte, nur die bitterste Galle und endlose Schmerzen gefunden hatte, dieser Geist, wir wiederholen es, so glühend und von der Wiege an in all seinem Streben so durchkreuzt, lehnte sich nun mit aller Kraft, deren er fähig war, gegen seinen niederträchtigsten Unterdrücker auf. Sie kämpfte, nachdem sie vergeblich gefleht hatte, und gab in diesem Kampf, soweit es ihr möglich war, all die Galle zurück, die in ihrem von Zorn und Eifersucht zerrissenen Herzen überquoll.
 
@@ -213,7 +213,7 @@ Aber Alberto, ohne auf das Wort des Vorwurfs zu achten, mit dem ihn das arme Opf
 
 Und er schob einen Sessel heran, bis er den beiden Frauen gegenüberstand, setzte sich darauf und fuhr in größter Ruhe fort:
 
-»Nun, ich denke, dass wir uns heute versöhnen werden!« Und indem er eine Hand Esperanzas ergriff, schien er Frieden schließen zu wollen mit dieser armen Taube, die sich erkühnte, den Sperber{5} herauszufordern.
+»Nun, ich denke, dass wir uns heute versöhnen werden!« Und indem er eine Hand Esperanzas ergriff, schien er Frieden schließen zu wollen mit dieser armen Taube, die sich erkühnte, den Sperber{6} herauszufordern.
 
 Teresa, die noch immer regungslos war, schien gleichgültig gegenüber allem, was um sie herum geschah, aber der fiebrige Glanz ihrer Blicke und die leichte Röte, die ihre breite, glatte Stirn färbte, zeigten deutlich genug den schrecklichen Kampf, dem ihr Herz in diesen Augenblicken ausgeliefert war.
 
@@ -295,19 +295,23 @@ Das elegante Landhaus hatte sich in ein düsteres Gefängnis verwandelt, viellei
 
 [2] Zu Lord Byron siehe Anmerkung 8 zu Kapitel II. Auch das Epigraph zu Kapitel VI stammt aus Byrons *Manfred* in Barrés Übersetzung.
 
-[3] Siehe Anmerkung 10 zu Kapitel IX.
+[3] In der Erstausgabe steht hier *revelase* (von *revelar*, ›offenbaren‹), nicht *rebelase* (von *rebelarse*, ›sich auflehnen‹); dem Sinn nach ist offenkundig *rebelase* gemeint. Ebenso entspricht das Fehlen von *que* nach *jamás* (»no podía perdonarla jamás [que] se revelase …«) der Erstausgabe. Beides ist hier bewusst nicht stillschweigend normalisiert.
 
-[4] Gemeint ist der Erzengel Michael, der nach Offenbarung 12,7–9 den Teufel bzw. Satan aus dem Himmel vertreibt und auf die Erde hinabstürzt. Er gilt als Beschützer der Kirche und Führer der Toten sowie als derjenige, der am Tag des Jüngsten Gerichts die Seelen zu wägen hat und somit über den Verbleib im Himmel oder in der Hölle richtet. In künstlerischen Darstellungen wird er zumeist mit den Attributen Schwert und Waage dargestellt.
+[4] Siehe Anmerkung 10 zu Kapitel IX.
 
-[5] Der Sperber ist ein kleiner, habichtartiger Greifvogel, der vor allem kleine Vögel jagt.
+[5] Gemeint ist der Erzengel Michael, der nach Offenbarung 12,7–9 den Teufel bzw. Satan aus dem Himmel vertreibt und auf die Erde hinabstürzt. Er gilt als Beschützer der Kirche und Führer der Toten sowie als derjenige, der am Tag des Jüngsten Gerichts die Seelen zu wägen hat und somit über den Verbleib im Himmel oder in der Hölle richtet. In künstlerischen Darstellungen wird er zumeist mit den Attributen Schwert und Waage dargestellt.
+
+[6] Der Sperber ist ein kleiner, habichtartiger Greifvogel, der vor allem kleine Vögel jagt.
 
 %%%
 [1] El epígrafe procede del poema *À un jeune ami*, en la traducción francesa de Louis Barré: *Œuvres complètes de Lord Byron; traduction nouvelle de Louis Barré; illustrée par Ch. Mettais, E. Bocourt, Éd. Frères*, París: Bry Aîné 1854, p. 140 (sección «Poésies diverses»), como ha demostrado Switek (2025, p. 120). García Candeira (2024, p. 13) identifica igualmente el poema como parte de las *Œuvres complètes* en la traducción de Barré de 1854, y también Ribao Pereira (2012, p. 44) y Switek (2016, p. 195, notas 1–2) remiten a esa edición. En 1856 apareció una reedición. En el original se trata de la quinta estrofa del poema *To A Youthful Friend*, que consta de 19 estrofas: “As rolls the ocean’s changing tide, / So human feelings ebb and flow; / And who would in a breast confide / Where stormy passions ever glow?” Cito según: Lord Byron: *The Works of Lord Byron, including the suppressed poems complete in one volume*, París: A. and W. Galignani 1828, p. 528 (sección «Miscellaneous Poems»). La estrofa compara la mutabilidad de los sentimientos humanos con el flujo y el reflujo de las mareas y plantea a quién se podría confiar uno cuando en su pecho arden siempre pasiones tormentosas. El poema pertenece a las obras tempranas de Byron, de la época de Nottinghamshire y Londres. Probablemente Byron alude a su disputa con George, quinto conde Delawarr, de cuyo motivo, sin embargo, no se ha transmitido nada.
 
 [2] Sobre Lord Byron, véase la nota 8 al capítulo II. También el epígrafe del capítulo VI procede de *Manfred* de Byron, en la traducción de Barré.
 
-[3] Véase la nota 10 al capítulo IX.
+[3] En la primera edición figura aquí *revelase* (de *revelar*), no *rebelase* (de *rebelarse*); por el sentido, se entiende evidentemente *rebelase*. Igualmente, la falta de *que* tras *jamás* («no podía perdonarla jamás [que] se revelase…») corresponde a la primera edición. Ambas lecturas se conservan aquí deliberadamente, sin normalizarlas de manera tácita.
 
-[4] Se trata del arcángel Miguel, que según Apocalipsis 12,7–9 expulsa del cielo al diablo o Satanás y lo precipita a la tierra. Se le considera protector de la Iglesia y guía de los muertos, así como quien, el día del Juicio Final, ha de pesar las almas y decidir así si permanecen en el cielo o van al infierno. En las representaciones artísticas suele aparecer con los atributos de la espada y la balanza.
+[4] Véase la nota 10 al capítulo IX.
 
-[5] El gavilán es un ave rapaz pequeña, parecida al azor, que caza sobre todo pequeñas aves.
+[5] Se trata del arcángel Miguel, que según Apocalipsis 12,7–9 expulsa del cielo al diablo o Satanás y lo precipita a la tierra. Se le considera protector de la Iglesia y guía de los muertos, así como quien, el día del Juicio Final, ha de pesar las almas y decidir así si permanecen en el cielo o van al infierno. En las representaciones artísticas suele aparecer con los atributos de la espada y la balanza.
+
+[6] El gavilán es un ave rapaz pequeña, parecida al azor, que caza sobre todo pequeñas aves.

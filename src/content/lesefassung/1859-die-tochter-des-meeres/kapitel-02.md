@@ -11,7 +11,7 @@ Voici Minona qui marche dans sa beauté, le regard
 baissé et les yeux pleins de larmes. Ses cheveux épars
 flottent au vent inquiet qui souffle de la colline{1}.
 
-*Ossian*{2}
+*Ossian*{2}.
 
 El embravecido mar de Finisterre{3} lanzaba sus verdes y espumosas olas contra los peñascos que rodean el antiguo santuario de Nuestra Señora de la Barca{4}.
 
@@ -81,7 +81,7 @@ Voici Minona qui marche dans sa beauté, le regard
 baissé et les yeux pleins de larmes. Ses cheveux épars
 flottent au vent inquiet qui souffle de la colline.{1}
 
-*Ossian*{2}
+*Ossian.*{2}
 
 Das stürmische Meer Finisterres{3} warf seine grünen und schaumigen Wellen gegen die großen Felsen, welche das Heiligtum Nuestra Señora de la Barca{4} umgaben.
 

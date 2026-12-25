@@ -9,7 +9,7 @@ quelle: "Spanischer Text nach der Erstausgabe (Vigo 1859). Deutsche Übersetzung
 ---
 Era amable y graciosa como un ángel{1}...
 
-*Van der Welde*{2}
+*Van der Welde*{2}.
 
 La tarde era calurosa y el viento soplaba con violencia hacia el sudoeste{3}.
 
@@ -195,7 +195,7 @@ Los truenos y los relámpagos fueron los únicos que la acompañaron por la tris
 
 Sie war so milde und freundlich wie ein Engel...{1}
 
-*Van der Welde*{2}
+*Van der Welde.*{2}
 
 Der Nachmittag war heiß und der Wind blies heftig aus Südwest.{3}
 
