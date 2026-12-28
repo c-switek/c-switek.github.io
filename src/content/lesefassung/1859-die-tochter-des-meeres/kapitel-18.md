@@ -237,7 +237,7 @@ Das Fieber zehrte an ihr, die kalte Morgenluft drang in großen Stößen durch d
 
 Das aufkommende Morgenlicht erhellte das Innere der Kammer nur spärlich.
 
-Die Kranke blieb vor einem prächtigen Spiegel stehen, auf den die Nachtlampe ihr gedämpftes Licht warf. Als sie ihr Bild im düsteren Grund des Glases widergespiegelt sah, blass wie ein wahrer Leichnam, gespenstisch wie eine Erscheinung aus dem *Roberto*{4}, als sie mit irrem Blick jenen Schatten im blauen Mantel betrachtete, den sie für ein Leichentuch hielt, jene Erscheinung, die sich bewegte, auf sie zukam und zurückwich, wenn sie sich näherte oder zurückzog, geriet sie derart in Schrecken, dass sie zum Fenster lief, hinaussprang und entsetzt floh, wobei sie schrille Schreie ausstieß und mitten in die vom Nachttau feuchten Gärten eindrang.
+Die Kranke blieb vor einem prächtigen Spiegel stehen, auf den die Nachtlampe ihr gedämpftes Licht warf. Als sie ihr Bild im düsteren Grund des Glases widergespiegelt sah, blass wie ein wahrer Leichnam, gespenstisch wie eine Erscheinung aus dem *Roberto*,{4} als sie mit irrem Blick jenen Schatten im blauen Mantel betrachtete, den sie für ein Leichentuch hielt, jene Erscheinung, die sich bewegte, auf sie zukam und zurückwich, wenn sie sich näherte oder zurückzog, geriet sie derart in Schrecken, dass sie zum Fenster lief, hinaussprang und entsetzt floh, wobei sie schrille Schreie ausstieß und mitten in die vom Nachttau feuchten Gärten eindrang.
 
 Ricarder und Ángela, die auf ihre Schreie herbeigeeilt waren, liefen, um sie zu retten.
 
