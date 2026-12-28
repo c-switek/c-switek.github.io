@@ -176,7 +176,7 @@ Teresa le miró con tristeza.
 
 Alberto no escuchó más; el peligro le libró del abatimiento en que había caído, y quiso huir... pero era imposible.
 
-Un mes más tarde en la plaza de la ciudad de \*\*\* ahorcaban por pirata, asesino e incendiario a Alberto Ansot. Una mujer le contemplaba con cierta alegría intensa que brillaba en sus ojos; un anciano atravesó entonces por entre la multitud y la apartó de allí, sustrayéndola a tan repugnante espectáculo.
+Un mes más tarde en la plaza de la ciudad de \*\*\*\* ahorcaban por pirata, asesino e incendiario a Alberto Ansot. Una mujer le contemplaba con cierta alegría intensa que brillaba en sus ojos; un anciano atravesó entonces por entre la multitud y la apartó de allí, sustrayéndola a tan repugnante espectáculo.
 
 —Yo bien lo había pensado —murmuró con aire sombrío al alejarse—. Alberto Ansot no se parecía a su padre..., era un infame.
 
@@ -357,7 +357,7 @@ Teresa blickte ihn traurig an.
 
 Alberto hörte nichts mehr; die Gefahr riss ihn aus der Niedergeschlagenheit, in die er gefallen war, und er wollte fliehen... aber es war unmöglich.
 
-Einen Monat später hängte man auf dem Platz der Stadt \*\*\* Alberto Ansot als Piraten, Mörder und Brandstifter. Eine Frau betrachtete ihn mit einer gewissen intensiven Freude, die in ihren Augen leuchtete; ein alter Mann drängte sich da durch die Menge und führte sie von dort weg, um sie diesem widerwärtigen Schauspiel zu entziehen.
+Einen Monat später hängte man auf dem Platz der Stadt \*\*\*\* Alberto Ansot als Piraten, Mörder und Brandstifter. Eine Frau betrachtete ihn mit einer gewissen intensiven Freude, die in ihren Augen leuchtete; ein alter Mann drängte sich da durch die Menge und führte sie von dort weg, um sie diesem widerwärtigen Schauspiel zu entziehen.
 
 »Ich hatte es wohl gedacht«, murmelte er düster, als er sich entfernte. »Alberto Ansot glich seinem Vater nicht..., er war ein Schurke.«
 

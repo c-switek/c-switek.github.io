@@ -41,7 +41,7 @@ Veces hay que un pensamiento, una palabra, un recuerdo que pasa como un relámpa
 
 Tal fue sin duda el milagro que se obró en el alma de Ansot, pues él pareció alejar de sí, como objetos importunos, todo aquel dolor intenso, toda aquella amargura que le devoraba momentos antes.
 
-¿Qué era lo que de tal modo había cambiado sus sentimientos que así le permitía analizar con la mayor calma sus extravíos y sus locuras? Lo ignoramos, pero la vanidad puede tanto en las almas que carecen de virtudes y de aspiraciones santas y nobles, que puede decirse muy bien que ella es el móvil de todas sus acciones, el aliento de su vida. Por ella respiran, por ella son capaces de arrostrarlo todo, y en el fondo de su alma le erigen un altar, y depositan  en él grandes y continuas ofrendas. ¡Oh! ¡No, no hay Dios alguno a quien se consagre un culto más constante y verdadero que el que consagra a la vanidad un corazón envilecido!
+¿Qué era lo que de tal modo había cambiado sus sentimientos que así le permitía analizar con la mayor calma sus extravíos y sus locuras? Lo ignoramos, pero la vanidad puede tanto en las almas que carecen de virtudes y de aspiraciones santas y nobles, que puede decirse muy bien que ella es el móvil de todas sus acciones, el aliento de su vida. Por ella respiran, por ella son capaces de arrostrarlo todo, y en el fondo de su alma le erigen un altar, y depositan en él grandes y continuas ofrendas. ¡Oh! ¡No, no hay Dios alguno a quien se consagre un culto más constante y verdadero que el que consagra a la vanidad un corazón envilecido!
 
 —He sido un necio —exclamó con cierto aire cínico y maligno—, esa mujer se muere y la dejo morir sin haber depositado en su frente virginal un solo beso... ¡Razón tienen en llamarme loco!... Tanta pureza, tanto respeto, después que en otro tiempo traté de romper sin miramiento alguno los lazos que la unían a la inocencia y a la virtud. ¿Qué vértigo fue el que me ha dominado? Yo, puesto en ridículo a los ojos de Ricarder... un materialista que se habrá burlado de mi paciencia y de mi candidez...; yo, sorprendido por mis criados de rodillas a los pies de una loca, llorando como una mujer y rezando como una monja. ¡Ah! —añadió sonriendo de un modo irónico—, ambicionaba su amor..., tan sólo el amor de su alma, ese rayo de luz celestial que debía purificar toda una vida de crímenes. ¿Sería verdad que así que obtuviese ese amor me transformaría en otro hombre? ¿No es esto una necia idea? Si penetraran ellos en este gabinete y me vieran a sus pies, trastornado por un pensamiento ridículo... por un loco deseo, si vieran que no me atrevía a tocar apenas a sus vestidos... ¡Oh!, exclamarían: ¡mártir cínico, corazón de león domado como el de una paloma! ¡Hoy que te hallamos cubierto con el velo de la castidad, iremos en peregrinación, nosotros, tus compañeros de abordaje, a pedir al Papa que, absolviéndote de tus pasados errores, nos permita adornar mañana tu sepulcro con el ramo de palma destinado a las vírgenes!
 
@@ -79,7 +79,7 @@ Una nube sombría pasó entonces ante sus ojos; extraños y tumultuosos pensamie
 
 En aquellos momentos de lucha y de inacción, la puerta del gabinete se entreabrió suavemente y se vieron aparecer tres hombres hacia quienes se dirigió Ansot. Eran sus trajes elegantes, su andar desembarazado, en sus labios vagaba una sonrisa maliciosa, en su voz y en sus ademanes se conocía que tenían derecho para llegar hasta allí como lo hacían, sin pedir permiso y sin temor de enojar a nadie con su atrevimiento. Parecían los amos de toda aquella riqueza, o poderosos señores acostumbrados a tener el lujo ajeno como cosa propia.
 
-Ansot{3}, por su parte, no mostró en su semblante la menor sorpresa, se acercó a ellos y les dijo con una franqueza que debería llamarse grosería:
+Bosco{3}, por su parte, no mostró en su semblante la menor sorpresa, se acercó a ellos y les dijo con una franqueza que debiera llamarse grosería:
 
 —Ya os he mandado decir por mi criado que no recibía a nadie; en él pudisteis vengaros de mis desaires; yo os lo entregaba como en rehenes y debíais haberme dejado en paz —y les volvió la espalda.
 
@@ -87,13 +87,13 @@ Ansot{3}, por su parte, no mostró en su semblante la menor sorpresa, se acercó
 
 —Aunque me amenazaran todas las furias infernales, no saldría en este instante de mi casa... ¡Idos en paz si os conviene, yo no temo nada, dejadme pues!
 
-—¡Va! —repuso el que hablaba antes—. Bien dijo tu criado que estabas loco; sin embargo, eso importa poco, pues si tú no quieres salir, nosotros te llevaremos. ¡Ea, vente! ¡Que no queremos hacer el último viaje por causa tuya! Despídete si quieres de esa deidad que con tanto afán se arrebuja y esconde entre la seda y los encajes de su lecho y marchemos que el tiempo es precioso.
+—¡Va! —repuso el que hablaba antes—. Bien dijo tu criado que estabas loco; sin embargo, eso importa poco, pues si tú no quieres salir, nosotros te llevaremos. ¡Ea, vente! ¡Que no queremos hacer el *último viaje* por causa tuya! Despídete si quieres de esa deidad que con tanto afán se arrebuja y esconde entre la seda y los encajes de su lecho y marchemos que el tiempo es precioso.
 
 Ansot se acercó entonces a la enferma y sus amigos le imitaron, dirigiéndole la palabra con la más grosera impertinencia.
 
 —¡Cuidado! —repuso Ansot con una especie de indignación y familiaridad chancera—. Nadie debe tocar a lo que me pertenece.
 
-—¿Desde cuándo se dice aquí me pertenece, en vez de nos pertenece? —replicó uno de ellos, que dirigiéndose a la enferma, añadió—. Vamos, señora, no se esconda usted, supongo que su amigo Ansot le habrá hablado de otros tres amigos ausentes, entre quienes todo es común; si no lo hizo faltó a todas nuestras palabras, a nuestros juramentos. Es usted hermosa, sin duda alguna, pero el recato, flor de delicado perfume, no crece jamás al abrigo de un techo bajo el cual no se vive ni como esposa ni como hija; no deje usted, pues, de ser nuestra amiga como lo es de Ansot; nosotros sabemos muy bien lo que se debe a la hermosura que no fue bastante rica para ser virtuosa...
+—¿Desde cuándo se dice aquí *me* pertenece, en vez de *nos* pertenece? —replicó uno de ellos, que dirigiéndose a la enferma, añadió—. Vamos, señora, no se esconda usted, supongo que su amigo Ansot le habrá hablado de otros tres amigos ausentes, entre quienes todo es común; si no lo hizo faltó a todas nuestras palabras, a nuestros juramentos. Es usted hermosa, sin duda alguna, pero el recato, flor de delicado perfume, no crece jamás al abrigo de un techo bajo el cual no se vive ni como esposa ni como hija; no deje usted, pues, de ser nuestra amiga como lo es de Ansot; nosotros sabemos muy bien lo que se debe a la hermosura que no fue bastante rica para ser virtuosa...
 
 —Estáis hoy demasiado graciosos —interrumpió Ansot pero os advierto que me cansan ya tantas necedades.
 
@@ -197,7 +197,7 @@ Eine düstere Wolke zog nun vor seinen Augen vorüber; seltsame, stürmische Ged
 
 In diesem Augenblick des Kampfes und der Untätigkeit öffnete sich die Tür des Gemachs sacht einen Spalt, und drei Männer erschienen, auf die Ansot zuging. Ihre Kleider waren elegant, ihr Gang ungezwungen, auf ihren Lippen spielte ein boshaftes Lächeln, und an ihrer Stimme und ihren Gebärden erkannte man, dass sie das Recht hatten, so bis hierher vorzudringen, ohne um Erlaubnis zu bitten und ohne zu fürchten, jemanden mit ihrer Dreistigkeit zu erzürnen. Sie wirkten wie die Herren all dieses Reichtums oder wie mächtige Gebieter, die gewohnt sind, fremden Luxus als ihr Eigentum zu betrachten.
 
-Ansots{3} Miene zeigte seinerseits nicht die geringste Überraschung. Er ging auf sie zu und sagte ihnen mit einer Offenheit, die man Grobheit nennen musste:
+Boscos{3} Miene zeigte seinerseits nicht die geringste Überraschung. Er ging auf sie zu und sagte ihnen mit einer Offenheit, die man Grobheit nennen musste:
 
 »Ich habe euch schon durch meinen Diener sagen lassen, dass ich niemanden empfange; an ihm konntet ihr euch für meine Abfuhren rächen; ich habe ihn euch gleichsam als Geisel überlassen, und ihr hättet mich in Frieden lassen müssen«, und er wandte ihnen den Rücken zu.
 
@@ -205,13 +205,13 @@ Ansots{3} Miene zeigte seinerseits nicht die geringste Überraschung. Er ging au
 
 »Selbst wenn mich alle höllischen Furien bedrohten, würde ich in diesem Augenblick mein Haus nicht verlassen... Geht in Frieden, wenn es euch passt, ich fürchte nichts, lasst mich also in Ruhe!«
 
-»Ach was!«, entgegnete derjenige, der zuvor gesprochen hatte. »Dein Diener hatte recht, als er sagte, du seist verrückt; das ist jedoch nicht wichtig, denn wenn du nicht hinausgehen willst, werden wir dich mitnehmen. Los, komm! Wir wollen die letzte Reise nicht deinetwegen antreten! Verabschiede dich, wenn du willst, von dieser Gottheit, die sich so eifrig in Seide und Spitzen ihres Lagers hüllt und verbirgt, und lass uns gehen, denn die Zeit ist kostbar.«
+»Ach was!«, entgegnete derjenige, der zuvor gesprochen hatte. »Dein Diener hatte recht, als er sagte, du seist verrückt; das ist jedoch nicht wichtig, denn wenn du nicht hinausgehen willst, werden wir dich mitnehmen. Los, komm! Wir wollen die *letzte Reise* nicht deinetwegen antreten! Verabschiede dich, wenn du willst, von dieser Gottheit, die sich so eifrig in Seide und Spitzen ihres Lagers hüllt und verbirgt, und lass uns gehen, denn die Zeit ist kostbar.«
 
 Ansot trat nun an die Kranke heran, und seine Freunde taten es ihm nach und sprachen sie mit der gröbsten Unverschämtheit an.
 
 »Vorsicht!«, entgegnete Ansot mit einer Art Entrüstung und scherzhafter Vertraulichkeit. »Niemand darf anrühren, was mir gehört.«
 
-»Seit wann sagt man hier ›was mir gehört‹ statt ›was uns gehört‹?«, entgegnete einer von ihnen, wandte sich an die Kranke und fügte hinzu: »Kommen Sie, gnädige Frau, verstecken Sie sich nicht. Ich nehme an, Ihr Freund Ansot hat Ihnen von drei anderen abwesenden Freunden erzählt, unter denen alles gemeinsam ist; wenn er es nicht getan hat, hat er all unsere Abmachungen und unsere Schwüre gebrochen. Sie sind zweifellos schön, aber die Sittsamkeit, diese Blume von zartem Duft, wächst niemals im Schutz eines Daches, unter dem man weder als Gattin noch als Tochter lebt; hören Sie also nicht auf, unsere Freundin zu sein, wie Sie es für Ansot sind. Wir wissen sehr wohl, was man der Schönheit schuldet, die nicht reich genug war, um tugendhaft zu sein...«
+»Seit wann sagt man hier ›was *mir* gehört‹ statt ›was *uns* gehört‹?«, entgegnete einer von ihnen, wandte sich an die Kranke und fügte hinzu: »Kommen Sie, gnädige Frau, verstecken Sie sich nicht. Ich nehme an, Ihr Freund Ansot hat Ihnen von drei anderen abwesenden Freunden erzählt, unter denen alles gemeinsam ist; wenn er es nicht getan hat, hat er all unsere Abmachungen und unsere Schwüre gebrochen. Sie sind zweifellos schön, aber die Sittsamkeit, diese Blume von zartem Duft, wächst niemals im Schutz eines Daches, unter dem man weder als Gattin noch als Tochter lebt; hören Sie also nicht auf, unsere Freundin zu sein, wie Sie es für Ansot sind. Wir wissen sehr wohl, was man der Schönheit schuldet, die nicht reich genug war, um tugendhaft zu sein...«
 
 »Ihr seid heute allzu witzig«, unterbrach Ansot sie, »aber ich warne euch, dass mich so viel Unsinn schon ermüdet.«
 
@@ -247,7 +247,7 @@ Ricarder und Ángela, die auf ihre Schreie herbeigeeilt waren, liefen, um sie zu
 
 [2] In der Erstausgabe steht unter dem Epigraph die spanische Schreibung *Jorge Sand*. Zu George Sand siehe Anmerkung 2 zu Kapitel III.
 
-[3] Im Original steht „Bosco“. Ich nehme mit Ribao Pereira an, dass es sich hier um einen Lapsus handeln muss, da der männliche Protagonist sonst immer Alberto oder Ansot heißt. In der ganzen Novelle ist dies die einzige Stelle, wo der Protagonist Bosco genannt wird.
+[3] Im Original steht „Bosco“. Ich nehme mit Ribao Pereira an, dass es sich hier um einen Lapsus handeln muss, da der männliche Protagonist sonst immer Alberto oder Ansot heißt. In der ganzen Novelle ist dies die einzige Stelle, wo der Protagonist Bosco genannt wird. Außerdem steht im Original „debiera“; die Ausgabe der Biblioteca Virtual Miguel de Cervantes ändert dies stillschweigend in „debería“. Hier wird die Form des Originals beibehalten.
 
 [4] Gemeint ist vermutlich die Oper *Robert le diable* (dt.: Robert der Teufel; Uraufführung Paris 1831) von Giacomo Meyerbeer, in der im dritten Akt die Geister toter Nonnen aus ihren Gräbern steigen. Dies ist eine Vermutung; die Quellenstudien von Switek (2025) und García Candeira (2024) äußern sich zu der Stelle nicht. Der Stoff geht auf die Legende von Robert dem Teufel zurück, die mit Robert I. († 1035), Herzog der Normandie, verbunden wird.
 
@@ -256,6 +256,6 @@ Ricarder und Ángela, die auf ihre Schreie herbeigeeilt waren, liefen, um sie zu
 
 [2] En la primera edición figura bajo el epígrafe la grafía española *Jorge Sand*. Sobre George Sand véase la nota 2 al capítulo III.
 
-[3] En el original figura «Bosco». Supongo con Ribao Pereira que se trata de un lapso, pues el protagonista masculino se llama siempre Alberto o Ansot. En toda la novela es el único pasaje en que el protagonista recibe el nombre de Bosco.
+[3] En el original figura «Bosco». Supongo con Ribao Pereira que se trata de un lapso, pues el protagonista masculino se llama siempre Alberto o Ansot. En toda la novela es el único pasaje en que el protagonista recibe el nombre de Bosco. Además, el original dice «debiera»; la edición de la Biblioteca Virtual Miguel de Cervantes lo cambia sin advertirlo por «debería». Aquí se conserva la forma del original.
 
 [4] Se alude probablemente a la ópera *Robert le diable* (en español: Roberto el Diablo; estreno en París, 1831) de Giacomo Meyerbeer, en cuyo tercer acto los espectros de monjas muertas salen de sus tumbas. Se trata de una conjetura; los estudios de Switek (2025) y García Candeira (2024) no se pronuncian sobre este pasaje. El argumento se remonta a la leyenda de Roberto el Diablo, vinculada con Roberto I († 1035), duque de Normandía.

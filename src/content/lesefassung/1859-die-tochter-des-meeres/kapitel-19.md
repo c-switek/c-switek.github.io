@@ -22,7 +22,7 @@ Caminaba al azar por los jardines, nadie la guiaba en su vagabunda carrera, y co
 
 Ella seguía y seguía con el mayor afán salvando precipicios, atravesando arroyos y desgarrando sus carnes en los espinos hasta que llegó al bosque de los sauces bajo los cuales se extendía el estanque terso, limpio, tranquilo. Hermoso se presentaba el pequeño bosquecillo lleno de frescura, y en el que reinaba ese silencio no interrumpido que las primeras horas de la mañana extienden sobre los lugares destinados al reposo y la meditación.
 
-Volaban los pájaros de rama en rama, y llenaban el aire con sus cánticos de alegría; pero un himno dulcísimo hirió como aguda flecha el corazón de la pobre loca. Detúvose ésta orillas del estanque como el ciervo que pone oído atento al menor ruido que llega hasta su soledad. Los pájaros entonces, cual si quisieran regalarla con sus trinos, redoblaron su cántico con aquel estrépito y loca algazara con que ellos saludan a la nueva luz que asoma: ¡ignoraban los inocentes vanidosos que al interrumpir aquel silencio herían de muerte un corazón que les había amado cuando podía amar!
+Volaban los pájaros de rama en rama, y llenaban el aire con sus cánticos de alegría; pero un himno dulcísimo hirió como aguda flecha el corazón de la pobre loca. Detúvose esta, orillas del estanque, como el ciervo que pone oído atento al menor ruido que llega hasta su soledad. Los pájaros entonces, cual si quisieran regalarla con sus trinos, redoblaron su cántico con aquel estrépito y loca algazara con que ellos saludan a la nueva luz que asoma: ¡ignoraban los inocentes vanidosos que al interrumpir aquel silencio herían de muerte un corazón que les había amado cuando podía amar!
 
 La pobre loca estremecióse al contacto del agudo dolor que hería su alma en aquel momento, comprimió su pecho, lanzó agudos y desgarradores gritos, y llena de ira amenazó a aquellos inocentes; quiso cogerlos, destrozarlos..., pero ellos, pareciendo reírse de tan inútiles esfuerzos, levantaron su vuelo y siguieron más allá en su eterno clamoreo.
 
@@ -48,7 +48,7 @@ Ricarder le hizo entonces una seña para que guardara silencio y acercándose a 
 
 —¡Llore usted, hija mía, llore usted! Ese llanto le ha de hacer a usted mucho bien... Sepa usted, sin embargo, que aquí está bajo un techo amigo, que a su alrededor estamos personas que la aman como pudieran hacerlo aquellas por quien sin duda alguna lloráis...
 
-¡Ah! señor —contestó la enferma alzando hasta Ricarder su débil y lánguida mirada—. Yo no lloro por nadie..., yo no sé todavía por qué lloro... Aquí —añadió, señalando a la frente—, aquí falta algo, señor, y en mi memoria encuentro un tan inmenso vacío de recuerdos que parece hoy el día que empiezo a vivir... ¿Ha sido acaso este largo sueño en que he vivido hasta ahora el sueño de los sepulcros?
+—¡Ah! señor —contestó la enferma alzando hasta Ricarder su débil y lánguida mirada—. Yo no lloro por nadie..., yo no sé todavía por qué lloro... Aquí —añadió, señalando a la frente—, aquí falta algo, señor, y en mi memoria encuentro un tan inmenso vacío de recuerdos que parece hoy el día que empiezo a vivir... ¿Ha sido acaso este largo sueño en que he vivido hasta ahora el sueño de los sepulcros?
 
 —Olvide usted eso —respondió el doctor con el mismo tono cariñoso—. Bástele saber que se ha salvado de un gran peligro y que es necesario que en adelante viva sin recordar nunca lo pasado... ¡Felices los que pueden olvidar! Seres hay para quienes la memoria es un horrible tormento.
 
