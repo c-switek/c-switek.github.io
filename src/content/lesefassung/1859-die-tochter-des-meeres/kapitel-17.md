@@ -24,7 +24,7 @@ Dejaban los pájaros percibir allí sus sonoros gorjeos y el sol de la tarde, m�
 
 Venían las auras cargadas de aroma y de frescura; diríase que las aguas del estanque lanzaban sobre la naturaleza que les rodeaba su aliento frío y húmedo.
 
-La pobre enferma, pálida, el paso vacilante, la mirada vaga y ardiente, la respiración fatigosa, iba en pos de la vida que dondequiera se la veía exhuberante en todos aquellos bosques de sauces, los de tempranas flores, de acacias, de árboles frutales, cuya sombra deleitosa incitaba a la meditación y al descanso.
+La pobre enferma, pálida, el paso vacilante, la mirada vaga y ardiente, la respiración fatigosa, iba en pos de la vida que dondequiera se la veía exhuberante{3} en todos aquellos bosques de sauces, los de tempranas flores, de acacias, de árboles frutales, cuya sombra deleitosa incitaba a la meditación y al descanso.
 
 Ella seguía el camino que guiaba al estanque.
 
@@ -129,7 +129,7 @@ Die Vögel ließen dort ihr klangvolles Zwitschern vernehmen, und die Nachmittag
 
 Sanfte Winde, voll von Duft und Frische, wehten heran; man hätte meinen können, das Wasser des Teiches hauche seinen kalten, feuchten Atem über die Natur ringsum.
 
-Die arme Kranke, blass, mit unsicherem Schritt, unstetem und glühendem Blick und mühsamem Atem, ging dem Leben nach, das man überall in jenen Wäldern aus Weiden, Frühblühern, Akazien und Obstbäumen üppig sprießen sah, deren köstlicher Schatten zu Nachdenken und Ruhe einlud.
+Die arme Kranke, blass, mit unsicherem Schritt, unstetem und glühendem Blick und mühsamem Atem, ging dem Leben nach, das man überall in jenen Wäldern aus Weiden, Frühblühern, Akazien und Obstbäumen üppig sprießen sah,{3} deren köstlicher Schatten zu Nachdenken und Ruhe einlud.
 
 Sie folgte dem Weg, der zum Teich führte.
 
@@ -225,6 +225,8 @@ In der Ausgabe Zorrilla/García de Quevedo steht *Sïon* mit Trema. Sión (dt.: 
 
 [2] Zu José Zorrilla siehe Anmerkung 1 zu Kapitel IV.
 
+[3] Im Original steht „se la veía“ (mit „la“ als Akkusativobjekt, bezogen auf „la vida“); die Ausgabe der Biblioteca Virtual Miguel de Cervantes ändert dies stillschweigend in „se le veía“. Hier wird die Form des Originals beibehalten. Ebenso bleibt die originale Schreibung „exhuberante“ (heute: „exuberante“) erhalten.
+
 %%%
 [1] La cita es la primera estrofa del poema *El niño perdido* del décimo libro (*La vuelta a Nazaret*) del volumen de poesía *María. Corona poética de la Virgen. Poema religioso*, que José Zorrilla (véase la nota 1 al capítulo IV) publicó en Madrid en 1849 junto con el poeta venezolano José Heriberto García de Quevedo (cf. Ribao Pereira 2012, pp. 43–44; Switek 2016, p. 261, nota 1). Switek (2025) señala como edición contemporánea a la que Rosalía de Castro pudo tener acceso *María. Corona poética de la Virgen. Poema religioso*, Madrid: Imprenta que fue de los Operarios, bajo la dirección de D. A. Cubas, 1849 (digitalizada en la Biblioteca Virtual Miguel de Cervantes; ejemplar de la Biblioteca de la Universidad de Alicante). En ella *El niño perdido* se encuentra en la p. 247, y la primera estrofa coincide con el epígrafe.
 
@@ -233,3 +235,5 @@ El texto se inscribe en la tradición de la poesía mariana, que tiene como tema
 En la edición de Zorrilla/García de Quevedo figura *Sïon* con diéresis. Sión (en alemán, Zion) es una de las colinas sobre las que se edificó la ciudad de Jerusalén. En el contexto bíblico, Jerusalén se llama también «hija de Sión» (cf., p. ej., Juan 12, 15). En el Antiguo Testamento, Jerusalén aparece personificada como hija de Sión tanto en el papel de víctima (mujer violada y madre privada de sus hijos, cf. Jeremías 14, 5 y 16) como en el de transgresora (adúltera y prostituta, cf. Ezequiel 16 y 23). Según Switek (2025), el epígrafe, con el motivo del niño perdido y la ambivalente Sión —lugar sagrado de la promesa divina y a la vez escenario de la culpa humana y del extravío espiritual—, ofrece un marco interpretativo para el capítulo.
 
 [2] Sobre José Zorrilla, véase la nota 1 al capítulo IV.
+
+[3] En el original figura «se la veía» (con «la» como complemento directo, referido a «la vida»); la edición de la Biblioteca Virtual Miguel de Cervantes lo cambia sin advertirlo por «se le veía». Aquí se conserva la forma del original. Se mantiene también la grafía original «exhuberante» (hoy «exuberante»).
