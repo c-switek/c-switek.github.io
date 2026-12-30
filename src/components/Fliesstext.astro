@@ -1,0 +1,125 @@
+---
+// Einspaltiger deutscher Text mit Fußnoten (Vorwort, Einleitung, Bibliografie).
+// Format: Text %%% Anmerkungen. Im Text: "## Überschrift", "### Zwischenüberschrift", "> Zitat" (Block),
+// *kursiv*, [Text](url), Fußnotenmarken {n}. Anmerkungen: "[n] Text" (weitere Absätze ohne Nummer).
+interface Props {
+  text: string;
+  anmerkungen?: string;
+  eintraege?: boolean; // true = Literaturliste mit hängendem Einzug
+}
+const { text, anmerkungen = '', eintraege = false } = Astro.props;
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const kursiv = (s: string) => s.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+const links = (s: string) =>
+  s.replace(/\[([^\]]+)\]\(((?:https?:\/\/|\/)[^)\s]*)\)/g, (_m, t, u) =>
+    u.startsWith('/') ? `<a href="${u}">${t}</a>` : `<a href="${u}" rel="noopener">${t}</a>`);
+const marken = (s: string) =>
+  s.replace(/\{(\d+)\}/g, '<sup class="fn"><a id="ref-$1" href="#anm-$1" aria-label="Anmerkung $1">$1</a></sup>');
+const zeile = (s: string) => marken(links(kursiv(esc(s.trim()))));
+
+type Block = { art: 'p' | 'h2' | 'h3' | 'zitat'; html: string; id?: string };
+const bloecke: Block[] = [];
+let n2 = 0;
+for (const roh of text.trim().split(/\r?\n\s*\r?\n/)) {
+  const b = roh.trim();
+  if (!b) continue;
+  if (b.startsWith('### ')) bloecke.push({ art: 'h3', html: zeile(b.slice(4)) });
+  else if (b.startsWith('## ')) bloecke.push({ art: 'h2', html: zeile(b.slice(3)), id: `abschnitt-${++n2}` });
+  else if (b.startsWith('>')) bloecke.push({ art: 'zitat', html: b.split(/\r?\n/).map((z) => zeile(z.replace(/^>\s?/, ''))).join('<br>') });
+  else bloecke.push({ art: 'p', html: b.split(/\r?\n/).map(zeile).join('<br>') });
+}
+
+const noten: { nr: number; absaetze: string[] }[] = [];
+for (const block of anmerkungen.trim().split(/\r?\n\s*\r?\n/)) {
+  const b = block.trim();
+  if (!b) continue;
+  const m = b.match(/^\[(\d+)\]\s*([\s\S]*)$/);
+  if (m) noten.push({ nr: Number(m[1]), absaetze: [m[2].replace(/\s*\r?\n\s*/g, ' ')] });
+  else if (noten.length) noten[noten.length - 1].absaetze.push(b.replace(/\s*\r?\n\s*/g, ' '));
+}
+---
+
+<div class={`fliesstext${eintraege ? ' eintraege' : ''}`} lang="de">
+  {
+    bloecke.map((b) =>
+      b.art === 'h2' ? (
+        <h2 id={b.id} set:html={b.html} />
+      ) : b.art === 'h3' ? (
+        <h3 set:html={b.html} />
+      ) : b.art === 'zitat' ? (
+        <blockquote><p set:html={b.html} /></blockquote>
+      ) : (
+        <p set:html={b.html} />
+      ),
+    )
+  }
+
+  {
+    noten.length > 0 && (
+      <section class="anmerkungen" aria-labelledby="anmerkungen-titel">
+        <h2 id="anmerkungen-titel">Anmerkungen</h2>
+        <ol class="fussnoten">
+          {noten.map((n) => (
+            <li id={`anm-${n.nr}`} value={n.nr}>
+              {n.absaetze.map((a, i) => (
+                <p>
+                  <Fragment set:html={zeile(a)} />
+                  {i === n.absaetze.length - 1 && (
+                    <>
+                      {' '}
+                      <a class="zurueck" href={`#ref-${n.nr}`} aria-label={`Zurück zur Textstelle ${n.nr}`}>↩</a>
+                    </>
+                  )}
+                </p>
+              ))}
+            </li>
+          ))}
+        </ol>
+      </section>
+    )
+  }
+</div>
+
+<style is:global>
+  .fliesstext {
+    max-width: 44rem;
+  }
+  .fliesstext p {
+    line-height: 1.7;
+    margin: 0 0 1rem;
+  }
+  .fliesstext blockquote {
+    margin: 0 0 1rem 1.5rem;
+    padding-left: 1rem;
+    border-left: 3px solid var(--linie);
+  }
+  .fliesstext blockquote p {
+    margin: 0;
+  }
+  .fliesstext.eintraege p {
+    padding-left: 2rem;
+    text-indent: -2rem;
+  }
+  .fliesstext sup.fn {
+    font-size: 0.7em;
+    line-height: 0;
+    margin-left: 0.1em;
+  }
+  .fliesstext sup.fn a,
+  .fliesstext .zurueck {
+    text-decoration: none;
+  }
+  .fliesstext ol.fussnoten {
+    padding-left: 2rem;
+  }
+  .fliesstext ol.fussnoten li {
+    margin-bottom: 0.8rem;
+    padding-left: 0.3rem;
+  }
+  .fliesstext ol.fussnoten li p {
+    margin: 0 0 0.5rem;
+    padding-left: 0;
+    text-indent: 0;
+  }
+</style>

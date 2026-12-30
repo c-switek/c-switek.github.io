@@ -18,7 +18,6 @@ const u = d.uebersetzung;
 const { Content } = await render(werk);
 
 const leseproben = (await getCollection('leseproben')).filter((l) => l.data.werk?.id === werk.id);
-const INHALT_VORSPANN: [string, string][] = [['vorwort', 'Vorwort'], ['einleitung', 'Einleitung'], ['bibliografie', 'Bibliografie']];
 const KAPITELTITEL = ['Petri Heil!', 'Teresa', 'Emotionen', 'Esperanza', 'Vertrauen', 'Das Ufer', 'Der Sturm', 'Alberto', 'Qualen', 'Kampf', 'Wieder frei', 'Lorenzo', 'Die Flucht', 'Das Begräbnis', 'Die Wahnsinnige', 'Überraschung', 'Scheitern', 'Krise', 'Der Verstand', 'Gerechtigkeit Gottes'];
 const ROEMISCH = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX'];
 const INHALT_KAPITEL: [string, string][] = [
@@ -30,6 +29,15 @@ const lesefassung = (await getCollection('lesefassung'))
   .filter((e) => e.id.startsWith(`${werk.id}/`))
   .sort((a, b) => a.data.reihenfolge - b.data.reihenfolge);
 const online = new Set(lesefassung.map((e) => e.id.split('/').pop() as string));
+const textSeiten = lesefassung.filter((e) => e.data.typ === 'text');
+const VORSPANN_FEST: [string, string][] = [['vorwort', 'Vorwort'], ['einleitung', 'Einleitung']];
+const NACHSPANN_FEST: [string, string][] = [['bibliografie', 'Bibliografie']];
+const eintraege = (liste: typeof textSeiten, fest: [string, string][]): [string, string, boolean][] =>
+  liste.length > 0
+    ? liste.map((e): [string, string, boolean] => [e.id.split('/').pop() as string, e.data.kurztitel ?? e.data.titel, e.data.reihenfolge % 1 !== 0 || e.data.abschnitt !== undefined])
+    : fest.map(([s, t]): [string, string, boolean] => [s, t, false]);
+const INHALT_VORSPANN = eintraege(textSeiten.filter((e) => e.data.reihenfolge < 1), VORSPANN_FEST);
+const INHALT_NACHSPANN = eintraege(textSeiten.filter((e) => e.data.reihenfolge >= 100), NACHSPANN_FEST);
 
 const beschreibung =
   d.kurzbeschreibung ?? `${d.titel} (${d.originaltitel}, ${jahrText(d)}) von Rosalía de Castro.`;
@@ -83,14 +91,19 @@ const beschreibung =
             <h2>Inhaltsverzeichnis der zweisprachigen Online-Ausgabe</h2>
             <p>Original und deutsche Übersetzung, Absatz für Absatz, mit Anmerkungen. Verlinkt sind die Teile, die bereits online sind.</p>
             <ul class="lesefassung-liste">
-              {INHALT_VORSPANN.map(([slug, titel]) => (
-                <li>{online.has(slug) ? <a href={`/werke/${werk.id}/${slug}/`}>{titel}</a> : titel}</li>
+              {INHALT_VORSPANN.map(([slug, titel, unter]) => (
+                <li class={unter ? 'unterpunkt' : undefined}>{online.has(slug) ? <a href={`/werke/${werk.id}/${slug}/`}>{titel}</a> : titel}</li>
               ))}
             </ul>
             <h3><em>La hija del mar</em> – <em>Die Tochter des Meeres</em></h3>
             <ul class="lesefassung-liste">
               {INHALT_KAPITEL.map(([slug, titel]) => (
                 <li>{online.has(slug) ? <a href={`/werke/${werk.id}/${slug}/`}>{titel}</a> : titel}</li>
+              ))}
+            </ul>
+            <ul class="lesefassung-liste">
+              {INHALT_NACHSPANN.map(([slug, titel, unter]) => (
+                <li class={unter ? 'unterpunkt' : undefined}>{online.has(slug) ? <a href={`/werke/${werk.id}/${slug}/`}>{titel}</a> : titel}</li>
               ))}
             </ul>
           </section>
@@ -119,3 +132,9 @@ const beschreibung =
     </nav>
   </div>
 </BaseLayout>
+
+<style is:global>
+  .lesefassung-liste li.unterpunkt {
+    margin-left: 1.5rem;
+  }
+</style>

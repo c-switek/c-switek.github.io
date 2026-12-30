@@ -76,7 +76,9 @@ const lesefassung = defineCollection({
     titel: z.string(), // z. B. "Kapitel I. Petri Heil!"
     titelOriginal: z.string().optional(), // z. B. "Capítulo I. ¡Buena pesca!"
     kurztitel: z.string().optional(), // für Verzeichnis und Blättern, z. B. "I. Petri Heil!"
-    reihenfolge: z.number(), // 1, 2, 3 … bestimmt die Reihenfolge im Buch
+    reihenfolge: z.number(), // 1, 2, 3 … bestimmt die Reihenfolge im Buch (Vorwort/Einleitung negativ, Bibliografie ab 100)
+    typ: z.enum(['kapitel', 'text']).default('kapitel'), // 'text' = einspaltiger deutscher Text mit Fußnoten (Vorwort, Einleitung, Bibliografie)
+    abschnitt: z.string().optional(), // Überschrift der Gruppe im Inhaltsverzeichnis, z. B. "Einleitung"
     originalSprache: z.enum(['gl', 'es']).default('es'),
     uebersetzer: z.string().optional(),
     quelle: z.string().optional(), // Textgrundlage des Originals
