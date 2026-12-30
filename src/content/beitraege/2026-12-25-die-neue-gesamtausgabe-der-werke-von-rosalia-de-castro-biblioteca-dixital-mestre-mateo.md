@@ -15,7 +15,7 @@ zusammenfassung: >-
   verlässliche Textgrundlage für Forschung und Übersetzung.
 entwurf: false
 ---
-# Zur Editionsgrundlage und zu den philologischen Anforderungen einer historisch-kritischen Ausgabe
+## Zur Editionsgrundlage und zu den philologischen Anforderungen einer historisch-kritischen Ausgabe
 
 **Die Veröffentlichung einer neuen Gesamtausgabe der Werke von Rosalía de Castro ist ein begrüßenswertes Ereignis. Die Biblioteca Dixital Mestre Mateo (BDMM) hat 2026 anlässlich des 190. Geburtstags der Autorin eine sechsbändige digitale Ausgabe vorgelegt. Sie umfasst ihre galicische und spanische Lyrik, Romane, kürzere Prosatexte, Übersetzungen und Briefe. Die Texte sind frei zugänglich und werden mit eigenen Anmerkungen und einem editorischen Apparat präsentiert.**
 
