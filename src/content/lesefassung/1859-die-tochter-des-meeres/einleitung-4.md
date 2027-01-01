@@ -36,60 +36,60 @@ Das Scheitern des Putsches oder der Revolution von 1846 entpolitisiert die Strö
 Die Galicien betreffenden Themen, welche fixiert werden können, sind der aufkommende Wirtschaftsoptimismus, der im Kontrast zu dem der Emigration steht, die wieder aufkommende liberal-revolutionäre Agitation und der romantische Freiheitsmythos – beide tragen stärkere sozialistische Anklänge –, die Nation Galicien, Sprache, Literatur, Politik, Historizismus, Vaterland sowie das Phänomen des Beleidigungssyndroms.{29} Die verschiedenen Themen, die in den Diskurs über Galicien hineingetragen werden, verdeutlichen die interdiskursiven Relationen.
 
 %%%
-[1] Meine Darstellung des historischen Kontextes basiert auf folgenden Texten: Barreiro Fernández, X. R.: *Historia Contemporánea de Galicia (ss. XIX-XX). Tomo II. Historia política. Las estructuras políticas*. La Coruña 1982. S. 277-278. Künftig zitiert als: Barreiro Fernández, X. R. (1982): a.a.O., Bd. 2. Barreiro Fernández, X. R.: „Galeguismo“, in: *Gran Enciclopedia Gallega*. Santiago de Compostela, Gijón 1974 ff.; Ders.: *El levantamiento de 1846 y los orígenes del galleguismo*. Santiago de Compostela 1977; Ders. (1982): a.a.O., Bd. 2. Dieser Periodisierung und der Hervorhebung von kulturellen und politischen Phasen folgt weitestgehend auch Beramendi, Justo G.: „Os referentes nacionais en Rosalía e no primer provincialismo galego“, in: Actas... III. S. 383-384. Barreiro Fernández, X. R.: *Historia de Galicia. IV. Edad Contemporánea*. Vigo 1981. S. 329-344. Dagegen: Máiz, Ramón: *O rexionalismo galego. Organización e ideoloxía (1886-1907)*. A Coruña 1984. S. 43; Rodríguez Sánchez, Francisco: *Análise sociolóxica da obra de Rosalía de Castro*. Vigo 1988. S. 45. Barreiro Fernández verteidigt sich in: Barreiro Fernández, X. R.: „Debates ideolóxicos e políticos en Galicia no período 1846-1868“, in: Actas... III. S. 368. Weitere Einzelnachweise gebe ich an entsprechender Stelle an.
+[1] Meine Darstellung des historischen Kontextes basiert auf folgenden Texten: Barreiro Fernández 1974; 1977; 1982b, S. 277-278. Dieser Periodisierung und der Hervorhebung von kulturellen und politischen Phasen folgt weitestgehend auch Beramendi 1986, S. 383-384; Barreiro Fernández 1981, S. 329-344. Dagegen: Máiz Suárez 1984, S. 43; Rodríguez Sánchez 1988, S. 45. Barreiro Fernández verteidigt sich in: Barreiro Fernández 1986, S. 368. Weitere Einzelnachweise gebe ich an entsprechender Stelle an.
 
-[2] Barreiro Fernández, X. R. (1986): a.a.O., S. 368.
+[2] Barreiro Fernández 1986, S. 368.
 
-[3] Bernecker, Walther L.; Pietschmann, Horst: *Geschichte Spaniens: von der frühen Neuzeit bis zur Gegenwart*. Stuttgart 1993. S. 203-213 und 217-223.
+[3] Bernecker/Pietschmann 1993, S. 203-213 und 217-223.
 
-[4] Davies, C. (1987): a.a.O., S. 63-70.
+[4] Davies 1987, S. 63-70.
 
-[5] Barreiro Fernández, X. R. (1977): a.a.O., S. 71-73.
+[5] Barreiro Fernández 1977, S. 71-73.
 
-[6] Vgl.: Barreiro Fernández, X. R. (1977): a.a.O., S. 79; Barreiro Fernández, X. R.: *Historia Contemporánea de Galicia (ss. XIX-XX). Tomo II. Historia política. Las estructuras políticas*. La Coruña 1982. S. 200. Künftig zitiert als: Barreiro Fernández, X. R.: (1982): a.a.O., Bd. 3.
+[6] Vgl. Barreiro Fernández 1977, S. 79; Barreiro Fernández 1982c, S. 200.
 
-[7] Barreiro Fernández, X. R. (1977): a.a.O., S. 79.
+[7] Barreiro Fernández 1977, S. 79.
 
-[8] Zitat: Beramendi, J. G.: „Os referentes nacionais en Rosalía e no primer provincialismo galego“, in: Actas... III., S. 384.
+[8] Zitat: Beramendi 1986, S. 384.
 
-[9] Vgl.: Beramendi, J. G. (1986): a.a.O., S. 384.
+[9] Vgl. Beramendi 1986, S. 384.
 
-[10] Vgl.: Beramendi, J. G. (1986): a.a.O., S. 384.
+[10] Vgl. Beramendi 1986, S. 384.
 
-[11] Vgl.: Barreiro Fernández, X. R. (1982): a.a.O., Bd. 3. S. 288-289.
+[11] Vgl. Barreiro Fernández 1982c, S. 288-289.
 
-[12] Vgl.: Barreiro Fernández, X. R. (1982): a.a.O., Bd. 3. S. 308-310.
+[12] Vgl. Barreiro Fernández 1982c, S. 308-310.
 
-[13] Vgl.: Beramendi, J. G. (1986): a.a.O., S. 386.
+[13] Vgl. Beramendi 1986, S. 386.
 
-[14] Vgl.: Bernecker, W. L.: *Sozialgeschichte Spaniens im 19. und 20. Jahrhundert. Vom Ancien Régime zur Parlamentarischen Monarchie*. Frankfurt am Main 1990. S. 99-102.
+[14] Vgl. Bernecker 1990, S. 99-102.
 
-[15] Vgl.: Barreiro Fernández, X. R. (1982): a.a.O., Bd. 3. S. 291-294.
+[15] Vgl. Barreiro Fernández 1982c, S. 291-294.
 
-[16] Vgl. und Zitate: Beramendi, J. G. (1986): a.a.O., S. 385: sp.: „el filosofismo enciclopédico, olvidando la sociedad, borró la historia del jénero [sic!] humano“.
+[16] Vgl. und Zitate: Beramendi 1986, S. 385: sp.: „el filosofismo enciclopédico, olvidando la sociedad, borró la historia del jénero [sic!] humano“.
 
-[17] Vgl. und Zitate: Beramendi, J. G. (1986): a.a.O., S. 385.
+[17] Vgl. und Zitate: Beramendi 1986, S. 385.
 
-[18] Vgl.: Beramendi, J. G. (1986): a.a.O., S. 385-386.
+[18] Vgl. Beramendi 1986, S. 385-386.
 
-[19] Vgl.: Barreiro Fernández, X. R. (1982): a.a.O., Bd. 3. S. 360-372; Davies, C. (1987): a.a.O., S. 32-35.
+[19] Vgl. Barreiro Fernández 1982c, S. 360-372; Davies 1987, S. 32-35.
 
 [20] Die Galegisten (gal.: *galeguistas*) vertreten die Ansicht, dass Galicien bzw. die Galicier aufgrund sprachlicher, kultureller, geografischer, historischer, genetischer u.v.a. Besonderheiten eine eigenständige Nation mit Recht auf politische bzw. staatliche Autonomie seien.
 
-[21] Vgl.: Davies, C. (1987): a.a.O., S. 54-60.
+[21] Vgl. Davies 1987, S. 54-60.
 
-[22] Barreiro Fernández, X. R. (1982): a.a.O., Bd. 1. S. 349-350.
+[22] Barreiro Fernández 1982a, S. 349-350.
 
-[23] Vgl.: Barreiro Fernández, X. R. (1977): a.a.O., S. 74-80 und 139-143; Barreiro Fernández, X. R.: *Historia Contemporánea de Galicia (siglos XIX-XX). Tomo I. Historia política. Los acontecimientos políticos*. La Coruña 1982. S. 333-351. Künftig zitiert als: Barreiro Fernández, X. R. (1982): a.a.O., Bd. 1.; Barreiro Fernández, X. R. (1982): a.a.O., Bd. 2. S. 286-296; Barreiro Fernández, X. R. et al.: „Historia Política: Galicia en el siglo pasado“, in: *Los Gallegos*. Madrid 1984². S. 139-145; Davies, C. (1987): a.a.O., S. 19-33.
+[23] Vgl. Barreiro Fernández 1977, S. 74-80 und 139-143; Barreiro Fernández 1982a, S. 333-351; Barreiro Fernández 1982b, S. 286-296; Barreiro Fernández et al. 1984a, S. 139-145; Davies 1987, S. 19-33.
 
-[24] Vgl.: Barreiro Fernández, X. R. et al. (1984): a.a.O., S. 139-145.
+[24] Vgl. Barreiro Fernández et al. 1984a, S. 139-145.
 
-[25] Vgl.: Barreiro Fernández, X. R. (1977): a.a.O., S. 79; Barreiro Fernández, X. R. (1982): a.a.O., Bd. 3. S. 208; Odriozola, Antonio; Barreiro Fernández, X. R. (1992): a.a.O., S. 226.
+[25] Vgl. Barreiro Fernández 1977, S. 79; Barreiro Fernández 1982c, S. 208; Odriozola, Antonio; Barreiro Fernández 1992, S. 226.
 
-[26] Vgl.: Odriozola, Antonio; Barreiro Fernández, X. R.: *Historia de la imprenta en Galicia*. La Coruña 1992. S. 226.
+[26] Vgl. Odriozola/Barreiro Fernández 1992, S. 226.
 
-[27] Vgl.: Barreiro Fernández, X. R. (1986): a.a.O., S. 368.
+[27] Vgl. Barreiro Fernández 1986, S. 368.
 
-[28] Vgl.: Barreiro Fernández, X. R. (1986): a.a.O., S. 369.
+[28] Vgl. Barreiro Fernández 1986, S. 369.
 
-[29] Den Begriff entleihe ich in meiner deutschen Übersetzung Beramendi, der dieses Symptom als *síndrome da aldraxe* bezeichnet. Vgl.: Beramendi, J. G. (1986): a.a.O., S. 388.
+[29] Den Begriff entleihe ich in meiner deutschen Übersetzung Beramendi, der dieses Symptom als *síndrome da aldraxe* bezeichnet. Vgl. Beramendi 1986, S. 388.

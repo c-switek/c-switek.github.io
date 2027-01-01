@@ -31,18 +31,18 @@ Rosalía wird, wie bereits erwähnt, überwiegend als Lyrikerin zur Kenntnis gen
 Die Kritik siedelt Rosalías ersten Erzähltext stilistisch zwischen der Romantik und dem bald aufkommenden Realismus an. Gemeinhin werden Werke dieses Typus’ dem Kostumbrismus (sp.: *costumbrismo*) zugerechnet. Im Falle von *Die Tochter des Meeres* trägt eine solche Etikettierung der poetischen Kraft der jungen Schriftstellerin allerdings kaum Rechnung, welche sich durch ihren immer wieder zu entdeckenden impressionistischen Sprachgestus Bahn bricht, der symbolistisch-psychologische Züge trägt und somit ankündigt, dass hier eine Wegbereiterin der Moderne schreibt. Vielleicht ist Rosalía de Castros Werk auch gerade deshalb von den großen Schriftstellern Spaniens literarischer Moderne, wie z. B. Unamuno oder Azorín, verehrt und ihre Lyrik von García Lorca sogar imitiert worden.
 
 %%%
-[1] Vgl.: López, A.; Pociña, A.: *Rosalía de Castro. Documentación biográfica y bibliográfica crítica. (1837-1990)*. 3 vols. La Coruña, Madrid 1991, Bd. 1. S. 113; Davies, C.: *Rosalía de Castro no seu tempo*. Vigo 1987, S. 97.
+[1] Vgl. López/Pociña 1991, Bd. 1, S. 113; Davies 1987, S. 97.
 
-[2] Zitiert nach: López, A.; Pociña, A. (1991): a.a.O., Bd. 1. S. 20 und Carballo Calero, R.: *Estudos Rosalianos: Aspectos da vida e a obra de Rosalía de Castro*. Vigo 1979. S. 61. Übers. C.S.
+[2] Zitiert nach: López/Pociña 1991, Bd. 1, S. 20 und Carballo Calero 1979b, S. 61. Übers. C.S.
 
-[3] Vgl.: Davies, C. (1987): a.a.O., S. 168.
+[3] Vgl. Davies 1987, S. 168.
 
-[4] Zitat nach: Carballo Calero, R. (1979): a.a.O., S. 55. Übers. C.S.
+[4] Zitat nach: Carballo Calero 1979b, S. 55. Übers. C.S.
 
-[5] Vgl.: López, A.; Pociña, A. (1991): a.a.O., Bd. 1. S. 21, 134-135.
+[5] Vgl. López/Pociña 1991, Bd. 1, S. 21, 134-135.
 
-[6] Zu dieser psychoanalytischen Deutung der Novelle vgl.: Mayoral, M.: *La poesía de Rosalía de Castro*. Madrid 1974. S. 133, 306-307.
+[6] Zu dieser psychoanalytischen Deutung der Novelle vgl. Mayoral 1974, S. 133, 306-307.
 
-[7] Vgl. und Zitate: Mayoral, M. (1974): a.a.O., S. 110-132.
+[7] Vgl. und Zitate: Mayoral 1974, S. 110-132.
 
 [8] Es ist Miguel de Unamuno (1864-1936), der sowohl die Philosophie Kierkegaards als auch die Dichtung Rosalía de Castros für Spanien entdeckt hat.

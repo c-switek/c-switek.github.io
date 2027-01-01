@@ -34,36 +34,36 @@ Die von Verea y Aguiar begründete Geschichtsmythologie, die Faraldo als Fundame
 Für die Konzipierung Galiciens als Nation ist Murguías *Geschichte* eine wichtige Quelle, da in ihr schon alle Elemente vorgedacht sind, die er später im 1889 erschienenen Hauptwerk nationalistischer Programmatik *Der galicische Regionalismus* (sp.: *El Regionalismo Gallego*) zusammenfasst und dann in den nationalistischen Diskurs einführt. Nach Murguía konstituiere sich Galicien aus einer germanischen, keltisch-suebischen Rasse (sp.: *raza*), die von den Ariern abstamme, einen eigenen (National-)Charakter und natürlich durch die eigene Sprache.{17}
 
 %%%
-[1] Alonso Montero, X. (Hg.)(1974): a.a.O., S. 155.
+[1] Alonso Montero 1974, S. 155.
 
-[2] Vgl.: Alonso Montero, X. (Hg.)(1974): a.a.O., S. 158-199.
+[2] Vgl. Alonso Montero 1974, S. 158-199.
 
-[3] Naya Pérez, Juan: „Murguía y su obra poética“ (dt.: „Murguía und seine Dichtung“), in: *Boletín de la Real Academia Gallega*, XXV, 1950. S. 97: „Hemos presentado a grandes rasgos los puntos culminantes de nuestra historia política ¿Qué es de la literaria? Dolor nos cuesta decirlo; nuestra historia literaria es tan escasa como la política.“
+[3] Naya Pérez 1950, S. 97: „Hemos presentado a grandes rasgos los puntos culminantes de nuestra historia política ¿Qué es de la literaria? Dolor nos cuesta decirlo; nuestra historia literaria es tan escasa como la política.“
 
-[4] Murguía, Manuel: *Historia de Galicia*. Lugo 1865. Bd. 1. S. XXVI: „Ya se sienten, no lo dudéis, los rugidos de las hordas bárbaras, que han de destruir el soberbio imperio de la clase media, desvanecida con los triunfos de la revolución, que ya no puede contener, por más que lo pretenda. [...] Y vosotros, humildes tribus de labradores y marineros cuyas pobres viviendas acabamos de visitar, vosotros entre quienes nacimos y para quien escribimos este libro que tanto tiempo tardaréis en leer, si por ventura sale de entre vosotros el bardo misterioso que debe celebrar vuestras sencillas epopeyas, que nuestro nombre resuene en su primer verso, por el amor y compasión que os tenemos, porque somos de los que más esperan de vosotros, y porque os anunciamos siendo verdad que Dios reparte sus dones con admirable equidad, a vosotros toca imprimir un movimiento de vigor y actividad a estos pueblos decrépitos [...]. Más de una vez en el flujo y reflujo de los pueblos ha sucedido quedar dominando los que eran dominados, y esclavos los que antes se entregaban a todos los escesos [sic!] del poder.“
+[4] Murguía 1865, Bd. 1, S. XXVI: „Ya se sienten, no lo dudéis, los rugidos de las hordas bárbaras, que han de destruir el soberbio imperio de la clase media, desvanecida con los triunfos de la revolución, que ya no puede contener, por más que lo pretenda. [...] Y vosotros, humildes tribus de labradores y marineros cuyas pobres viviendas acabamos de visitar, vosotros entre quienes nacimos y para quien escribimos este libro que tanto tiempo tardaréis en leer, si por ventura sale de entre vosotros el bardo misterioso que debe celebrar vuestras sencillas epopeyas, que nuestro nombre resuene en su primer verso, por el amor y compasión que os tenemos, porque somos de los que más esperan de vosotros, y porque os anunciamos siendo verdad que Dios reparte sus dones con admirable equidad, a vosotros toca imprimir un movimiento de vigor y actividad a estos pueblos decrépitos [...]. Más de una vez en el flujo y reflujo de los pueblos ha sucedido quedar dominando los que eran dominados, y esclavos los que antes se entregaban a todos los escesos [sic!] del poder.“
 
-[5] Vgl.: Davies, C. (1987): a.a.O., S. 185.
+[5] Vgl. Davies 1987, S. 185.
 
-[6] Murguía, M.: „Crónica general“, in: *Crónica de Ambos Mundos*, 10. Juli 1861. Zitat nach: Davies, C. (1987): a.a.O., S. 185: „deseo innato de un bien superior, igual y eterno, como no puede ofrecerle el mundo, y que por eso amó siempre abandonar las realidades de la vida y refugiarse en el tranquilo puerto de su patria eternal“.
+[6] Murguía, M.: „Crónica general“, in: *Crónica de Ambos Mundos*, 10. Juli 1861. Zitat nach: Davies 1987, S. 185: „deseo innato de un bien superior, igual y eterno, como no puede ofrecerle el mundo, y que por eso amó siempre abandonar las realidades de la vida y refugiarse en el tranquilo puerto de su patria eternal“.
 
-[7] Vgl.: Davies, C. (1987): a.a.O., S. 185.
+[7] Vgl. Davies 1987, S. 185.
 
-[8] Murguía, M.: „Olivia“, in: *El Museo Universal*. 1. Mai 1859. S. 78. Zitat nach: Davies, C. (1987): a.a.O., S. 186: „de todo dudaba en teoría y en práctica amaba todo, creía en todo [...], su duda y su creencia nacían del sentimiento del momento [...]. No tenía ningún sistema fijo [...], soñaba en el amor como en la única felicidad de la tierra“. García Martí, V. (1960⁴): a.a.O., S. 58-59 zitiert ebenfalls einen Textausschnitt. In der Auflistung der Veröffentlichungen Castros und Murguías zu Lebzeiten beider von Odriozola, Antonio: „Las ediciones de Rosalía de Castro y de su esposo en vida de ambos“, in: Actas... I. S. 93-96 wird ein Roman mit diesem Titel nicht aufgeführt.
+[8] Murguía, M.: „Olivia“, in: *El Museo Universal*. 1. Mai 1859. S. 78. Zitat nach: Davies 1987, S. 186: „de todo dudaba en teoría y en práctica amaba todo, creía en todo [...], su duda y su creencia nacían del sentimiento del momento [...]. No tenía ningún sistema fijo [...], soñaba en el amor como en la única felicidad de la tierra“. García Martí 1960, S. 58-59 zitiert ebenfalls einen Textausschnitt. In der Auflistung der Veröffentlichungen Castros und Murguías zu Lebzeiten beider von Odriozola 1986, S. 93-96 wird ein Roman mit diesem Titel nicht aufgeführt.
 
-[9] Vgl.: Davies, C. (1987): a.a.O., S. 186.
+[9] Vgl. Davies 1987, S. 186.
 
-[10] Murguía, M.: „El último recuerdo“ (dt.: „Die letzte Erinnerung“), in: *El Museo Universal*. 29. September 1860. S. 320. Zitat nach: Davies, C. (1987): a.a.O., S. 186: „[A]nimado del más grande y santo amor por su patria [...], caminaba delante de las huestes populares.“
+[10] Murguía, M.: „El último recuerdo“ (dt.: „Die letzte Erinnerung“), in: *El Museo Universal*. 29. September 1860. S. 320. Zitat nach: Davies 1987, S. 186: „[A]nimado del más grande y santo amor por su patria [...], caminaba delante de las huestes populares.“
 
-[11] Vgl.: Davies, C. (1987): a.a.O., S. 186.
+[11] Vgl. Davies 1987, S. 186.
 
-[12] Alonso Montero, X. (Hg.) (1974): a.a.O., S. 157: „Los hombres todos tenemos siempre una madre a quien debemos amar y venerar: esta madre es la PATRIA.“
+[12] Alonso Montero 1974, S. 157: „Los hombres todos tenemos siempre una madre a quien debemos amar y venerar: esta madre es la PATRIA.“
 
-[13] Vgl.: García Martí, V. (1960⁴): a.a.O., S. 93-97; Machado da Rosa, Alberto (1954): a.a.O., S. 185-213.
+[13] Vgl. García Martí 1960, S. 93-97; Machado da Rosa 1954, S. 185-213.
 
-[14] Vgl.: Barreiro Fernández, X. R. (1982): a.a.O., Bd. 3. S. 286.
+[14] Vgl. Barreiro Fernández 1982c, S. 286.
 
-[15] Vgl.: Barreiro Fernández, X. R. (1982): a.a.O., Bd. 3. S. 300-302.
+[15] Vgl. Barreiro Fernández 1982c, S. 300-302.
 
-[16] Vgl.: Rodríguez Sánchez, F. (1988): a.a.O., S. 74-75, 87.
+[16] Vgl. Rodríguez Sánchez 1988, S. 74-75, 87.
 
-[17] Vgl.: Barreiro Fernández, X. R. (1982): a.a.O., Bd. 3. S. 303-304.
+[17] Vgl. Barreiro Fernández 1982c, S. 303-304.

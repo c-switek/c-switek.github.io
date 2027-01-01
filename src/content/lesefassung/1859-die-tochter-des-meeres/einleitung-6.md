@@ -22,40 +22,40 @@ Von Rosalía de Castro sind ein kastilisches Gedicht und fünf galicische Gedich
 Das seit 1861 von provinzialistisch-progressistischen Kreisen des Bürgertums geschaffene äußerst positive Klima dem Galicischen gegenüber motiviert sicherlich auch die weiteren Veröffentlichungen auf Galicisch. Antonio de la Iglesia selbst gibt noch 1862 die Anthologie *Mosaico* (dt.: *Mosaik*) heraus.{18} Im Erscheinungsjahr von Rosalía de Castros *Cantares gallegos* (dt.: *Galicische Lieder*), mit denen die galicische Literaturgeschichte im Allgemeinen das *Rexurdimento* (s.o.) beginnen lässt, ediert er das *Diccionario gallego-castellano* (dt.: *Wörterbuch Galicisch-Kastilisch*) von Francisco Javier Rodríguez. 1864 veröffentlicht Francisco Mirás bereits ein Kompendium galicisch-kastilischer Grammatik (sp.: *Compendio de gramática gallega-castellana*). José María Posadas publiziert 1865 seine größtenteils auf Galicisch geschriebenen *Poesías* (dt.: *Gedichte*). 1868 erscheinen die erste Galicische Grammatik von Juan Antonio Saco y Arce und die Anthologie *Die galicische Sprache* (sp.: *El habla gallega*) von Juan Cuveiro Piñol.{19}
 
 %%%
-[1] Vgl.: Barreiro Fernández, X. R. (1986): a.a.O., S. 369-370: „las ventajas que proporciona el ser parte de un gran pueblo son inmensas, ... esas nacionalidades en miniatura se esfuerzan por pegarse a otros pueblos... no queremos pues para Galicia lo que se indica... lo decimos con orgullo, somos antes españoles que gallegos“.
+[1] Vgl. Barreiro Fernández 1986, S. 369-370: „las ventajas que proporciona el ser parte de un gran pueblo son inmensas, ... esas nacionalidades en miniatura se esfuerzan por pegarse a otros pueblos... no queremos pues para Galicia lo que se indica... lo decimos con orgullo, somos antes españoles que gallegos“.
 
-[2] Vgl. und Zitat: Barreiro Fernández, X. R. (1986): a.a.O., S. 369-370.
+[2] Vgl. und Zitat: Barreiro Fernández 1986, S. 369-370.
 
-[3] Odriozola, A.; Barreiro Fernández, X. R. (1992): a.a.O., S. 348.
+[3] Odriozola/Barreiro Fernández 1992, S. 348.
 
-[4] Vgl.: Martínez González, Xurxo: „Juan Compañel Rivas (1829-1897). Alén do editor do Rexurdimento“, in: *Grial*, 195, 2012. S. 106–117.
+[4] Vgl. Martínez González 2012, S. 106–117.
 
-[5] Vgl.: Davies, C. (1987): a.a.O., S. 165. Als *Rexurdimento* (s.o.) wird in der Geschichte Galiciens die literarische und kulturpolitische Bewegung des 19. Jahrhunderts bezeichnet, welche sich in erster Linie dafür einsetzt, dass die galicische Sprache als Literatursprache wieder Anerkennung findet. Rosalía de Castros Werke *Cantares Gallegos – Galicische Lieder* (1863) und *Follas Novas – Junge Blätter* (1880) gelten als literarische Hauptwerke des *Rexurdimento* (s.o.) und kennzeichnen den Beginn der modernen galicischen Literatur. Der Begriff dient auch der Epochenbezeichnung.
+[5] Vgl. Davies 1987, S. 165. Als *Rexurdimento* (s.o.) wird in der Geschichte Galiciens die literarische und kulturpolitische Bewegung des 19. Jahrhunderts bezeichnet, welche sich in erster Linie dafür einsetzt, dass die galicische Sprache als Literatursprache wieder Anerkennung findet. Rosalía de Castros Werke *Cantares Gallegos – Galicische Lieder* (1863) und *Follas Novas – Junge Blätter* (1880) gelten als literarische Hauptwerke des *Rexurdimento* (s.o.) und kennzeichnen den Beginn der modernen galicischen Literatur. Der Begriff dient auch der Epochenbezeichnung.
 
-[6] Vgl.: Carballo Calero, R. (1975): a.a.O., S. 112, 141; Barreiro Fernández, X. R. (1982): a.a.O., Bd. 1. S. 360; Davies, C. (1987): a.a.O., S. 49.
+[6] Vgl. Carballo Calero 1975, S. 112, 141; Barreiro Fernández 1982a, S. 360; Davies 1987, S. 49.
 
-[7] Vgl.: Bozzo, Alfonso: *Intelectuais e galeguismo*. Madrid 1977. S. 18-25.
+[7] Vgl. Bozzo 1977, S. 18-25.
 
-[8] Vgl.: Rodríguez Sánchez, F. (1988): a.a.O., S. 64-65.
+[8] Vgl. Rodríguez Sánchez 1988, S. 64-65.
 
-[9] Vgl.: Carballo Calero, R. (1975): a.a.O., S. 71-72.
+[9] Vgl. Carballo Calero 1975, S. 71-72.
 
-[10] Vgl.: Carballo Calero, R. (1975): a.a.O., S. 84-85.
+[10] Vgl. Carballo Calero 1975, S. 84-85.
 
-[11] Vgl.: Rodríguez Sánchez, F. (1988): a.a.O., S. 65.
+[11] Vgl. Rodríguez Sánchez 1988, S. 65.
 
-[12] Basilio Losada Castro meint, dass das galicische Bürgertum im Vergleich zum katalanischen und baskischen Bürgertum zu schwach ausgebildet sei, um das *Rexurdimento* (s.o.) als diskurstragendes Element zu protegieren und zu fördern. Vgl.: Losada Castro, Basilio: „La Literatura“, in: Barreiro Fernández, X. R. et al.: *Los Gallegos*. Madrid 1976. S. 261-262.
+[12] Basilio Losada Castro meint, dass das galicische Bürgertum im Vergleich zum katalanischen und baskischen Bürgertum zu schwach ausgebildet sei, um das *Rexurdimento* (s.o.) als diskurstragendes Element zu protegieren und zu fördern. Vgl. Losada Castro 1984, S. 261-262.
 
-[13] Es ist anzunehmen, dass Castro im Juli 1861 in Madrid lebt, da ein auf den 6. Juli 1861 datierter Brief an sie von ihrem Onkel José María de Castro überliefert ist. Vgl.: Naya Pérez, Juan: *Inéditos de Rosalía de Castro*. Santiago de Compostela 1953. S. 100-101. Vgl. dagegen Davies C. (1987): a.a.O., S. 169-170, die demgegenüber eine aktive Teilnahme des Ehepaares konstruiert.
+[13] Es ist anzunehmen, dass Castro im Juli 1861 in Madrid lebt, da ein auf den 6. Juli 1861 datierter Brief an sie von ihrem Onkel José María de Castro überliefert ist. Vgl. Naya Pérez 1953, S. 100-101. Vgl. dagegen Davies 1987, S. 169-170, die demgegenüber eine aktive Teilnahme des Ehepaares konstruiert.
 
-[14] López Cortón, Don José Pascual (Hg.): *Álbum de la Caridad. Juegos Florales de La Coruña en 1861, seguido de un mosaico poético de nuestros vates gallegos contemporáneos*. Coruña, Imprenta del Hospicio provincial á cargo de D. Mariano M. y Sancho, 1862. Künftig zitiert als *Album de la Caridad*. Castro veröffentlichte dort: ¡Mi madre! [«¡Ay! cuando los hijos mueren...»], S. 271-272; Adiós que eu voume [«Miña terra, miña terra...»], S. 278-279; Castilla [«Cando foi iba sorindo»], S. 282-283; O cravel negro [«Quíxete tanto, meniña...»], S. 459-460; A romaría da Barca [«¡Cánta gente... canta gente»], S. 464-467; ¡Terra, a miña! [«Sin ela vivir non podo...»], S. 471-473.
+[14] López Cortón 1862 (*Álbum de la Caridad*). Castro veröffentlichte dort: ¡Mi madre! [«¡Ay! cuando los hijos mueren...»], S. 271-272; Adiós que eu voume [«Miña terra, miña terra...»], S. 278-279; Castilla [«Cando foi iba sorindo»], S. 282-283; O cravel negro [«Quíxete tanto, meniña...»], S. 459-460; A romaría da Barca [«¡Cánta gente... canta gente»], S. 464-467; ¡Terra, a miña! [«Sin ela vivir non podo...»], S. 471-473.
 
-[15] Vgl. u.a.: Barreiro Fernández, X. R. (1986): a.a.O., S. 370; Beramendi, J. G. (1986): a.a.O., S. 390-394.
+[15] Vgl. u.a.: Barreiro Fernández 1986, S. 370; Beramendi 1986, S. 390-394.
 
-[16] López, Aurora; Pociña, Andrés: *Rosalía de Castro. Documentación biográfica y bibliográfica crítica*. 3 vols. Vol. I + II La Coruña, Madrid 1991; vol. III La Coruña, Madrid 1993. Bd. 1. S. 134, 145-150. López und Pociña können in den Kapiteln zur Rezeptionsgeschichte zu Lebzeiten Castros keine Quellenangabe bezüglich ihrer ersten galicischen Veröffentlichungen in Galicien aufführen.
+[16] López/Pociña 1991, Bd. 1, S. 134, 145-150. López und Pociña können in den Kapiteln zur Rezeptionsgeschichte zu Lebzeiten Castros keine Quellenangabe bezüglich ihrer ersten galicischen Veröffentlichungen in Galicien aufführen.
 
-[17] *Álbum de la Caridad*. S. XLVII-XLVIII: „[...] Este certamen es muy diverso del general que en el año último se celebró en Madrid y en el que si la Galicia literaria concurrió, ignoramos qué aliento pudo sacar de la pelea. Esta no es una fiesta universal aún. Es una solemnidad puramente doméstica, con objeto de cultivar lo que únicamente así puede lograr cultivo [...] La junta [...] insistió en la adopción de temas en su mayoría peculiares a nuestro país gallego, y en la complacencia... por el habla en que el rey don Alfonso el Sabio compuso sus «Cantigas», Añón sus «Recordos de infancia» [...]. Si la junta lo dispusiese de otra manera, tendríamos razón para preguntarle: ¿es ahora una necesidad, la más urgente de la nación el desarrollo de la literatura o del habla castellana...? No, no lo es; y de aquí [...] que nuestra junta preparatoria haya mirado al gallego con la predilección natural.“
+[17] López Cortón 1862, S. XLVII-XLVIII: „[...] Este certamen es muy diverso del general que en el año último se celebró en Madrid y en el que si la Galicia literaria concurrió, ignoramos qué aliento pudo sacar de la pelea. Esta no es una fiesta universal aún. Es una solemnidad puramente doméstica, con objeto de cultivar lo que únicamente así puede lograr cultivo [...] La junta [...] insistió en la adopción de temas en su mayoría peculiares a nuestro país gallego, y en la complacencia... por el habla en que el rey don Alfonso el Sabio compuso sus «Cantigas», Añón sus «Recordos de infancia» [...]. Si la junta lo dispusiese de otra manera, tendríamos razón para preguntarle: ¿es ahora una necesidad, la más urgente de la nación el desarrollo de la literatura o del habla castellana...? No, no lo es; y de aquí [...] que nuestra junta preparatoria haya mirado al gallego con la predilección natural.“
 
-[18] Carballo Calero, Ricardo: „Castellano y gallego en el ‚álbum de la caridad‘“, in: *Anuario de la Sociedad Española de Literatura General y Comparada*, Bd. II (1979), S. 33-37.
+[18] Vgl. Carballo Calero 1979a, S. 33-37.
 
-[19] Vgl.: Carballo Calero, R. (1975): a.a.O., S. 69, 95-96, 100, 107, 121; Davies, C. (1987): a.a.O., S. 224.
+[19] Vgl. Carballo Calero 1975, S. 69, 95-96, 100, 107, 121; Davies 1987, S. 224.

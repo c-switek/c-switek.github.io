@@ -17,39 +17,39 @@ Der Anfang der Novelle entbehrt einer distanzierten Ordnung des Erzählten durch
 
 Charakteristische Erzählerkommentare, die Rosalías Ehemann Manuel Murguía auch in seiner Erzählung *Olivia* verwendet, sind Verweise und Vergleiche mit literarischen Autoritäten:
 
-> ―Ruhe! ―dröhnte eine kräftige Stimme, die wie eine Viehglocke klang und das Lärmen bezwang, so als sei es die Stimme Jupiters, von welcher der göttliche Dichter Homer berichtet, dass sie sogar die Stürme besänftigte―. (Kapitel I. Petri Heil!).
+> »Ruhe!«, unterbrach spöttisch eine kräftige Stimme, die das Gejohle übertönte, wie die Stimme Jupiters, von dem Homer, der göttliche Dichter, sagt, dass er die Stürme besänftigte. (Kapitel I. Petri Heil!).
 
 Auch findet man moralisierende Bemerkungen:
 
-> Wäre sie in anderen Zeiten geboren worden, wäre sie wahrscheinlich der Stolz ihres Jahrhunderts, [...], aber in diesen unseren Zeiten, in denen der Positivismus den Genius tötet und sich die Dichtkunst in Samt und Seide zu kleiden hat, damit sie einen Platz in der Gesellschaft findet, bekam die arme Fischerin keinen weiteren Halt als die Einsamkeit, die sie umgab und keine weitere Stütze als die ihres eigenen Verstandes. (Kapitel V. Vertrauen).
+> Wäre sie in früheren Zeiten geboren worden, träte sie vielleicht als Stolz ihres Jahrhunderts auf […]; aber in unseren Zeiten, in denen der Positivismus das Genie tötet und die Dichtung sich in Samt hüllen muss, um Platz in der Gesellschaft zu finden, musste die arme Fischerin, ohne anderen Halt als die Einsamkeit, die sie umgab, und ohne andere Bildung als die ihres eigenen Verstandes […]. (Kapitel V. Vertrauen).
 
 Wie in *Lieders* werden häufig Interjektion und rhetorische Frage verwendet, um die Aufmerksamkeit des Lesers zu wecken. Dadurch wird aber auch der Erzählfaden zerrissen und die Aufmerksamkeit stattdessen auf das Erzähl-Ich gelenkt:
 
-> Oh! Gerechter Gott! Rächer der Schwachen und Bedürftigen! Warum erhebst du dich nicht gegen die Reichen und Mächtigen, welche die Frau so sehr unterdrücken, die ihr Fußfesseln anlegen, die schwerer wiegen als die der Burgverliese, und die noch nicht einmal zulassen, dass sie über ihr Unglück klagen? (Kapitel IX. Qualen).
+> Oh! Herr der Gerechtigkeit! Arm der Schwachen und der Armen! Warum erhebst du dich nicht gegen die Reichen und Mächtigen, die die Frau so unterdrücken, die ihr Fesseln anlegen, viel schwerer als die der Kerker, und die ihr nicht einmal erlauben, über ihr Unglück zu klagen? (Kapitel IX. Qualen).
 
 Durch den unterbrochenen Handlungsverlauf scheint das Geäußerte als außerhalb des Geschilderten angesiedelt zu sein und die Individualität des Erzähl-Ich hindurchzuschimmern:
 
-> Männer, die ihr euer Leben im verzehrenden Feuer der Politik verschwendet! Ihr jungen Männer mit eurer glühenden Einbildungskraft und eurem noch glühenderen Glauben! Ihr großmütigen Seelen, die ihr von so vielen Wohltaten für diese traurige Menschheit träumt, arme Engel, die Gott zur Erde sandte, um ihr Martyrium zu erleiden! Sprecht nicht diese hohlen Worte aus, Zivilisation, Freiheit! Nein, sprecht sie nicht aus. Schaut auf Esperanza und sagt mir dann, was eure Zivilisation ist, was eure Freiheit ist! (Kapitel IX. Qualen).
+> Männer, die ihr euer Leben im verzehrenden Feuer der Politik verschwendet, junge Männer von glühender Einbildungskraft und noch glühenderem Glauben, großmütige Seelen, die ihr für diese traurige Menschheit so viele Wohltaten erträumt, arme Engel, die Gott zur Erde sendet, um das Martyrium zu erleiden: Sprecht diese hohlen Worte nicht aus, Zivilisation, Freiheit! Nein, sprecht sie nicht aus! Schaut auf Esperanza und sagt mir dann, was eure Zivilisation ist, was eure Freiheit! (Kapitel IX. Qualen).
 
 Das Erzähl-Ich durchbricht so die Grenzen der Fiktion, wenn es sozial komplizierte Themen wie die Stellung der Waisenkinder, wofür hier Esperanza die Stellvertreterfigur ist, behandelt, was mit Rosalías eigener Biographie erklärt werden könnte, da sie ja quasi vaterlos aufwächst.{8} Im letzten Kapitel der Novelle wird deshalb auch die Erzählsituation weitestgehend durchbrochen, indem die erste Person Singular explizit in der Dialogform zwischen den sich suchenden Figuren Teresa und Esperanza verwendet wird: „Ich suche dich“.
 
 Possessivpronominale Wendungen wie die von „unsere Augen“ erzeugen eine Unmittelbarkeit des Erzählten und ziehen den Leser mit in die Perspektive des Erzähl-Ich hinein; so z. B. bei der Beschreibung Esperanzas:
 
-> Man bekam den Eindruck, dass der Wind sie mit seinem leichten und kühlen Hauch zu entführen drohte, so als ob sie ein luftiger Geist sei, der von einem Augenblick zum anderen vor unseren Augen entsteht und vergeht. (Kapitel X. Kampf).
+> Die frische Luft, die von Zeit zu Zeit durch die noch immer offenen Fenster hereindrang – wir wissen nicht, ob aus Nachlässigkeit –, bewegte ihren weiten, wallenden Schlafrock und die Locken ihres Haars und schien sie mit ihrem leichten, kalten Hauch entführen zu wollen, als wäre sie ein luftiger Geist, einer von jenen, die sich vor unseren Augen in einem Augenblick bilden und wieder verflüchtigen. (Kapitel X. Kampf).
 
 %%%
-[1] Mayoral, M. „La voz del narrador desde La hija del mar a El primer loco: un largo camino hacia la objetividad narrativa“, in: *Actas do Congreso Internacional de Estudios Sobre Rosalía de Castro e o seu tempo: Santiago, 15-20 de xullo de 1985* / [organizado polo] Consello da Cultura Galega [e a] Universidade de Santiago de Compostela. Santiago de Compostela 1986. 3. Bde. Künftig zitiert als „Actas...“ plus Bandnummer in Römischer Zahl: Actas...I, S. 342. Mayoral stellt die Namensübereinstimmung mit Castros Mutter fest und will Esperanza parallel dazu als Castros figürliches Spiegelbild verstanden wissen. Ich meine, dass Castro zwar biographische Elemente literarisch verarbeitet, aber dabei kein Spiegelbild ihres eigenen Lebens konstruiert.
+[1] Vgl. Mayoral 1986, S. 342. Mayoral stellt die Namensübereinstimmung mit Castros Mutter fest und will Esperanza parallel dazu als Castros figürliches Spiegelbild verstanden wissen. Ich meine, dass Castro zwar biographische Elemente literarisch verarbeitet, aber dabei kein Spiegelbild ihres eigenen Lebens konstruiert.
 
-[2] Dass Teresa und Alberto ein Ehepaar sind, übergeht Davies in ihrer Analyse. Vgl.: Davies, C. (1987): a.a.O., S. 112-113.
+[2] Dass Teresa und Alberto ein Ehepaar sind, übergeht Davies in ihrer Analyse. Vgl. Davies 1987, S. 112-113.
 
-[3] Mayoral, M.: „La voz del narrador desde La hija del mar a El primer loco: un largo camino hacia la objetividad narrativa“, in: Actas... I, S. 343; auch Rodríguez, F.: „A dialéctica da historia e a obra de Rosalía de Castro (Patriotismo, populismo e socialismo utópico)“, in: Actas... III, S. 420, charakterisiert eine „narradora omnisciente“.
+[3] Mayoral 1986, S. 343; auch Rodríguez Sánchez 1986, S. 420, charakterisiert eine „narradora omnisciente“.
 
-[4] Begriff nach: Stanzel, F. K.: *Theorie des Erzählens*. Göttingen 1985³, S. 89-95.
+[4] Begriff nach: Stanzel 1985, S. 89-95.
 
-[5] Vgl.: Stanzel, F. K. (1985³): a.a.O., S. 221-223.
+[5] Vgl. Stanzel 1985, S. 221-223.
 
-[6] Vgl.: Barthes, Roland: *S/Z*. Frankfurt/Main 1976. S. 71-72, 98-99.
+[6] Vgl. Barthes 1976, S. 71-72, 98-99.
 
-[7] Vgl.: Barthes, R. (1976): a.a.O., S. 190.
+[7] Vgl. Barthes 1976, S. 190.
 
-[8] Vgl.: Mayoral, M. (1986): a.a.O., S. 342.
+[8] Vgl. Mayoral 1986, S. 342.

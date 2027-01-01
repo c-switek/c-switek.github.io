@@ -28,11 +28,11 @@ Im Vorwort des ersten Bandes seiner 1865 veröffentlichten *Geschichte Galiciens
 
 Die Themen, welche sich in der Zeit zwischen 1846 und 1868 um Galicien drehen, gelangen trotz aller ideologiepolitischen Tendenzen nicht zu einer politischen Formation, welche die Missstände nicht nur benennt, sondern auch Forderungen formuliert und durchgesetzt hätte. Politische Forderungen kommen erst nach der Septemberrevolution auf, wo allerdings viele der intellektuellen Vordenker des Galegismus, so auch Murguía, den Anschluss zu den diskurstragenden Organen verlieren. Castro nimmt also schon in ihrem ersten großen Erzähltext das Beleidigungssyndrom auf und versucht, wie Pintos, dagegen anzuschreiben. Ihre Versuche, den Lesern Unbekanntes zu erklären, belegt z. B. die Fußnote im zweiten Kapitel zu „campanarios“ (dt.: „Glockentürme“). Darüber hinaus scheint Rosalía de Castro dabei nach Objektivität zu streben, wenn sie z. B. besagte Region, die der tatsächlich vielen Unglücke wegen *Costa da Morte* (dt.: Todesküste) heißt, in ihrer sprichwörtlichen Gefährlichkeit des Meeres für die Seefahrt beschreibt:
 
-> Zahlreiche Schiffe und Boote sind dort schon ein Spielball der aufgebrachten Wellen geworden; sie verschwanden plötzlich und so leicht wie eine Feder von der Wasseroberfläche, ohne dass das Meer auch nur den kleinsten Teil von ihnen zurück an den Strand werfen sollte, der später vom vorbeigezogenen Sturm und dem traurigen Schiffbruch gezeugt hätte. (Kapitel II. Teresa).
+> Zahlreiche Schiffe sind dort ein Spielball der erzürnten Wellen gewesen und verschwanden in einem Augenblick wie eine leichte Feder von der Wasseroberfläche, ohne dass das Meer den kleinsten Überrest an den Strand geworfen hätte, der später vom vergangenen Sturm und dem traurigen Schiffbruch Zeugnis abgelegt hätte. (Kapitel II. Teresa).
 
 Ein weiterer Versuch der Dignifikation Galiciens ist die Beschwörung der außergewöhnlichen Landschaft,{15} die zwar in Europa unbekannt sei, aber trotzdem würdig der Beschreibung durch die hervorragendsten Dichter, die, würden sie die Region nur kennen, zu grandiosen Werken inspiriert werden könnten:
 
-> Es war der abgelegenste und unwegsamste Ort der ganzen Gegend. Dennoch besitzt er eine spröde Schönheit, die es verdient, von Hoffmann beschrieben zu werden und die vielleicht nur von trübsinnigen Charakteren oder überspannten Phantasien als angenehm empfunden wird. Wenn der großartige Dichter Byron, der zweifellos zu den Besten dieses Jahrhunderts zählt, seinen kühnen und durchdringenden Blick auf dem blanken Kap von Finisterre hätte ruhen lassen, würden wir heute vielleicht ein Bild davon besitzen, – am besten in seinem *Manfred* oder in irgendeinem anderen seiner durch den klaren Himmel Griechenlands inspirierten, grandiosen Werke –, ein Bild, in welchem er der Welt zeigen würde, dass es in dieser vergessenen Ecke Europas Landschaften gibt, die es verdient haben, von dem größten aller Dichter beschrieben zu werden. (Kapitel II. Teresa).
+> Dieser Ort, der abgelegenste und wildeste der ganzen Gegend, besitzt eine gewisse raue Schönheit, die es verdient, von Hoffmann beschrieben zu werden, und die vielleicht nur trübsinnigen Charakteren oder überspannten Phantasien angenehm sein kann. Hätte Byron, dieser große Dichter, zweifellos der erste dieses Jahrhunderts, seinen durchdringenden und kühnen Blick auf das nackte Kap von Finisterre ruhen lassen, hätten wir heute vielleicht ein weiteres Gemälde in seinem *Manfred* oder in einer jener grandiosen Schöpfungen, die unter dem heiteren Himmel Griechenlands entstanden sind, und er würde der Welt zeigen, dass es in diesem vergessenen Winkel Europas Landschaften gibt, die es verdienen, von dem größten aller Dichter beschrieben zu werden. (Kapitel II. Teresa).
 
 March suggeriert, dass Castro mit der Figur der Teresa eine Symbolfigur für Galicien geschaffen habe, wenn sie sagt: „Teresa repräsentiert möglicherweise das einsame, aber schöne Galicien“.{16} Tatsächlich wird im zweiten Kapitel, das die Überschrift „Teresa“ trägt, eine Verbindung zwischen der literarischen Figur und der beschriebenen galicischen Küstenlandschaft bei Muxía suggeriert, worauf die Nennung des dort befindlichen Sanktuariums *Nuestra Señora de la Barca* (dt.: Unsere liebe Frau vom Nachen) sowie die Nennung des weiter westlich liegenden Ortes „Finisterre“ verweisen. Muxía ist der Ort, wo das Leben der Figur Teresa in der Landschaft entwickelt werden soll:
 
@@ -40,53 +40,49 @@ March suggeriert, dass Castro mit der Figur der Teresa eine Symbolfigur für Gal
 
 Wiederum um Objektivität bemüht wird der Charakter der Landschaften Galiciens, besonders im Vergleich zu denen Spaniens, als „desolados y tristes“ (dt.: „traurigen, tief betrübten Ufer“, Kapitel XIII.) dargestellt, weshalb gerade der besondere Landschaftscharakter Muxías in Einklang steht: „Und sie harmonierte auf ganz erstaunliche Weise mit dem Charakter des Findelkinds [also mit Teresa], das nur Einsamkeit und ruheloses Leben gewohnt war.“ (Kapitel II. Teresa). Und trotz aller Traurigkeit genoss sie diese außergewöhnliche Natur. Rosalía de Castro gelingt das Verschmelzen der Figur Teresa mit einem besonderen Teil des beschriebenen Ortes, dem tatsächlich existierenden ‚singenden‘ oder ‚heiligen Stein‘, der synekdochisch als *pars pro toto*{17} für die Region gesetzt wird:
 
-> Teresa war zu dem dort sogenannten heiligen Stein gegangen, der, während er sich bedächtig in rhythmischer Bewegung hin und her wiegt, ein dumpfes, metallisches Geräusch erzeugt, das man weithin hören kann.
->
-> In der Umgebung herrschte die tiefste Stille, doch konnte man klar und deutlich dieses eigenartige Geräusch wahrnehmen. Teresa stand oben auf dem geheimnisumwitterten Stein, die Zipfel ihres weißen Kopftuches, welches ihre vom Wind zerzausten Haare zusammenhielt, flatterten in der Luft; sie blickte auf das Meer und hielt die Arme weit auseinander gestreckt, so dass sie einer erhabenen, von den Wellen heraufbeschworenen Schöpfung glich, so weiß wie Meeresschaum und unglaublich schön.
->
-> Der Felsen schaukelte lange Zeit hin und her, bis er nach und nach immer langsamer wurde und schließlich wieder völlig regungslos dalag. Teresa erstarrt gleichsam und ihr Blick haftet beharrlich am Horizont. Sie schien angestrengt einen weißen Punkt zu suchen, der sich kaum von dem sich dort ausbreitenden Nebel unterschied. (Kapitel II. Teresa).
+> Teresa war zu dem dort am felsigen Ufer liegenden, sogenannten heiligen Stein gegangen, der, während er sich bedächtig in rhythmischer Bewegung hin und her wiegt, ein dumpfes, metallisches Geräusch erzeugt, das man weithin hören kann. Ringsum herrschte tiefste Stille, die das seltsame Geräusch noch deutlicher vernehmen ließ, und Teresa, die oben auf jenem geheimnisvollen Stein stand, die Zipfel des weißen Tuches flatternd, das ihr vom Wind bewegtes Haar zusammenhielt, den Kopf zum Meer gewandt und die Arme hingebungsvoll ausgestreckt, schien eine erhabene, aus dem Schaum heraufbeschworene Schöpfung, weiß wie dieser und schön wie ein Ding der Unmöglichkeit. Der Fels schaukelte lange Zeit, bis er allmählich zur Ruhe kam und völlig unbeweglich dalag. Auch Teresa blieb regungslos, und ihr Blick, beharrlich auf den Horizont gerichtet, schien entschlossen, einen weißen Punkt zu entdecken, den man im Nebel, der sich dort auszubreiten begann, kaum erkennen konnte. (Kapitel II. Teresa).
 
 Die volkstümliche Sitte, auf den besagten Stein zu steigen, um ihn in Bewegung zu versetzen und so zum ‚Singen‘ zu bringen, dient Castro dazu, die Figur der Teresa mit dem bekannten Objekt zu verbinden. Teresa verschmilzt mit dem Stein zur unbeweglichen Statue. So könnte sie als Symbol für die Frau Galiciens aufgefasst werden, welches die Waise, die vom Mann verlassene (die zu vermutenden ökonomischen Gründe dafür werden nicht genannt) und in Übersee betrogene Ehefrau repräsentieren soll. Die typisch weibliche Sicht auf Galicien, die Castro in *Die Tochter des Meeres* entwickelt, findet unter den kultur-provinzialistischen, bürgerlich-patriarchalen Rezipienten allerdings keinen Widerhall.
 
 Ein weiterer Bezug zum vom Kulturprovinzialismus getragenen Diskurs der Nation ist die unter Einfluss der sozialistischen Utopie stehende Feudalismuskritik. Rosalía de Castro klagt nun zwar die Strukturen der Feudalgesellschaft an, ist dabei aber weit davon entfernt, für Galicien eine andere Gesellschaftsform als die diskutierte Republik zu propagieren. Sie hebt aber wiederum die Situation der Frau in diesem Gesellschaftssystem hervor:
 
-> Unglückliche, enterbte Kreaturen, die ihr in den trostlosen Bergen meines Landes wohnt; schöne unglückliche Frauen, die ihr nicht mehr vom Leben kennt als Knechtschaft. Verlasst eure geliebten Höhen, wo man ewig die feudalen Ansprüche bewahrt! Flieht vor euren begriffsstutzigen Tyrannen und kommt hierher, wo die Frau zwar nicht weniger Sklavin ist, aber wo man ihr nicht das Recht auf ihre Züchtigkeit und Tränen versagt! (Kapitel IX. Qualen).
+> Unglückliche Geschöpfe, enterbte Wesen, die ihr in den öden Bergen meines Landes wohnt, schöne und unglückliche Frauen, die ihr kein anderes Leben kennt als die Knechtschaft, verlasst eure geliebten Höhen, wo sich die Bräuche des Feudalismus unvergänglich erhalten, flieht vor diesen groben Tyrannen und kommt hierher, wo die Frau zwar nicht weniger Sklavin ist, wo man ihr aber wenigstens das Recht auf Schamgefühl und Tränen zugesteht. (Kapitel IX. Qualen).
 
 Die Versklavung der Frau durch feudale Unterdrückung wird in der Bergwelt als schlimmer dargestellt als in der Küstenregion Muxías, in der sich in Galicien über das sich dort ansiedelnde katalanische Bürgertum (für das die Figur Albertos stellvertretend stehen könnte, da er den katalanischen Nachnamen Ansot trägt) der Kapitalismus etabliert wird, der den Frauen aber ebenso wenig ein Leben in Freiheit ermöglicht.{18}
 
 %%%
-[1] Zur Herkunft des Begriffs siehe oben: Beramendi, J. G. (1986): a.a.O., S. 388.
+[1] Zur Herkunft des Begriffs vgl. Beramendi 1986, S. 388.
 
-[2] Vgl.: Vidal Abascal, Enrique: *Influencia de algunos matemáticos y universitarios en el renacimiento cultural de Galicia. Discurso inaugural*. Santiago de Compostela 1973. S. 23-31 und 51-60; Barreiro Fernández, X. R. (1982): a.a.O., Bd. 2. S. 283.
+[2] Vgl. Vidal Abascal 1973, S. 23-31 und 51-60; Barreiro Fernández 1982b, S. 283.
 
-[3] Barreiro Fernández, X. R. (1982): a.a.O., Bd. 2. S. 280-283.
+[3] Barreiro Fernández 1982b, S. 280-283.
 
-[4] Barreiro Fernández, X. R. (1982): a.a.O., Bd. 2. S. 289.
+[4] Barreiro Fernández 1982b, S. 289.
 
-[5] Vgl.: Beramendi, J. G. (1986): a.a.O., S. 389.
+[5] Vgl. Beramendi 1986, S. 389.
 
-[6] Vgl.: Carballo Calero, R. (1975) a.a.O., S. 78-79.
+[6] Vgl. Carballo Calero 1975, S. 78-79.
 
-[7] Davies, C. (1987): a.a.O., S. 220, stellt Pintos in die Tradition der Gelehrtendichter und vermisst bei ihm das Volkstümliche, was in Castros *Cantares gallegos* dominiere. Vgl. dagegen Carballo Calero, R. (1975): a.a.O., S. 186-188, der besonders die Elemente der „literatura culta“ in den *Cantares gallegos* hervorhebt.
+[7] Davies (1987, S. 220) stellt Pintos in die Tradition der Gelehrtendichter und vermisst bei ihm das Volkstümliche, was in Castros *Cantares gallegos* dominiere. Vgl. dagegen Carballo Calero (1975, S. 186-188), der besonders die Elemente der „literatura culta“ in den *Cantares gallegos* hervorhebt.
 
-[8] Vgl.: Carballo Calero, R. (1975) a.a.O., S. 79.
+[8] Vgl. Carballo Calero 1975, S. 79.
 
-[9] Pintos Villar, Juan Manuel: *A Gaita Gallega tocada po lo gaiteiro, ou sea Carta de Cristus para ir deprendendo a ler, escribir e falar ben a lengua gallega, e ainda mais*. (dt.: *Der galicische Dudelsack, vom Dudelsackspieler gespielt, um gut Galicisch lesen, schreiben und sprechen zu lernen und noch weiteres*) Pontevedra, imprenta de José y Primitivo Vilas, calle de Isabel II, núm. 4, 1853. S. 23: „¡No lombo teu zorrega, bate e malla/ fasta o máis monicreque ferrancheiro,/ e calesquer podenco forasteiro/ te vafa de vergonza sin migalla!// […]/ Si o sangre teu refugas do teu leito/ malas novas madrasta de insensatos/ dos fulos teus é amor non tés direito./“
+[9] Pintos Villar 1853, S. 23: „¡No lombo teu zorrega, bate e malla/ fasta o máis monicreque ferrancheiro,/ e calesquer podenco forasteiro/ te vafa de vergonza sin migalla!// […]/ Si o sangre teu refugas do teu leito/ malas novas madrasta de insensatos/ dos fulos teus é amor non tés direito./“
 
-[10] Troncoso Duran, Dolores: „Sobre El Cadiceño“, in: Actas...I. S. 432: „autodesprecio, el complejo de inferioridad que hace al gallego admirar lo ajeno como superior y desdeñar lo propio como humillante“.
+[10] Troncoso Durán 1986, S. 432: „autodesprecio, el complejo de inferioridad que hace al gallego admirar lo ajeno como superior y desdeñar lo propio como humillante“.
 
-[11] Vgl.: Alonso Montero, X. (Hg.)(1974): a.a.O., S. 152-156; Davies, C. (1987): a.a.O., S. 167-168.
+[11] Vgl. Alonso Montero 1974, S. 152-156; Davies 1987, S. 167-168.
 
-[12] Zum Begriff Diglossie vgl.: Ferguson, Charles: „Diglossia“, in: *Word* 15. 1959. S. 325-340.
+[12] Zum Begriff Diglossie vgl. Ferguson 1959, S. 325-340.
 
-[13] Alonso Montero, X. (Hg.)(1974): a.a.O., S. 158: „[E]l pueblo que olvida y escarnece su idioma, ese pueblo dice al resto del mundo que ha perdido su dignidad!“
+[13] Alonso Montero 1974, S. 158: „[E]l pueblo que olvida y escarnece su idioma, ese pueblo dice al resto del mundo que ha perdido su dignidad!“
 
-[14] Vgl. und Zitate: Rodríguez Sánchez, F. (1988): a.a.O., S. 64.
+[14] Vgl. und Zitate: Rodríguez Sánchez 1988, S. 64.
 
-[15] Einen Hinweis auf den Zusammenhang von Landschaftsbeschreibung und Nationalismus liefert Celso Matalobos, Manuel: „A natureza en La hija del mar“, in: Actas... I. S. 385. Er geht aber nicht weiter auf diese Beobachtung ein.
+[15] Einen Hinweis auf den Zusammenhang von Landschaftsbeschreibung und Nationalismus liefert Celso Matalobos (1986, S. 385). Er geht aber nicht weiter auf diese Beobachtung ein.
 
-[16] Vgl.: March, K. N.: *De musa a literata: El feminismo en la narrativa de Rosalía de Castro*. La Coruña 1994, S. 80-81, 85-86, Zitat: S. 86: „Teresa posiblemente representa a la Galicia solitaria pero bella“.
+[16] Vgl. March 1994, S. 80-81, 85-86, Zitat: S. 86: „Teresa posiblemente representa a la Galicia solitaria pero bella“.
 
-[17] Vgl.: Sowinski, B. (1991): a.a.O., S. 134.
+[17] Vgl. Sowinski 1991, S. 134.
 
-[18] Zum Nachnamen Albertos vgl.: Davies, C. (1987): a.a.O., S. 108; zur Kapitalismuskritik der Novelle vgl. Rodríguez Sánchez, F. (1988): a.a.O., S. 132-136.
+[18] Zum Nachnamen Albertos vgl. Davies 1987, S. 108; zur Kapitalismuskritik der Novelle vgl. Rodríguez Sánchez 1988, S. 132-136.
